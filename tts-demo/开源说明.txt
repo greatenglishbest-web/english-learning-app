@@ -1,0 +1,7 @@
+本试听页使用的开源组件（均为允许商业使用的宽松许可）：
+- Kokoro-82M 模型与 kokoro-js：Apache-2.0（hexgrad / onnx-community）
+- Transformers.js、phonemizer.js：Apache-2.0（Hugging Face / Xenova）
+- ONNX Runtime Web：MIT（Microsoft）
+- coi-serviceworker：MIT（Guido Zuidhof）
+
+现场合成与现有 APP 的预录微软神经语音是两套不同的声音，仅供音质和速度对比。

@@ -1,0 +1,132 @@
+{
+  "voices": {
+    "us-f": {
+      "kokoro": "af_heart",
+      "label": "美式女声",
+      "sub": "Kokoro · Heart（女）",
+      "hasArticle": true
+    },
+    "us-m": {
+      "kokoro": "am_michael",
+      "label": "美式男声",
+      "sub": "Kokoro · Michael（男）",
+      "hasArticle": false
+    },
+    "uk-f": {
+      "kokoro": "bf_emma",
+      "label": "英式女声",
+      "sub": "Kokoro · Emma（女）",
+      "hasArticle": true
+    }
+  },
+  "words": [
+    {
+      "id": "apple",
+      "text": "apple",
+      "ipa": "/ˈæpl/",
+      "cn": "苹果",
+      "file": "w/apple.mp3",
+      "example": "An apple a day keeps the doctor away.",
+      "exampleCn": "一天一苹果，医生远离我。",
+      "exampleFile": "w/ex-d9f3c9cdd056.mp3"
+    },
+    {
+      "id": "family",
+      "text": "family",
+      "ipa": "/ˈfæməli/",
+      "cn": "家庭",
+      "file": "w/family.mp3",
+      "example": "I love my family.",
+      "exampleCn": "我爱我的家人。",
+      "exampleFile": "w/ex-8a6f491f21c0.mp3"
+    },
+    {
+      "id": "important",
+      "text": "important",
+      "ipa": "/ɪmˈpɔːtnt/",
+      "cn": "重要的",
+      "file": "w/important.mp3",
+      "example": "It is important to study hard.",
+      "exampleCn": "努力学习很重要。",
+      "exampleFile": "w/ex-eea7b53d4a61.mp3"
+    },
+    {
+      "id": "knowledge",
+      "text": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "cn": "知识",
+      "file": "w/knowledge.mp3",
+      "example": "Reading can increase your knowledge.",
+      "exampleCn": "阅读可以增长知识。",
+      "exampleFile": "w/ex-049356845d96.mp3"
+    },
+    {
+      "id": "environment",
+      "text": "environment",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "cn": "环境",
+      "file": "w/environment.mp3",
+      "example": "We must protect our living environment.",
+      "exampleCn": "我们必须保护我们的生活环境。",
+      "exampleFile": "w/ex-0537ec6f2f57.mp3"
+    },
+    {
+      "id": "success",
+      "text": "success",
+      "ipa": "/səkˈses/",
+      "cn": "成功",
+      "file": "w/success.mp3",
+      "example": "Hard work leads to success.",
+      "exampleCn": "努力工作通向成功。",
+      "exampleFile": "w/ex-930b1395fc52.mp3"
+    },
+    {
+      "id": "friend",
+      "text": "friend",
+      "ipa": "/frend/",
+      "cn": "朋友",
+      "file": "w/friend.mp3",
+      "example": "He is my best friend.",
+      "exampleCn": "他是我最好的朋友。",
+      "exampleFile": "w/ex-a50aa4928958.mp3"
+    },
+    {
+      "id": "beautiful",
+      "text": "beautiful",
+      "ipa": "/ˈbjuːtɪfl/",
+      "cn": "美丽的",
+      "file": "w/beautiful.mp3",
+      "example": "The park is beautiful in spring.",
+      "exampleCn": "春天公园很美。",
+      "exampleFile": "w/ex-b34fd74a258a.mp3"
+    },
+    {
+      "id": "achieve",
+      "text": "achieve",
+      "ipa": "/əˈtʃiːv/",
+      "cn": "达到；完成",
+      "file": "w/achieve.mp3",
+      "example": "She finally achieved her goal of becoming a doctor.",
+      "exampleCn": "她最终实现了成为医生的目标。",
+      "exampleFile": "w/ex-25da28ca80d1.mp3"
+    }
+  ],
+  "article": {
+    "id": "j1-p1",
+    "title": "Trees That Talk（节选）",
+    "cn": "会“说话”的树木（第一段）",
+    "text": "Have you ever walked through a forest and felt that the trees were somehow alive in a special way? Scientists have discovered that trees can actually communicate with each other!",
+    "file": "a/j1-p1.mp3",
+    "voices": [
+      "us-f",
+      "uk-f"
+    ],
+    "note": "原录音课文没有美式男声，选择男声时只能试听合成。"
+  },
+  "articleLong": {
+    "id": "j1-p2",
+    "title": "稍长段落（无原录音对照）",
+    "text": "Under the ground, trees are connected by a huge network of tiny roots and fungi. This underground network is sometimes called the Wood Wide Web. Through this network, trees can share water and nutrients. When a young tree is weak, older trees nearby can send it extra food to help it grow stronger.",
+    "cn": "用来测试较长句子的合成速度，没有对应的预录音频。"
+  }
+}

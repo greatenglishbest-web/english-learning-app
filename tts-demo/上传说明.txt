@@ -1,0 +1,97 @@
+词阅听 · 现场语音试听页（tts-demo）上传说明
+========================================
+
+这是一个独立的试听页面，用来在手机上比较两种发音：
+  A. 现在 APP 里预录好的微软神经语音（原录音）
+  B. 打包进网页的开源模型 Kokoro，在手机里当场把文字读出来
+
+它不会改你正在用的网站。请把整个 tts-demo 文件夹放到仓库根目录，
+和现在的 index.html 并列，不要替换原来的文件。
+
+打开地址（上传并推送成功后）：
+  https://greatenglishbest-web.github.io/english-learning-app/tts-demo/
+
+如果你是把文件解压后再用 GitHub Desktop 上传，请按下面做。
+
+
+一、先整理文件夹
+----------------
+1. 把发来的全部压缩包下载到电脑，放到同一个空文件夹里。
+2. 依次解压。解压后应该得到一个名为 tts-demo 的文件夹。
+   如果解压出来是一堆文件，请新建 tts-demo 文件夹，把它们都放进去。
+
+3. 看一下这个位置有没有完整模型文件：
+     tts-demo/models/Kokoro-82M-v1.0-ONNX/onnx/model_quantized.onnx
+   如果已经有这个文件（大约 88MB），可以跳过第 4 步。
+
+4. 如果只有分卷（名字像 model_quantized.onnx.partaa、partab……）：
+   - 苹果电脑：双击「合并模型.command」，若提示无权运行，先打开「终端」执行：
+         chmod +x 合并模型.command
+     再双击。
+   - Windows：双击「合并模型.bat」。
+   合并成功后，同样会出现上面那个 88MB 的文件。
+   也可以不合并，直接上传分卷，网页会自动拼接，只是第一次打开会稍慢一点。
+
+
+二、用 GitHub Desktop 上传（推荐）
+--------------------------------
+1. 打开 GitHub Desktop，打开仓库 english-learning-app。
+2. 在电脑上找到这个仓库的文件夹（GitHub Desktop 里点 Repository → Show in Finder / Show in Explorer）。
+3. 把整个 tts-demo 文件夹复制进去，让它和原来的 index.html 在同一层，像这样：
+
+     english-learning-app/
+       index.html          ← 原来的 APP，不要动
+       data/
+       audio/
+       tts-demo/           ← 新加的试听页（整个文件夹）
+         index.html
+         app.js
+         models/
+         vendor/
+         samples/
+
+4. 回到 GitHub Desktop，左边会列出很多新文件。
+5. 在左下角 Summary 里写：添加现场语音试听页 tts-demo
+6. 点 Commit to main，再点 Push origin，等它传完。
+   这一步大约要传 110MB，请用稳定的网络，可能需要几分钟。
+
+不要把 keygen.html 放进这个文件夹，也不要上传到网站。
+
+
+三、用手机试听
+--------------
+1. 推送完成后等 1～2 分钟。
+2. 用手机浏览器打开：
+     https://greatenglishbest-web.github.io/english-learning-app/tts-demo/
+   荣耀手机请用系统自带浏览器或 Chrome，并连上 Wi‑Fi。
+3. 第一次打开会提示加载语音模型（大约 110MB）。请保持屏幕常亮，等到出现「模型已就绪」。
+4. 先点「播放合成」听现场生成的声音，再点「对比原录音」听现在 APP 的预录音。
+5. 请注意：
+   - 第一次加载之后，模型会缓存在浏览器里，再打开会快很多，也可以离线试。
+   - 如果页面提示需要刷新才能开启「多线程加速」，按它说的刷新一次即可。
+   - 合成一句短话，中档手机可能需要 1～几秒；较长段落会更慢。这正是这次试听要看的。
+   - 合成音和原录音不是同一个人的声音，重点听清不清楚、自然不自然、等得久不久。
+
+
+四、压缩包顺序（如果是分卷发来的）
+--------------------------------
+请按编号全部下载，全部解压到同一处（解压后应出现 tts-demo 文件夹）：
+  01-页面脚本音色和试听录音.zip     约 2.9MB
+  02-运行时WebAssembly.zip         约 4.8MB
+  03-语音模型分卷1.zip             约 20.0MB
+  04-语音模型分卷2.zip             约 20.0MB
+  05-语音模型分卷3.zip             约 20.0MB
+  06-语音模型分卷4.zip             约 20.0MB
+  07-语音模型分卷5.zip             约 8.1MB
+
+解压后如需合并模型，再运行「合并模型」脚本。不合并也可以，网页会自动把 5 个分卷拼起来。
+
+
+五、出了问题可以看这些
+----------------------
+- 打开后一直停在加载：检查 tts-demo/vendor/ 里是否有
+    ort-wasm-simd-threaded.jsep.wasm
+    以及 models/.../onnx/model_quantized.onnx（或全部分卷）。
+- 提示不支持 WebAssembly：换一个较新的浏览器。
+- 合成很慢：这在没有独立显卡、又只能单线程的手机上是正常现象，请把大致等待时间告诉我。
+- 这页打不开、原来的 APP 还能打开：多半是 tts-demo 文件夹位置不对，它必须在仓库根目录下。

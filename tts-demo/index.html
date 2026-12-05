@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" href="./favicon.png" />
+  <title>语音试听原型 · Kokoro 现场合成</title>
+  <script src="./coi-serviceworker.js"></script>
+  <style>
+    :root {
+      --bg: #f3efe6;
+      --ink: #1a242b;
+      --muted: #5b6a73;
+      --card: #fffdf8;
+      --line: #e4ddd0;
+      --accent: #0f6e67;
+      --accent-ink: #fff;
+      --orig: #9a3412;
+      --orig-bg: #fff4eb;
+      --synth: #1e3a8a;
+      --synth-bg: #eef3ff;
+      --ok: #166534;
+      --warn: #9a3412;
+      --bad: #b91c1c;
+      --shadow: 0 8px 28px rgba(28, 36, 43, .08);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #e7f3f1 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #fbe9d9 0%, transparent 50%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100dvh;
+      padding: 16px 14px calc(28px + env(safe-area-inset-bottom));
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    header.hero {
+      padding: 10px 6px 18px;
+    }
+    header.hero .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: none;
+      color: var(--accent);
+      background: #e5f4f2;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-weight: 650;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 5vw, 1.9rem);
+      line-height: 1.25;
+      margin: 10px 0 8px;
+      letter-spacing: .02em;
+    }
+    .lead { color: var(--muted); margin: 0; font-size: 14.5px; }
+    .lead strong { color: var(--ink); font-weight: 650; }
+
+    .panel, .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .panel { padding: 14px 14px 12px; margin: 0 0 14px; }
+    .panel h2, .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.02rem;
+    }
+    .status-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 10px;
+      font-size: 13px;
+    }
+    .kv {
+      background: #f7f4ee;
+      border-radius: 12px;
+      padding: 8px 10px;
+    }
+    .kv .k { color: var(--muted); font-size: 11.5px; }
+    .kv { min-width: 0; }
+    .kv .v { font-weight: 650; overflow-wrap: anywhere; line-height: 1.35; }
+    .kv .v.ok { color: var(--ok); }
+    .kv .v.warn { color: var(--warn); }
+    .kv .v.bad { color: var(--bad); }
+    .progress {
+      margin: 10px 0 4px;
+      height: 10px;
+      background: #ece7dc;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress > span {
+      display: block; height: 100%; width: 0%;
+      background: linear-gradient(90deg, #0f6e67, #2a9d8f);
+      transition: width .2s ease;
+    }
+    .msg { font-size: 13px; color: var(--muted); min-height: 1.4em; }
+
+    .row { display: flex; flex-wrap: wrap; gap: 8px; }
+    button, select, textarea, input {
+      font: inherit;
+    }
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 48px;
+    }
+    button:disabled { opacity: .55; cursor: not-allowed; }
+    .btn-load {
+      background: var(--accent);
+      color: var(--accent-ink);
+      width: 100%;
+      font-size: 16px;
+    }
+    .btn-synth {
+      background: var(--synth);
+      color: #fff;
+      flex: 1 1 46%;
+    }
+    .btn-orig {
+      background: var(--orig-bg);
+      color: var(--orig);
+      border: 1px solid #f0d2bd;
+      flex: 1 1 46%;
+    }
+    .btn-stop {
+      background: #eeeae2;
+      color: var(--ink);
+    }
+    .voices {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 540px) {
+      .voices { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .voice {
+      border: 2px solid var(--line);
+      background: #fff;
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: left;
+      min-height: 64px;
+    }
+    .voice small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; }
+    .voice[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: #e8f6f4;
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+    .item {
+      border-top: 1px solid var(--line);
+      padding: 12px 0;
+    }
+    .item:first-of-type { border-top: 0; }
+    .word {
+      font-size: 1.25rem;
+      font-weight: 750;
+      letter-spacing: .03em;
+    }
+    .ipa { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 6px; }
+    .cn { color: var(--muted); font-size: 13px; margin: 2px 0 8px; }
+    .ex { margin: 0 0 8px; font-size: 15px; }
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: #fff;
+      resize: vertical;
+    }
+    .hint { font-size: 12.5px; color: var(--muted); margin: 8px 0 0; }
+    footer {
+      margin: 18px 6px 0;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+    footer code { font-size: 12px; }
+    .timing {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      min-height: 1.3em;
+    }
+    .log {
+      max-height: 160px;
+      overflow: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      background: #1a242b;
+      color: #e8efe9;
+      border-radius: 12px;
+      padding: 10px 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .src-row {
+      display: flex; gap: 8px; align-items: center; margin: 8px 0;
+      font-size: 13px;
+    }
+    .src-row select {
+      flex: 1;
+      min-height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      padding: 6px 8px;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="eyebrow">试听原型 · 不改动现有网站</span>
+      <h1>词阅听 · 现场语音试听</h1>
+      <p class="lead">把开源语音模型 <strong>Kokoro-82M</strong> 直接装进网页，在手机浏览器里把单词、句子、短文读出来。用来对比现在 APP 里预录好的微软神经语音：看音质像不像、合成快不快。满意后再考虑替换那 560MB 录音。</p>
+    </header>
+
+    <section class="panel" id="status-panel">
+      <h2>运行状态</h2>
+      <div class="status-grid" id="status-grid"></div>
+      <div class="src-row">
+        <label for="source">模型来源</label>
+        <select id="source">
+          <option value="local" selected>本地文件（推荐，不访问国外网站）</option>
+          <option value="hf-mirror">备用：hf-mirror.com</option>
+          <option value="huggingface">备用：Hugging Face</option>
+        </select>
+      </div>
+      <div class="src-row">
+        <label for="device-pref">运算方式</label>
+        <select id="device-pref">
+          <option value="wasm" selected>WASM（推荐，手机更稳）</option>
+          <option value="webgpu">WebGPU（实验，无独显时可能更慢）</option>
+        </select>
+      </div>
+      <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+      <p class="msg" id="load-msg">请先点下面的按钮加载语音模型（约 110MB，只需第一次，之后可离线）。</p>
+      <div class="row" style="margin-top:10px">
+        <button class="btn-load" id="btn-load" type="button">加载语音模型</button>
+        <button class="btn-stop" id="btn-stop" type="button">停止播放</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>选择音色</h2>
+      <div class="voices" id="voices"></div>
+      <p class="hint">三种音色对应现在 APP 的美式女声、美式男声、英式女声。合成音和原录音不是同一套声线，听的是“像不像、清不清、快不快”。</p>
+    </section>
+
+    <section class="panel">
+      <h2>单词</h2>
+      <div id="words"></div>
+    </section>
+
+    <section class="panel">
+      <h2>例句</h2>
+      <div id="examples"></div>
+    </section>
+
+    <section class="panel">
+      <h2>短文段落</h2>
+      <div id="article"></div>
+    </section>
+
+    <section class="panel">
+      <h2>自由输入</h2>
+      <textarea id="free-text" placeholder="输入英语单词、句子或一小段文章，例如：Practice makes perfect."></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="btn-synth" id="btn-free" type="button">播放合成</button>
+      </div>
+      <p class="timing" id="free-timing"></p>
+      <p class="hint">请输入英文。中文模型没有打包进来，输入中文效果会很差或无法朗读。</p>
+    </section>
+
+    <section class="panel">
+      <h2>运行日志</h2>
+      <div class="log" id="log"></div>
+    </section>
+
+    <footer>
+      <p>引擎：Kokoro-82M q8 量化版，在浏览器里用 WebAssembly 运行（kokoro-js + transformers.js）。模型与运行时已打包在本文件夹，一般不必访问国外网站。</p>
+      <p>这是试听页，不会改你正在用的「词阅听 · 中高考英语通」。请用 Wi‑Fi 打开，第一次加载约 110MB，等提示“模型已就绪”后再试听。荣耀等手机请用系统自带浏览器或 Chrome 测试。</p>
+    </footer>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
