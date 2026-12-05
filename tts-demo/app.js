@@ -1,39 +1,13 @@
-/* 词阅听 · Kokoro in-browser TTS prototype */
-import { KokoroTTS, env as kokoroEnv } from "./vendor/kokoro.web.js";
+/* 词阅听 · 现场语音试听 v2 */
+const KOKORO_MODEL_BYTES = 92361116;
+const KOKORO_WASM_BYTES = 21596019;
+const KOKORO_VOICE_BYTES = 522240 * 3;
+const KOKORO_JS_BYTES = 2134960 + 44484 + 398170;
+const PIPER_MODEL_BYTES = 18681741 + 18579715 + 18681754;
+const PIPER_PHONEMIZE_BYTES = 18077249 + 635212 + 120752;
+const PIPER_ORT_BYTES = 11246032 + 446164 + 24618;
 
-const MODEL_ID = "onnx-community/Kokoro-82M-v1.0-ONNX";
-const LOCAL_MODEL_BASE = new URL("./models/Kokoro-82M-v1.0-ONNX/", import.meta.url).href;
-const LOCAL_WASM_BASE = new URL("./vendor/", import.meta.url).href;
-const LOCAL_VOICE_BASE = new URL("./models/Kokoro-82M-v1.0-ONNX/voices/", import.meta.url).href;
-const MODEL_BYTES = 92361116;
-const WASM_BYTES = 21596019;
-const VOICE_BYTES = 522240 * 3;
-const RUNTIME_JS_BYTES = 2134960 + 44484 + 398170;
-const TOTAL_BUNDLE_BYTES = MODEL_BYTES + WASM_BYTES + VOICE_BYTES + RUNTIME_JS_BYTES;
-
-const HF_PREFIXES = [
-  "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/",
-  "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/v1.0/",
-  "https://hf.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/",
-  "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/",
-];
-
-const MIRRORS = {
-  local: null,
-  huggingface: "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/",
-  "hf-mirror": "https://hf-mirror.com/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/",
-};
-
-const MODEL_PARTS = ["aa", "ab", "ac", "ad", "ae", "af"].map(
-  (s) => `model_quantized.onnx.part${s}`
-);
-
-globalThis.__KOKORO_VOICE_BASE = LOCAL_VOICE_BASE;
-kokoroEnv.wasmPaths = LOCAL_WASM_BASE;
-
-const nativeFetch = window.fetch.bind(window);
-let modelSource = "local";
-let interceptInstalled = false;
+const worker = new Worker(new URL("./tts-worker.js", import.meta.url), { type: "module" });
 
 function log(...args) {
   const el = document.getElementById("log");
@@ -50,383 +24,314 @@ function fmtBytes(n) {
   if (n == null || Number.isNaN(n)) return "—";
   if (n < 1024) return n + " B";
   if (n < 1024 * 1024) return (n / 1024).toFixed(1) + " KB";
-  return (n / 1024 / 1024).toFixed(1) + " MB";
+  return (n / (1024 * 1024)).toFixed(1) + " MB";
 }
-
 function fmtMs(ms) {
   if (ms == null || Number.isNaN(ms)) return "—";
   if (ms < 1000) return Math.round(ms) + " ms";
   return (ms / 1000).toFixed(2) + " 秒";
 }
 
-function rewriteRemoteToLocal(url) {
-  const clean = url.split("?")[0];
-  for (const p of HF_PREFIXES) {
-    if (clean.startsWith(p)) return LOCAL_MODEL_BASE + clean.slice(p.length);
-  }
-  if (clean.includes("cdn.jsdelivr.net/npm/@huggingface/transformers") && clean.includes("/dist/")) {
-    return LOCAL_WASM_BASE + clean.split("/dist/")[1];
-  }
-  if (clean.includes("/voices/") && clean.includes("Kokoro-82M") && clean.endsWith(".bin")) {
-    return LOCAL_VOICE_BASE + clean.split("/voices/")[1];
-  }
-  return null;
+function splitSentences(text) {
+  const t = String(text).replace(/\s+/g, " ").trim();
+  if (!t) return [];
+  const parts = t.match(/[^.!?…]+(?:[.!?…]+|$)/g);
+  return (parts || [t]).map((s) => s.trim()).filter(Boolean);
+}
+function pickEngine(mode, text) {
+  if (mode === "kokoro" || mode === "piper") return mode;
+  const sents = splitSentences(text);
+  const chars = text.trim().length;
+  return (sents.length >= 2 || chars >= 80) ? "piper" : "kokoro";
+}
+function threadPlan(isolated, hw) {
+  if (!isolated) return 1;
+  return Math.min(4, Math.ceil((hw || 1) / 2));
 }
 
-async function fetchModelParts(onnxUrl) {
-  const base = onnxUrl.replace(/model_quantized\.onnx$/, "");
-  const chunks = [];
-  let total = 0;
-  for (const name of MODEL_PARTS) {
-    const r = await nativeFetch(base + name);
-    if (!r.ok) {
-      if (chunks.length === 0) return null;
-      break;
-    }
-    const buf = await r.arrayBuffer();
-    chunks.push(buf);
-    total += buf.byteLength;
-    log("拼接模型分卷", name, fmtBytes(buf.byteLength));
-    setLoadMsg(`正在拼接模型分卷（已收到 ${fmtBytes(total)}）…`);
-  }
-  if (!chunks.length) return null;
-  const blob = new Blob(chunks, { type: "application/octet-stream" });
-  try {
-    const cache = await caches.open("kokoro-local-model");
-    await cache.put(onnxUrl, new Response(blob, { headers: { "Content-Type": "application/octet-stream" } }));
-  } catch (err) {
-    log("缓存拼接后的模型失败", String(err));
-  }
-  return new Response(blob, { headers: { "Content-Type": "application/octet-stream" } });
+/* ---- IndexedDB cache ---- */
+const DB_NAME = "tts-demo-v2-cache";
+const STORE = "clips";
+const MAX_CACHE_BYTES = 80 * 1024 * 1024;
+
+function openDb() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(DB_NAME, 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(STORE)) {
+        const os = db.createObjectStore(STORE, { keyPath: "key" });
+        os.createIndex("byTime", "t", { unique: false });
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
 }
-
-function installFetchInterceptor() {
-  if (interceptInstalled) return;
-  interceptInstalled = true;
-  window.fetch = async (input, init) => {
-    const raw = typeof input === "string" ? input : input && input.url;
-    if (!raw) return nativeFetch(input, init);
-
-    let url = raw;
-    const local = rewriteRemoteToLocal(url);
-    if (modelSource === "local") {
-      if (local) url = local;
-    } else if (local && url !== local) {
-      // keep remote if user chose a mirror; voices still prefer local when present
-    } else if (modelSource !== "local") {
-      const prefix = MIRRORS[modelSource];
-      const rew = rewriteRemoteToLocal(url);
-      if (!rew && prefix) {
-        /* leave huggingface urls, optionally remap host */
-      }
-      if (prefix) {
-        for (const p of HF_PREFIXES) {
-          if (url.split("?")[0].startsWith(p)) url = prefix + url.split("?")[0].slice(p.length);
-        }
-      }
-    }
-
-    try {
-      if (modelSource === "local" && url.includes("model_quantized.onnx") && !url.includes(".part")) {
-        const cached = await caches.open("kokoro-local-model").then((c) => c.match(url)).catch(() => null);
-        if (cached) return cached;
-      }
-    } catch (_) {}
-
-    let res;
-    try {
-      res = await nativeFetch(url, init);
-    } catch (err) {
-      if (local && url !== local && modelSource !== "local") {
-        log("远程失败，改走本地", url);
-        return nativeFetch(local, init);
-      }
-      throw err;
-    }
-
-    if (!res.ok && url.includes("model_quantized.onnx") && !url.includes(".part")) {
-      const joined = await fetchModelParts(url);
-      if (joined) return joined;
-    }
-    return res;
-  };
+function cacheKey(engine, voice, speed, text) {
+  return `${engine}|${voice}|${speed || 1}|${text}`;
 }
-
-function detectCaps() {
-  const wasm = typeof WebAssembly === "object" && typeof WebAssembly.instantiate === "function";
-  const sab = typeof SharedArrayBuffer === "function";
-  const isolated = !!(globalThis.crossOriginIsolated);
-  const webgpu = typeof navigator !== "undefined" && !!navigator.gpu;
-  const threads = (typeof navigator !== "undefined" && navigator.hardwareConcurrency) || 1;
-  return { wasm, sab, isolated, webgpu, threads };
+async function cacheGet(key) {
+  const db = await openDb();
+  return new Promise((resolve, reject) => {
+    const req = db.transaction(STORE, "readonly").objectStore(STORE).get(key);
+    req.onsuccess = () => {
+      const v = req.result;
+      if (!v) return resolve(null);
+      resolve({
+        data: v.data instanceof Float32Array ? v.data : new Float32Array(v.data),
+        sr: v.sr,
+        audioSec: v.audioSec,
+      });
+    };
+    req.onerror = () => reject(req.error);
+  });
 }
-
-let cachedBytes = 0;
-let cachedFlag = false;
-
-async function refreshCacheInfo() {
-  cachedBytes = 0;
-  cachedFlag = false;
-  if (!("caches" in window)) return { cached: false, bytes: 0, keys: [] };
-  try {
-    const names = await caches.keys();
-    for (const name of names) {
-      const cache = await caches.open(name);
-      const keys = await cache.keys();
-      for (const req of keys) {
-        const res = await cache.match(req);
-        if (!res) continue;
-        const len = res.headers.get("content-length");
-        if (len) cachedBytes += Number(len);
-        else {
-          try {
-            const buf = await res.clone().arrayBuffer();
-            cachedBytes += buf.byteLength;
-          } catch (_) {}
-        }
-        const u = req.url || "";
-        if (u.includes("model_quantized") || u.includes("Kokoro") || u.includes("ort-wasm")) {
-          cachedFlag = true;
-        }
-      }
-    }
-    return { cached: cachedFlag, bytes: cachedBytes, keys: names };
-  } catch (err) {
-    return { cached: false, bytes: 0, keys: [], error: String(err) };
+async function cachePut(key, rec) {
+  const db = await openDb();
+  await new Promise((resolve, reject) => {
+    const tx = db.transaction(STORE, "readwrite");
+    tx.objectStore(STORE).put({
+      key,
+      data: rec.data,
+      sr: rec.sr,
+      audioSec: rec.audioSec,
+      bytes: rec.data.byteLength,
+      t: Date.now(),
+    });
+    tx.oncomplete = resolve;
+    tx.onerror = () => reject(tx.error);
+  });
+  evictIfNeeded().catch(() => {});
+}
+async function cacheStats() {
+  const db = await openDb();
+  return new Promise((resolve) => {
+    const tx = db.transaction(STORE, "readonly");
+    const os = tx.objectStore(STORE);
+    const req = os.getAll();
+    req.onsuccess = () => {
+      const rows = req.result || [];
+      resolve({
+        count: rows.length,
+        bytes: rows.reduce((s, r) => s + (r.bytes || 0), 0),
+      });
+    };
+    req.onerror = () => resolve({ count: 0, bytes: 0 });
+  });
+}
+async function evictIfNeeded() {
+  const db = await openDb();
+  const rows = await new Promise((resolve) => {
+    const req = db.transaction(STORE, "readonly").objectStore(STORE).getAll();
+    req.onsuccess = () => resolve(req.result || []);
+    req.onerror = () => resolve([]);
+  });
+  let total = rows.reduce((s, r) => s + (r.bytes || 0), 0);
+  if (total <= MAX_CACHE_BYTES) return;
+  rows.sort((a, b) => a.t - b.t);
+  const tx = db.transaction(STORE, "readwrite");
+  const os = tx.objectStore(STORE);
+  for (const r of rows) {
+    if (total <= MAX_CACHE_BYTES) break;
+    os.delete(r.key);
+    total -= r.bytes || 0;
   }
 }
 
+/* ---- worker RPC ---- */
+let rpcId = 1;
+const pending = new Map();
 const state = {
-  caps: detectCaps(),
-  tts: null,
-  device: "wasm",
+  caps: {
+    wasm: typeof WebAssembly === "object",
+    sab: typeof SharedArrayBuffer === "function",
+    isolated: !!window.crossOriginIsolated,
+    webgpu: !!navigator.gpu,
+    hw: navigator.hardwareConcurrency || 1,
+  },
+  threads: 1,
+  engineMode: "auto",
   voice: "us-f",
+  ready: { kokoro: false, piper: false },
+  loadMs: {},
+  device: { kokoro: "wasm", piper: "wasm" },
   loading: false,
-  ready: false,
-  loadMs: null,
-  lastSynth: null,
+  last: null,
   samples: null,
   audioCtx: null,
   currentSource: null,
   currentAudioEl: null,
+  playToken: 0,
+  cacheInfo: { count: 0, bytes: 0 },
 };
 
-function setLoadMsg(t) {
-  const el = document.getElementById("load-msg");
-  if (el) el.textContent = t;
-}
+state.threads = threadPlan(state.caps.isolated, state.caps.hw);
 
-function setBar(pct) {
-  const el = document.getElementById("bar");
-  if (el) el.style.width = Math.max(0, Math.min(100, pct)) + "%";
-}
-
-function renderStatus() {
-  const c = state.caps;
-  const rows = [
-    ["引擎", "Kokoro-82M（q8）"],
-    ["打包体积", `${fmtBytes(TOTAL_BUNDLE_BYTES)}（模型 ${fmtBytes(MODEL_BYTES)} + 运行时 ${fmtBytes(WASM_BYTES + RUNTIME_JS_BYTES)} + 音色 ${fmtBytes(VOICE_BYTES)}）`],
-    ["WebAssembly", c.wasm ? "支持" : "不支持", c.wasm ? "ok" : "bad"],
-    ["WebGPU", c.webgpu ? "支持（可选）" : "不可用", c.webgpu ? "ok" : "warn"],
-    ["多线程加速", c.isolated && c.sab ? "可用" : "不可用，将单线程运行", c.isolated && c.sab ? "ok" : "warn"],
-    ["逻辑核心数", String(c.threads)],
-    ["模型缓存", cachedFlag ? "已缓存 " + fmtBytes(cachedBytes) : (cachedBytes ? "有其他缓存 " + fmtBytes(cachedBytes) : "尚未缓存"), cachedFlag ? "ok" : "warn"],
-    ["当前设备", state.ready ? state.device.toUpperCase() : "尚未加载"],
-    ["首次加载耗时", state.loadMs != null ? fmtMs(state.loadMs) : "—"],
-    ["最近一次合成", state.lastSynth
-      ? `${fmtMs(state.lastSynth.synthMs)} / 音频 ${state.lastSynth.audioSec.toFixed(2)} 秒 / RTF ${state.lastSynth.rtf.toFixed(2)}`
-      : "—"],
-  ];
-  const grid = document.getElementById("status-grid");
-  if (!grid) return;
-  grid.innerHTML = rows.map(([k, v, cls]) =>
-    `<div class="kv"><div class="k">${k}</div><div class="v ${cls || ""}">${v}</div></div>`
-  ).join("");
-}
-
-function pickDevice() {
-  // Default is WASM: official docs prefer fp32 for WebGPU (too large to bundle),
-  // and on machines without a real GPU, q8+WebGPU can be slower than threaded WASM.
-  const q = new URLSearchParams(location.search).get("device");
-  if (q === "wasm" || q === "webgpu") return q;
-  const sel = document.getElementById("device-pref")?.value;
-  if (sel === "webgpu" || sel === "wasm") return sel;
-  return "wasm";
-}
-
-async function loadModel() {
-  if (state.loading) return;
-  if (state.ready) {
-    setLoadMsg("模型已经在内存里，可以直接试听。");
+worker.onmessage = (ev) => {
+  const msg = ev.data || {};
+  if (msg.type === "progress") {
+    const p = msg.payload || {};
+    const pct = typeof p.progress === "number" ? p.progress : (p.total ? 100 * (p.loaded || 0) / p.total : null);
+    if (pct != null) setBar(pct);
+    const file = String(p.file || p.name || "").split("/").pop();
+    if (p.status) setLoadMsg(`${msg.engine || ""} ${p.status}${file ? " · " + file : ""}${pct != null ? " " + pct.toFixed(0) + "%" : ""}`.trim());
     return;
   }
-  if (!state.caps.wasm) {
-    setLoadMsg("这个浏览器不支持 WebAssembly，无法运行现场合成。请换 Chrome / 系统浏览器再试。");
+  if (msg.type === "info") {
+    state.caps.isolated = !!msg.isolated;
+    state.caps.hw = msg.hw || state.caps.hw;
+    state.threads = msg.threads || threadPlan(state.caps.isolated, state.caps.hw);
+    renderStatus();
     return;
   }
-  installFetchInterceptor();
-  modelSource = document.getElementById("source")?.value || "local";
-  state.loading = true;
-  document.getElementById("btn-load").disabled = true;
-  setBar(1);
-  setLoadMsg(modelSource === "local" ? "正在从本页加载模型，请保持屏幕常亮…" : "正在从镜像加载模型…");
-  const t0 = performance.now();
-  const device = pickDevice();
-  const tryDevices = device === "webgpu" ? ["webgpu", "wasm"] : ["wasm"];
-  let lastErr;
-  for (const dev of tryDevices) {
-    try {
-      log("开始加载", { device: dev, source: modelSource });
-      const tts = await KokoroTTS.from_pretrained(MODEL_ID, {
-        dtype: "q8",
-        device: dev,
-        progress_callback: (p) => {
-          try {
-            const pct = p && typeof p.progress === "number"
-              ? p.progress
-              : (p && p.total ? (100 * (p.loaded || 0) / p.total) : null);
-            if (pct != null) setBar(pct);
-            const file = (p && (p.file || p.name)) || "";
-            const short = String(file).split("/").pop();
-            if (p && p.status) {
-              setLoadMsg(`${p.status}${short ? " · " + short : ""}${pct != null ? " " + pct.toFixed(0) + "%" : ""}`);
-            }
-          } catch (_) {}
-        },
-      });
-      state.tts = tts;
-      state.device = dev;
-      state.ready = true;
-      state.loadMs = performance.now() - t0;
-      setBar(100);
-      setLoadMsg(`模型已就绪（${dev.toUpperCase()}，用了 ${fmtMs(state.loadMs)}）。可以开始试听了。`);
-      log("加载完成", { device: dev, ms: Math.round(state.loadMs) });
-      await refreshCacheInfo();
-      renderStatus();
-      state.loading = false;
-      document.getElementById("btn-load").textContent = "模型已就绪";
-      return;
-    } catch (err) {
-      lastErr = err;
-      log("加载失败", dev, String(err && err.message || err));
-      if (dev === "webgpu") setLoadMsg("WebGPU 加载失败，改为 WASM 重试…");
-    }
+  if (msg.id && pending.has(msg.id)) {
+    const { resolve, reject } = pending.get(msg.id);
+    pending.delete(msg.id);
+    if (msg.type === "error") reject(new Error(msg.message));
+    else resolve(msg);
   }
-  state.loading = false;
-  document.getElementById("btn-load").disabled = false;
-  setLoadMsg("模型加载失败：" + (lastErr && lastErr.message ? lastErr.message : String(lastErr)) + "。请确认 tts-demo 文件夹完整，或改选备用镜像再试。");
-  renderStatus();
+};
+
+worker.onerror = (err) => {
+  log("worker 错误", err && (err.message || err.filename + ":" + err.lineno));
+};
+
+function callWorker(payload, timeoutMs = 300000) {
+  const id = rpcId++;
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      pending.delete(id);
+      reject(new Error("合成超时"));
+    }, timeoutMs);
+    pending.set(id, {
+      resolve: (v) => { clearTimeout(timer); resolve(v); },
+      reject: (e) => { clearTimeout(timer); reject(e); },
+    });
+    worker.postMessage({ ...payload, id });
+  });
 }
 
+/* ---- audio ---- */
 function ensureCtx() {
   if (!state.audioCtx) {
     const AC = window.AudioContext || window.webkitAudioContext;
-    state.audioCtx = new AC({ sampleRate: 24000 });
+    state.audioCtx = new AC();
   }
   if (state.audioCtx.state === "suspended") state.audioCtx.resume();
   return state.audioCtx;
 }
-
 function stopPlayback() {
-  try { if (state.currentSource) { state.currentSource.stop(); } } catch (_) {}
+  state.playToken++;
+  try { if (state.currentSource) state.currentSource.stop(); } catch (_) {}
   state.currentSource = null;
   if (state.currentAudioEl) {
     try { state.currentAudioEl.pause(); state.currentAudioEl.currentTime = 0; } catch (_) {}
     state.currentAudioEl = null;
   }
 }
-
-function floatToAudioBuffer(data, sampleRate) {
+function bufferFromPcm(data, sr) {
   const ctx = ensureCtx();
   const arr = data instanceof Float32Array ? data : new Float32Array(data);
-  const buf = ctx.createBuffer(1, arr.length, sampleRate || 24000);
+  const buf = ctx.createBuffer(1, arr.length, sr);
   buf.getChannelData(0).set(arr);
   return buf;
 }
-
-function audioStats(data, sampleRate) {
-  const arr = data instanceof Float32Array ? data : new Float32Array(data);
-  let peak = 0, sumSq = 0, nz = 0;
-  for (let i = 0; i < arr.length; i++) {
-    const a = Math.abs(arr[i]);
-    if (a > peak) peak = a;
-    sumSq += arr[i] * arr[i];
-    if (a > 1e-4) nz++;
-  }
-  const rms = Math.sqrt(sumSq / Math.max(arr.length, 1));
-  return {
-    samples: arr.length,
-    sampleRate,
-    audioSec: arr.length / sampleRate,
-    peak,
-    rms,
-    nonzero: nz,
-    empty: peak < 1e-4 || nz < 10,
-  };
-}
-
-function playBuffer(buf) {
-  stopPlayback();
+function playPcm(data, sr, when = 0) {
   const ctx = ensureCtx();
   const src = ctx.createBufferSource();
-  src.buffer = buf;
+  src.buffer = bufferFromPcm(data, sr);
   src.connect(ctx.destination);
-  src.start();
+  const startAt = Math.max(when || 0, ctx.currentTime);
+  src.start(startAt);
   state.currentSource = src;
-  src.onended = () => { if (state.currentSource === src) state.currentSource = null; };
+  return { src, startAt, duration: data.length / sr };
 }
 
-function extractPcm(audio) {
-  // transformers RawAudio typically: { audio / data, sampling_rate / sr }
-  if (!audio) throw new Error("合成结果为空");
-  const data = audio.audio || audio.data || audio.waveform || (audio instanceof Float32Array ? audio : null);
-  const sr = audio.sampling_rate || audio.sample_rate || audio.sr || 24000;
-  if (!data || !data.length) throw new Error("合成结果没有音频数据");
-  return { data, sr };
+async function synthOne(engine, voice, text, speed = 1, useCache = true) {
+  const key = cacheKey(engine, voice, speed, text);
+  if (useCache) {
+    const hit = await cacheGet(key);
+    if (hit) return { ...hit, synthMs: 0, cacheHit: true, engine, voice, empty: false };
+  }
+  const msg = await callWorker({ type: "synth", engine, voice, text, speed });
+  const rec = {
+    data: msg.data,
+    sr: msg.sr,
+    audioSec: msg.audioSec,
+    synthMs: msg.synthMs,
+    cacheHit: false,
+    engine,
+    voice,
+    empty: !!msg.empty,
+    peak: msg.peak,
+    voiceId: msg.voiceId,
+  };
+  if (!rec.empty) cachePut(key, rec).catch((e) => log("缓存写入失败", e.message));
+  return rec;
 }
 
-async function synthesize(text, voiceKey) {
-  if (!state.ready || !state.tts) throw new Error("请先加载语音模型");
-  const voiceId = state.samples.voices[voiceKey || state.voice].kokoro;
-  const t0 = performance.now();
-  const audio = await state.tts.generate(text, { voice: voiceId });
-  const synthMs = performance.now() - t0;
-  const { data, sr } = extractPcm(audio);
-  const stats = audioStats(data, sr);
-  const rtf = stats.audioSec > 0 ? synthMs / 1000 / stats.audioSec : Infinity;
-  const result = { text, voice: voiceKey || state.voice, voiceId, synthMs, rtf, ...stats, data, sr };
-  state.lastSynth = result;
-  renderStatus();
-  log("合成完成", {
-    voice: voiceId,
-    text: text.slice(0, 80),
-    synthMs: Math.round(synthMs),
-    audioSec: Number(stats.audioSec.toFixed(3)),
-    rtf: Number(rtf.toFixed(3)),
-    peak: Number(stats.peak.toFixed(3)),
-    empty: stats.empty,
-  });
-  return result;
-}
+async function playText(text, timingEl, opts = {}) {
+  const voice = opts.voice || state.voice;
+  const mode = opts.engineMode || state.engineMode;
+  const engine = pickEngine(mode, text);
+  const sents = splitSentences(text);
+  const tStart = performance.now();
+  const token = ++state.playToken;
+  if (timingEl) timingEl.textContent = sents.length > 1 ? `正在合成第 1 句（${engine}）…` : `正在合成（${engine}）…`;
 
-async function playSynth(text, voiceKey, timingEl) {
+  let ttfs = null;
+  let totalAudio = 0;
+  let totalSynth = 0;
+  let hits = 0;
+  let nextWhen = 0;
+  const ctx = ensureCtx();
+
+  const playRec = (rec) => {
+    if (token !== state.playToken) return;
+    const { startAt, duration } = playPcm(rec.data, rec.sr, nextWhen);
+    if (ttfs == null) ttfs = performance.now() - tStart;
+    nextWhen = startAt + duration;
+    totalAudio += rec.audioSec;
+    if (rec.cacheHit) hits++;
+    else totalSynth += rec.synthMs;
+  };
+
   try {
-    if (!state.ready) await loadModel();
-    if (!state.ready) return null;
-    if (timingEl) timingEl.textContent = "正在合成…";
-    const r = await synthesize(text, voiceKey);
-    if (r.empty) {
-      if (timingEl) timingEl.textContent = "合成结束，但音频是空的，请换一句再试或查看日志。";
-      return r;
+    if (sents.length <= 1) {
+      const rec = await synthOne(engine, voice, text);
+      if (token !== state.playToken) return null;
+      if (rec.empty) throw new Error("合成音频为空");
+      playRec(rec);
+    } else {
+      let next = synthOne(engine, voice, sents[0]);
+      for (let i = 0; i < sents.length; i++) {
+        const rec = await next;
+        if (token !== state.playToken) return null;
+        if (rec.empty) throw new Error("第 " + (i + 1) + " 句合成为空");
+        playRec(rec);
+        if (timingEl) {
+          timingEl.textContent = rec.cacheHit
+            ? `第 ${i + 1}/${sents.length} 句缓存命中，首音 ${fmtMs(ttfs)}`
+            : `第 ${i + 1}/${sents.length} 句已开始播放，首音 ${fmtMs(ttfs)}，本句合成 ${fmtMs(rec.synthMs)}`;
+        }
+        if (i + 1 < sents.length) next = synthOne(engine, voice, sents[i + 1]);
+      }
     }
-    playBuffer(floatToAudioBuffer(r.data, r.sr));
+    const wall = performance.now() - tStart;
+    const rtf = totalAudio > 0 ? (totalSynth / 1000) / totalAudio : 0;
+    state.last = { engine, voice, text, ttfs, wall, totalAudio, totalSynth, rtf, hits, sents: sents.length, cacheHit: hits === sents.length };
+    renderStatus();
+    await refreshCacheInfo();
     if (timingEl) {
-      timingEl.textContent = `合成 ${fmtMs(r.synthMs)}，音频 ${r.audioSec.toFixed(2)} 秒，实时率 RTF ${r.rtf.toFixed(2)}（小于 1 表示比播放还快）`;
+      const hitTxt = hits ? `，缓存命中 ${hits}/${sents.length} 句` : "";
+      timingEl.textContent = `引擎 ${engine}，首音 ${fmtMs(ttfs)}，合成 ${fmtMs(totalSynth)}，音频 ${totalAudio.toFixed(2)} 秒，RTF ${rtf.toFixed(2)}${hitTxt}`;
     }
-    return r;
+    log("播放完成", state.last);
+    return state.last;
   } catch (err) {
-    log("合成出错", String(err && err.message || err));
-    if (timingEl) timingEl.textContent = "失败：" + (err && err.message || err);
+    log("播放失败", err.message);
+    if (timingEl) timingEl.textContent = "失败：" + err.message;
     throw err;
   }
 }
@@ -438,30 +343,143 @@ function playOriginal(relFile, voiceKey, timingEl) {
   const el = new Audio(url);
   el.preload = "auto";
   state.currentAudioEl = el;
-  el.play().catch((err) => {
-    if (timingEl) timingEl.textContent = "原录音播放失败：" + err.message;
-  });
+  el.play().catch((err) => { if (timingEl) timingEl.textContent = "原录音播放失败：" + err.message; });
   if (timingEl) timingEl.textContent = "正在播放原录音（微软神经语音，预录 mp3）…";
   el.onended = () => { if (timingEl && state.currentAudioEl === el) timingEl.textContent = "原录音播放完毕。"; };
 }
 
-function voiceButtons() {
-  const box = document.getElementById("voices");
-  box.innerHTML = "";
-  for (const [id, meta] of Object.entries(state.samples.voices)) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "voice";
-    b.dataset.voice = id;
-    b.setAttribute("aria-pressed", id === state.voice ? "true" : "false");
-    b.innerHTML = `${meta.label}<small>${meta.sub}</small>`;
-    b.addEventListener("click", () => {
-      state.voice = id;
-      for (const x of box.querySelectorAll(".voice")) {
-        x.setAttribute("aria-pressed", x.dataset.voice === id ? "true" : "false");
+/* ---- load / prefetch ---- */
+function enginesToLoad() {
+  if (state.engineMode === "auto") return ["kokoro", "piper"];
+  return [state.engineMode];
+}
+async function loadModels() {
+  if (state.loading) return;
+  const need = enginesToLoad().filter((e) => !state.ready[e]);
+  if (!need.length) {
+    setLoadMsg("模型已经在内存里，可以直接试听。");
+    return;
+  }
+  if (!state.caps.wasm) {
+    setLoadMsg("这个浏览器不支持 WebAssembly。");
+    return;
+  }
+  state.loading = true;
+  document.getElementById("btn-load").disabled = true;
+  setBar(2);
+  setLoadMsg("正在加载 " + need.join(" + ") + "，请保持屏幕常亮…");
+  try {
+    const devicePref = document.getElementById("device-pref")?.value || "wasm";
+    const msg = await callWorker({ type: "init", engines: need, voice: state.voice, devicePref });
+    if (msg.threads) state.threads = msg.threads;
+    if (typeof msg.isolated === "boolean") state.caps.isolated = msg.isolated;
+    for (const [eng, info] of Object.entries(msg.engines || {})) {
+      state.ready[eng] = true;
+      state.loadMs[eng] = info.loadMs;
+      if (info.device) state.device[eng] = info.device;
+    }
+    setBar(100);
+    setLoadMsg("模型已就绪（" + enginesToLoad().map((e) => e + (state.loadMs[e] != null ? " " + fmtMs(state.loadMs[e]) : "")).join("，") + "）。线程数 " + state.threads + (state.caps.isolated ? "（已多线程）" : "（单线程）") + "。");
+    document.getElementById("btn-load").textContent = "模型已就绪";
+    log("加载完成", { engines: msg.engines, threads: state.threads, isolated: msg.isolated });
+    renderStatus();
+    if (!new URLSearchParams(location.search).has("autotest")) maybePrefetch();
+  } catch (err) {
+    document.getElementById("btn-load").disabled = false;
+    setLoadMsg("模型加载失败：" + err.message);
+    log("加载失败", err.message);
+  } finally {
+    state.loading = false;
+    renderStatus();
+  }
+}
+
+let prefetching = false;
+async function maybePrefetch() {
+  const auto = document.getElementById("chk-prefetch")?.checked;
+  if (auto) prefetchWords();
+}
+async function prefetchWords() {
+  if (prefetching || !state.samples) return;
+  const mode = state.engineMode;
+  const engine = mode === "auto" ? "kokoro" : mode;
+  if (!state.ready[engine] && !(mode === "auto" && state.ready.kokoro)) {
+    setLoadMsg("请先加载模型，再预合成。");
+    return;
+  }
+  const use = state.ready[engine] ? engine : (state.ready.kokoro ? "kokoro" : "piper");
+  prefetching = true;
+  const words = state.samples.words.map((w) => w.text);
+  setLoadMsg(`正在后台预合成单词 0/${words.length}（${use}）…`);
+  let n = 0;
+  for (const w of words) {
+    try {
+      await synthOne(use, state.voice, w);
+    } catch (err) {
+      log("预合成失败", w, err.message);
+    }
+    n++;
+    setLoadMsg(`正在后台预合成单词 ${n}/${words.length}（${use}）…`);
+  }
+  await refreshCacheInfo();
+  setLoadMsg(`单词预合成完成（${use}，${state.voice}）。点单词基本可以秒出。`);
+  prefetching = false;
+  renderStatus();
+}
+
+/* ---- UI ---- */
+function setLoadMsg(t) {
+  const el = document.getElementById("load-msg");
+  if (el) el.textContent = t;
+}
+function setBar(pct) {
+  const el = document.getElementById("bar");
+  if (el) el.style.width = Math.max(0, Math.min(100, pct)) + "%";
+}
+async function refreshCacheInfo() {
+  state.cacheInfo = await cacheStats();
+  renderStatus();
+}
+function isolationNote() {
+  const c = state.caps;
+  if (c.isolated) return { t: "是", cls: "ok" };
+  if (sessionStorage.getItem("ttsCoiGaveUp") || sessionStorage.getItem("ttsCoiReloaded")) {
+    return { t: "否（自动刷新后仍未开启，将单线程运行）", cls: "warn" };
+  }
+  return { t: "否（正在尝试自动刷新以开启多线程）", cls: "warn" };
+}
+function renderStatus() {
+  const c = state.caps;
+  const iso = isolationNote();
+  const last = state.last;
+  const rows = [
+    ["跨域隔离", iso.t, iso.cls],
+    ["使用线程", `${state.threads} 个（本机 ${c.hw} 核${c.isolated ? "，已多线程" : "，当前单线程"}）`, c.isolated ? "ok" : "warn"],
+    ["运算后端", "WebAssembly" + (c.webgpu ? "（本机也有 WebGPU，可选）" : "")],
+    ["当前引擎", state.engineMode === "auto" ? "自动（短句 Kokoro / 长段落 Piper）" : (state.engineMode === "piper" ? "Piper（速度快）" : "Kokoro（音质好）")],
+    ["打包体积", `Kokoro ${fmtBytes(KOKORO_MODEL_BYTES + KOKORO_WASM_BYTES + KOKORO_VOICE_BYTES + KOKORO_JS_BYTES)} + Piper ${fmtBytes(PIPER_MODEL_BYTES + PIPER_PHONEMIZE_BYTES + PIPER_ORT_BYTES)}`],
+    ["模型状态", `Kokoro ${state.ready.kokoro ? "已就绪" : "未加载"} / Piper ${state.ready.piper ? "已就绪" : "未加载"}`],
+    ["音频缓存", state.cacheInfo.count ? `${state.cacheInfo.count} 条，${fmtBytes(state.cacheInfo.bytes)}` : "尚无（读过的会存下来）", state.cacheInfo.count ? "ok" : "warn"],
+    ["首次加载", Object.keys(state.loadMs).length ? Object.entries(state.loadMs).map(([k, v]) => `${k} ${fmtMs(v)}`).join("，") : "—"],
+    ["最近一次", last ? `${last.engine} 首音 ${fmtMs(last.ttfs)} / 合成 ${fmtMs(last.totalSynth)} / 音频 ${last.totalAudio.toFixed(2)} 秒 / RTF ${last.rtf.toFixed(2)}${last.hits ? " / 缓存命中" : ""}` : "—"],
+  ];
+  const grid = document.getElementById("status-grid");
+  if (!grid) return;
+  grid.innerHTML = rows.map(([k, v, cls]) =>
+    `<div class="kv"><div class="k">${k}</div><div class="v ${cls || ""}">${v}</div></div>`
+  ).join("");
+}
+
+function bindToggles(containerId, attr, current, onChange) {
+  const box = document.getElementById(containerId);
+  for (const btn of box.querySelectorAll("button[data-val]")) {
+    btn.setAttribute("aria-pressed", btn.dataset.val === current ? "true" : "false");
+    btn.addEventListener("click", () => {
+      onChange(btn.dataset.val);
+      for (const x of box.querySelectorAll("button[data-val]")) {
+        x.setAttribute("aria-pressed", x.dataset.val === btn.dataset.val ? "true" : "false");
       }
     });
-    box.appendChild(b);
   }
 }
 
@@ -476,7 +494,14 @@ function makeItem({ titleHtml, cn, synthText, origFile, origVoices, extraNote })
     <p class="timing"></p>
     ${extraNote ? `<p class="hint">${extraNote}</p>` : ""}`;
   const timing = div.querySelector(".timing");
-  div.querySelector(".btn-synth").addEventListener("click", () => playSynth(synthText, state.voice, timing));
+  div.querySelector(".btn-synth").addEventListener("click", async () => {
+    const need = pickEngine(state.engineMode, synthText);
+    if (!state.ready[need] && !(state.engineMode === "auto" && (state.ready.kokoro || state.ready.piper))) {
+      await loadModels();
+    }
+    stopPlayback();
+    playText(synthText, timing).catch(() => {});
+  });
   const origBtn = div.querySelector(".btn-orig");
   if (origBtn) {
     origBtn.addEventListener("click", () => {
@@ -532,10 +557,32 @@ function renderLists() {
   }));
 }
 
+function updateIsoBanner() {
+  const el = document.getElementById("iso-banner");
+  if (!el) return;
+  if (state.caps.isolated) {
+    el.hidden = true;
+    el.innerHTML = "";
+    return;
+  }
+  el.hidden = false;
+  if (!window.isSecureContext) {
+    el.textContent = "当前不是安全连接，无法开启多线程。请用 https 打开。";
+    return;
+  }
+  if (sessionStorage.getItem("ttsCoiReloaded") && !state.caps.isolated) {
+    sessionStorage.setItem("ttsCoiGaveUp", "1");
+    el.innerHTML = "未能自动开启多线程（需要页面在服务工进程控制下重新加载）。当前按单线程运行，速度会慢一些。<button type=\"button\" class=\"btn-sec\" style=\"margin-left:8px;min-height:36px;padding:6px 10px\" id=\"btn-iso\">再试一次</button>";
+    el.querySelector("#btn-iso")?.addEventListener("click", () => window.__ttsRetryIsolation?.());
+    return;
+  }
+  el.textContent = "正在开启多线程加速，页面将自动刷新一次，请稍候…";
+}
+
 async function boot() {
-  installFetchInterceptor();
+  worker.postMessage({ type: "info" });
   try {
-    const res = await nativeFetch(new URL("./samples.json", import.meta.url));
+    const res = await fetch(new URL("./samples.json", import.meta.url));
     state.samples = await res.json();
   } catch (err) {
     setLoadMsg("无法读取 samples.json：" + err.message);
@@ -543,36 +590,30 @@ async function boot() {
   }
   await refreshCacheInfo();
   renderStatus();
-  voiceButtons();
+  updateIsoBanner();
+  bindToggles("voices", "voice", state.voice, (v) => { state.voice = v; });
+  bindToggles("engines", "engine", state.engineMode, (v) => { state.engineMode = v; renderStatus(); });
   renderLists();
-  document.getElementById("btn-load").addEventListener("click", () => loadModel());
-  document.getElementById("btn-stop").addEventListener("click", () => { stopPlayback(); });
-  document.getElementById("source").addEventListener("change", () => {
-    modelSource = document.getElementById("source").value;
-    log("模型来源改为", modelSource);
-  });
-  document.getElementById("btn-free").addEventListener("click", () => {
+  document.getElementById("btn-load").addEventListener("click", () => loadModels());
+  document.getElementById("btn-stop").addEventListener("click", () => stopPlayback());
+  document.getElementById("btn-prefetch").addEventListener("click", () => prefetchWords());
+  document.getElementById("btn-free").addEventListener("click", async () => {
     const text = document.getElementById("free-text").value.trim();
     const timing = document.getElementById("free-timing");
     if (!text) { timing.textContent = "请先输入英文。"; return; }
-    playSynth(text, state.voice, timing);
+    const need = pickEngine(state.engineMode, text);
+    if (!state.ready[need]) await loadModels();
+    stopPlayback();
+    playText(text, timing).catch(() => {});
   });
-  log("页面就绪", state.caps);
+  log("页面就绪 v2", { isolated: state.caps.isolated, sab: state.caps.sab, threads: state.threads, hw: state.caps.hw, ua: navigator.userAgent });
 
   window.__TTS_DEMO__ = {
-    state,
-    loadModel,
-    synthesize,
-    playSynth,
-    refreshCacheInfo,
-    detectCaps,
-    fmtBytes,
-    TOTAL_BUNDLE_BYTES,
+    state, loadModels, playText, synthOne, splitSentences, pickEngine, callWorker, cacheGet, cacheKey, refreshCacheInfo,
   };
 
   const q = new URLSearchParams(location.search);
   if (q.has("autotest")) {
-    log("autotest 模式启动");
     runAutotest().catch((err) => {
       window.__TTS_AUTOTEST__ = { ok: false, error: String(err && err.stack || err) };
       log("autotest 失败", String(err));
@@ -581,38 +622,49 @@ async function boot() {
 }
 
 async function runAutotest() {
-  const report = {
-    ok: false,
-    startedAt: new Date().toISOString(),
-    caps: state.caps,
-    userAgent: navigator.userAgent,
-    results: [],
-  };
+  const report = { ok: false, caps: { ...state.caps, threads: state.threads }, results: [] };
   window.__TTS_AUTOTEST__ = report;
-  await loadModel();
-  report.loadMs = state.loadMs;
-  report.device = state.device;
-  report.ready = state.ready;
-  if (!state.ready) {
-    report.error = "model failed to load";
-    return report;
-  }
+  const mode = new URLSearchParams(location.search).get("engine") || "both";
+  const engines = mode === "both" ? ["kokoro", "piper"] : [mode];
+  state.engineMode = engines.length === 1 ? engines[0] : "auto";
+  await loadModels();
+  report.loadMs = { ...state.loadMs };
+  report.ready = { ...state.ready };
+  report.threads = state.threads;
+  report.isolated = state.caps.isolated;
   const tests = [
-    { kind: "word", voice: "us-f", text: "apple" },
-    { kind: "word", voice: "us-m", text: "apple" },
-    { kind: "word", voice: "uk-f", text: "apple" },
-    { kind: "sentence", voice: "us-f", text: "An apple a day keeps the doctor away." },
-    { kind: "sentence", voice: "uk-f", text: "It is important to study hard." },
-    { kind: "paragraph", voice: "us-f", text: state.samples.article.text },
+    { kind: "word", text: "apple" },
+    { kind: "sentence", text: "An apple a day keeps the doctor away." },
+    { kind: "paragraph", text: state.samples.articleLong.text },
   ];
-  for (const t of tests) {
-    const r = await synthesize(t.text, t.voice);
-    const { data, ...rest } = r;
-    report.results.push({ ...t, ...rest, data: undefined, samples: rest.samples });
+  for (const engine of engines) {
+    for (const t of tests) {
+      const sents = splitSentences(t.text);
+      const t0 = performance.now();
+      let ttfs = null, totalSynth = 0, totalAudio = 0, parts = [];
+      for (let i = 0; i < sents.length; i++) {
+        const rec = await synthOne(engine, "us-f", sents[i], 1, false);
+        if (ttfs == null) ttfs = performance.now() - t0;
+        totalSynth += rec.synthMs;
+        totalAudio += rec.audioSec;
+        parts.push({ synthMs: rec.synthMs, audioSec: rec.audioSec, empty: rec.empty, sr: rec.sr, samples: rec.data.length, peak: rec.peak });
+      }
+      const wall = performance.now() - t0;
+      const rtf = totalAudio > 0 ? (totalSynth / 1000) / totalAudio : 0;
+      // cache-hit second pass for word
+      let cacheMs = null;
+      if (t.kind === "word") {
+        const t1 = performance.now();
+        const hit = await synthOne(engine, "us-f", t.text, 1, true);
+        cacheMs = performance.now() - t1;
+        report.cacheSecondMs = cacheMs;
+        report.cacheHit = !!hit.cacheHit;
+      }
+      report.results.push({ engine, ...t, ttfs, totalSynth, totalAudio, rtf, wall, parts, empty: parts.some((p) => p.empty) });
+    }
   }
-  report.ok = report.results.every((r) => !r.empty && r.samples > 1000);
-  report.finishedAt = new Date().toISOString();
-  log("autotest 结束", { ok: report.ok, n: report.results.length });
+  report.ok = report.results.every((r) => !r.empty && r.totalAudio > 0.2);
+  log("autotest 结束", report);
   return report;
 }
 

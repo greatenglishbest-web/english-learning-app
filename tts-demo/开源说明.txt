@@ -1,7 +1,10 @@
 本试听页使用的开源组件（均为允许商业使用的宽松许可）：
+
 - Kokoro-82M 模型与 kokoro-js：Apache-2.0（hexgrad / onnx-community）
-- Transformers.js、phonemizer.js：Apache-2.0（Hugging Face / Xenova）
+- Transformers.js：Apache-2.0（Hugging Face）
 - ONNX Runtime Web：MIT（Microsoft）
+- Piper 音色（en_US-amy-medium、en_US-ryan-medium、en_GB-alba-medium 的 int8 版本）：MIT（Rhasspy Piper，打包来自 sherpa-onnx）
+- piper_phonemize（浏览器音素转换）：MIT（@diffusionstudio/piper-wasm / Rhasspy）
 - coi-serviceworker：MIT（Guido Zuidhof）
 
 现场合成与现有 APP 的预录微软神经语音是两套不同的声音，仅供音质和速度对比。
