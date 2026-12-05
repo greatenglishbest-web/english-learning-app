@@ -457,6 +457,234 @@
      ],
      "answer": 2,
      "exp": "hungry 饥饿的"
+    },
+    {
+     "id": "jew39",
+     "audio": "pencil",
+     "options": [
+      "pepper",
+      "person",
+      "parcel",
+      "pencil"
+     ],
+     "answer": 3,
+     "exp": "pencil 铅笔"
+    },
+    {
+     "id": "jew40",
+     "audio": "window",
+     "options": [
+      "widen",
+      "window",
+      "winner",
+      "winter"
+     ],
+     "answer": 1,
+     "exp": "window 窗户"
+    },
+    {
+     "id": "jew41",
+     "audio": "brother",
+     "options": [
+      "breathe",
+      "bother",
+      "brother",
+      "broth"
+     ],
+     "answer": 2,
+     "exp": "brother 兄弟"
+    },
+    {
+     "id": "jew42",
+     "audio": "garden",
+     "options": [
+      "pardon",
+      "garden",
+      "guarding",
+      "harden"
+     ],
+     "answer": 1,
+     "exp": "garden 花园"
+    },
+    {
+     "id": "jew43",
+     "audio": "umbrella",
+     "options": [
+      "unable",
+      "umbrella",
+      "number",
+      "under"
+     ],
+     "answer": 1,
+     "exp": "umbrella 雨伞"
+    },
+    {
+     "id": "jew44",
+     "audio": "breakfast",
+     "options": [
+      "breakfast",
+      "break",
+      "basket",
+      "breast"
+     ],
+     "answer": 0,
+     "exp": "breakfast 早餐"
+    },
+    {
+     "id": "jew45",
+     "audio": "yesterday",
+     "options": [
+      "yesterday",
+      "tuesday",
+      "today",
+      "eastern"
+     ],
+     "answer": 0,
+     "exp": "yesterday 昨天"
+    },
+    {
+     "id": "jew46",
+     "audio": "classroom",
+     "options": [
+      "classic",
+      "classroom",
+      "classmate",
+      "classwork"
+     ],
+     "answer": 1,
+     "exp": "classroom 教室"
+    },
+    {
+     "id": "jew47",
+     "audio": "hospital",
+     "options": [
+      "host",
+      "history",
+      "hospital",
+      "hostile"
+     ],
+     "answer": 2,
+     "exp": "hospital 医院"
+    },
+    {
+     "id": "jew48",
+     "audio": "vegetable",
+     "options": [
+      "village",
+      "valuable",
+      "vegetable",
+      "vehicle"
+     ],
+     "answer": 2,
+     "exp": "vegetable 蔬菜"
+    },
+    {
+     "id": "jew49",
+     "audio": "favourite",
+     "options": [
+      "favourite",
+      "flavour",
+      "forever",
+      "fever"
+     ],
+     "answer": 0,
+     "exp": "favourite 最喜爱的"
+    },
+    {
+     "id": "jew50",
+     "audio": "weather",
+     "options": [
+      "water",
+      "weather",
+      "whether",
+      "winner"
+     ],
+     "answer": 1,
+     "exp": "weather 天气"
+    },
+    {
+     "id": "jew51",
+     "audio": "animal",
+     "options": [
+      "angle",
+      "annual",
+      "animal",
+      "ankle"
+     ],
+     "answer": 2,
+     "exp": "animal 动物"
+    },
+    {
+     "id": "jew52",
+     "audio": "parent",
+     "options": [
+      "parent",
+      "peasant",
+      "parrot",
+      "present"
+     ],
+     "answer": 0,
+     "exp": "parent 父亲或母亲"
+    },
+    {
+     "id": "jew53",
+     "audio": "student",
+     "options": [
+      "studio",
+      "study",
+      "sudden",
+      "student"
+     ],
+     "answer": 3,
+     "exp": "student 学生"
+    },
+    {
+     "id": "jew54",
+     "audio": "birthday",
+     "options": [
+      "thirsty",
+      "birdie",
+      "birthday",
+      "birth"
+     ],
+     "answer": 2,
+     "exp": "birthday 生日"
+    },
+    {
+     "id": "jew55",
+     "audio": "together",
+     "options": [
+      "through",
+      "another",
+      "toward",
+      "together"
+     ],
+     "answer": 3,
+     "exp": "together 一起"
+    },
+    {
+     "id": "jew56",
+     "audio": "afternoon",
+     "options": [
+      "afternoon",
+      "after",
+      "another",
+      "along"
+     ],
+     "answer": 0,
+     "exp": "afternoon 下午"
+    },
+    {
+     "id": "jew57",
+     "audio": "football",
+     "options": [
+      "basketball",
+      "footing",
+      "foolish",
+      "football"
+     ],
+     "answer": 3,
+     "exp": "football 足球"
     }
    ],
    "sentenceOrder": [
@@ -974,6 +1202,297 @@
       "tonight"
      ],
      "exp": "今晚电影几点开始？"
+    },
+    {
+     "id": "jes39",
+     "audio": "My sister is reading a book in her room.",
+     "words": [
+      "My",
+      "sister",
+      "is",
+      "reading",
+      "a",
+      "book",
+      "in",
+      "her",
+      "room"
+     ],
+     "exp": "我姐姐正在她的房间里看书。"
+    },
+    {
+     "id": "jes40",
+     "audio": "We play football in the playground after class.",
+     "words": [
+      "We",
+      "play",
+      "football",
+      "in",
+      "the",
+      "playground",
+      "after",
+      "class"
+     ],
+     "exp": "我们放学后在操场上踢足球。"
+    },
+    {
+     "id": "jes41",
+     "audio": "The shop near our school sells fresh fruit.",
+     "words": [
+      "The",
+      "shop",
+      "near",
+      "our",
+      "school",
+      "sells",
+      "fresh",
+      "fruit"
+     ],
+     "exp": "我们学校附近的商店卖新鲜水果。"
+    },
+    {
+     "id": "jes42",
+     "audio": "I help my mother wash the dishes after dinner.",
+     "words": [
+      "I",
+      "help",
+      "my",
+      "mother",
+      "wash",
+      "the",
+      "dishes",
+      "after",
+      "dinner"
+     ],
+     "exp": "晚饭后我帮妈妈洗碗。"
+    },
+    {
+     "id": "jes43",
+     "audio": "He rides his bike to the park every Sunday.",
+     "words": [
+      "He",
+      "rides",
+      "his",
+      "bike",
+      "to",
+      "the",
+      "park",
+      "every",
+      "Sunday"
+     ],
+     "exp": "他每个星期天骑自行车去公园。"
+    },
+    {
+     "id": "jes44",
+     "audio": "There is a big tree in front of our classroom.",
+     "words": [
+      "There",
+      "is",
+      "a",
+      "big",
+      "tree",
+      "in",
+      "front",
+      "of",
+      "our",
+      "classroom"
+     ],
+     "exp": "我们教室前面有一棵大树。"
+    },
+    {
+     "id": "jes45",
+     "audio": "Please put your bag under the desk.",
+     "words": [
+      "Please",
+      "put",
+      "your",
+      "bag",
+      "under",
+      "the",
+      "desk"
+     ],
+     "exp": "请把你的包放在课桌下面。"
+    },
+    {
+     "id": "jes46",
+     "audio": "She bought a new pencil case yesterday.",
+     "words": [
+      "She",
+      "bought",
+      "a",
+      "new",
+      "pencil",
+      "case",
+      "yesterday"
+     ],
+     "exp": "她昨天买了一个新铅笔盒。"
+    },
+    {
+     "id": "jes47",
+     "audio": "The children are drawing pictures with crayons.",
+     "words": [
+      "The",
+      "children",
+      "are",
+      "drawing",
+      "pictures",
+      "with",
+      "crayons"
+     ],
+     "exp": "孩子们正在用蜡笔画画。"
+    },
+    {
+     "id": "jes48",
+     "audio": "It is time to go to bed now.",
+     "words": [
+      "It",
+      "is",
+      "time",
+      "to",
+      "go",
+      "to",
+      "bed",
+      "now"
+     ],
+     "exp": "现在该上床睡觉了。"
+    },
+    {
+     "id": "jes49",
+     "audio": "My uncle works in a hospital in the city.",
+     "words": [
+      "My",
+      "uncle",
+      "works",
+      "in",
+      "a",
+      "hospital",
+      "in",
+      "the",
+      "city"
+     ],
+     "exp": "我叔叔在城里的一家医院工作。"
+    },
+    {
+     "id": "jes50",
+     "audio": "We had a picnic by the river last weekend.",
+     "words": [
+      "We",
+      "had",
+      "a",
+      "picnic",
+      "by",
+      "the",
+      "river",
+      "last",
+      "weekend"
+     ],
+     "exp": "上周末我们在河边野餐了。"
+    },
+    {
+     "id": "jes51",
+     "audio": "The little boy is looking for his lost cat.",
+     "words": [
+      "The",
+      "little",
+      "boy",
+      "is",
+      "looking",
+      "for",
+      "his",
+      "lost",
+      "cat"
+     ],
+     "exp": "小男孩正在找他丢失的猫。"
+    },
+    {
+     "id": "jes52",
+     "audio": "Can you tell me the way to the museum?",
+     "words": [
+      "Can",
+      "you",
+      "tell",
+      "me",
+      "the",
+      "way",
+      "to",
+      "the",
+      "museum"
+     ],
+     "exp": "你能告诉我去博物馆怎么走吗？"
+    },
+    {
+     "id": "jes53",
+     "audio": "She always says hello to her neighbours.",
+     "words": [
+      "She",
+      "always",
+      "says",
+      "hello",
+      "to",
+      "her",
+      "neighbours"
+     ],
+     "exp": "她总是向邻居问好。"
+    },
+    {
+     "id": "jes54",
+     "audio": "I need to buy some bread and milk.",
+     "words": [
+      "I",
+      "need",
+      "to",
+      "buy",
+      "some",
+      "bread",
+      "and",
+      "milk"
+     ],
+     "exp": "我需要买一些面包和牛奶。"
+    },
+    {
+     "id": "jes55",
+     "audio": "The sun is shining and the sky is blue.",
+     "words": [
+      "The",
+      "sun",
+      "is",
+      "shining",
+      "and",
+      "the",
+      "sky",
+      "is",
+      "blue"
+     ],
+     "exp": "阳光灿烂，天空是蓝色的。"
+    },
+    {
+     "id": "jes56",
+     "audio": "He forgot his homework at home this morning.",
+     "words": [
+      "He",
+      "forgot",
+      "his",
+      "homework",
+      "at",
+      "home",
+      "this",
+      "morning"
+     ],
+     "exp": "他今天早上把作业忘在家里了。"
+    },
+    {
+     "id": "jes57",
+     "audio": "Let's meet at the school gate at eight.",
+     "words": [
+      "Let's",
+      "meet",
+      "at",
+      "the",
+      "school",
+      "gate",
+      "at",
+      "eight"
+     ],
+     "exp": "我们八点在学校门口见面吧。"
     }
    ],
    "passage": [
@@ -1485,6 +2004,293 @@
        "exp": "Very happy."
       }
      ]
+    },
+    {
+     "id": "jep14",
+     "title": "A School Library",
+     "audio": "Our school library opens at eight in the morning and closes at five in the afternoon. Students can borrow up to three books each time and keep them for two weeks. If you are late, you need to pay a small fine. There is also a reading room where you can do your homework quietly.",
+     "transcript": "Our school library opens at eight in the morning and closes at five in the afternoon. Students can borrow up to three books each time and keep them for two weeks. If you are late, you need to pay a small fine. There is also a reading room where you can do your homework quietly.",
+     "questions": [
+      {
+       "q": "When does the library open?",
+       "options": [
+        "At nine in the morning.",
+        "At eight in the morning.",
+        "At five in the afternoon.",
+        "At seven in the morning."
+       ],
+       "answer": 1,
+       "exp": "At eight in the morning."
+      },
+      {
+       "q": "How many books can a student borrow each time?",
+       "options": [
+        "Three books.",
+        "One book.",
+        "Ten books.",
+        "Five books."
+       ],
+       "answer": 0,
+       "exp": "Three books."
+      },
+      {
+       "q": "What happens if you return a book late?",
+       "options": [
+        "You cannot come again.",
+        "Nothing happens.",
+        "You pay a small fine.",
+        "You must buy the book."
+       ],
+       "answer": 2,
+       "exp": "You pay a small fine."
+      }
+     ]
+    },
+    {
+     "id": "jep15",
+     "title": "Tom's Morning",
+     "audio": "Tom gets up at half past six every weekday. He washes his face, eats breakfast and then walks to school with his sister. School starts at eight o'clock. Tom likes the morning because the streets are quiet and the air is fresh.",
+     "transcript": "Tom gets up at half past six every weekday. He washes his face, eats breakfast and then walks to school with his sister. School starts at eight o'clock. Tom likes the morning because the streets are quiet and the air is fresh.",
+     "questions": [
+      {
+       "q": "What time does Tom get up on weekdays?",
+       "options": [
+        "At seven o'clock.",
+        "At half past seven.",
+        "At half past six.",
+        "At six o'clock."
+       ],
+       "answer": 2,
+       "exp": "At half past six."
+      },
+      {
+       "q": "How does Tom go to school?",
+       "options": [
+        "He walks with his sister.",
+        "He takes a bus.",
+        "He rides a bike alone.",
+        "His father drives him."
+       ],
+       "answer": 0,
+       "exp": "He walks with his sister."
+      },
+      {
+       "q": "Why does Tom like the morning?",
+       "options": [
+        "He doesn't have classes.",
+        "The streets are quiet and the air is fresh.",
+        "He can watch TV.",
+        "He can sleep longer."
+       ],
+       "answer": 1,
+       "exp": "The streets are quiet and the air is fresh."
+      }
+     ]
+    },
+    {
+     "id": "jep16",
+     "title": "The School Concert",
+     "audio": "Next Friday evening our school will hold a concert in the hall. Students from every grade will sing, dance or play music. Tickets are free for students and five yuan for parents. The concert starts at seven and finishes at about half past eight.",
+     "transcript": "Next Friday evening our school will hold a concert in the hall. Students from every grade will sing, dance or play music. Tickets are free for students and five yuan for parents. The concert starts at seven and finishes at about half past eight.",
+     "questions": [
+      {
+       "q": "Where will the concert be held?",
+       "options": [
+        "In a park.",
+        "In the playground.",
+        "In the classroom.",
+        "In the school hall."
+       ],
+       "answer": 3,
+       "exp": "In the school hall."
+      },
+      {
+       "q": "How much is a ticket for parents?",
+       "options": [
+        "Twenty yuan.",
+        "Ten yuan.",
+        "Five yuan.",
+        "Free."
+       ],
+       "answer": 2,
+       "exp": "Five yuan."
+      },
+      {
+       "q": "When does the concert start?",
+       "options": [
+        "At half past eight.",
+        "At seven.",
+        "At six.",
+        "At eight."
+       ],
+       "answer": 1,
+       "exp": "At seven."
+      }
+     ]
+    },
+    {
+     "id": "jep17",
+     "title": "Feeding the Birds",
+     "audio": "Every morning Grandma Li puts some bread and water in her garden for the birds. Many little birds come to eat. She says we should be kind to animals. The children in the neighbourhood often come to watch the birds with her.",
+     "transcript": "Every morning Grandma Li puts some bread and water in her garden for the birds. Many little birds come to eat. She says we should be kind to animals. The children in the neighbourhood often come to watch the birds with her.",
+     "questions": [
+      {
+       "q": "What does Grandma Li put in the garden?",
+       "options": [
+        "Bread and water.",
+        "Milk and fruit.",
+        "Rice and meat.",
+        "Only flowers."
+       ],
+       "answer": 0,
+       "exp": "Bread and water."
+      },
+      {
+       "q": "Who often comes to watch the birds?",
+       "options": [
+        "Only her husband.",
+        "The children in the neighbourhood.",
+        "Nobody.",
+        "The teachers."
+       ],
+       "answer": 1,
+       "exp": "The children in the neighbourhood."
+      },
+      {
+       "q": "What does she want people to do?",
+       "options": [
+        "Keep cats only.",
+        "Catch the birds.",
+        "Close the garden.",
+        "Be kind to animals."
+       ],
+       "answer": 3,
+       "exp": "Be kind to animals."
+      }
+     ]
+    },
+    {
+     "id": "jep18",
+     "title": "A New Bike",
+     "audio": "Lily's old bike was broken, so her parents bought her a new one for her birthday. The bike is blue and has a small basket in the front. Lily now rides to school in fifteen minutes. She is very happy and takes good care of the bike.",
+     "transcript": "Lily's old bike was broken, so her parents bought her a new one for her birthday. The bike is blue and has a small basket in the front. Lily now rides to school in fifteen minutes. She is very happy and takes good care of the bike.",
+     "questions": [
+      {
+       "q": "Why did Lily get a new bike?",
+       "options": [
+        "She moved house.",
+        "Her old bike was broken.",
+        "She lost her old bike.",
+        "She won a prize."
+       ],
+       "answer": 1,
+       "exp": "Her old bike was broken."
+      },
+      {
+       "q": "What colour is the new bike?",
+       "options": [
+        "Green.",
+        "Black.",
+        "Red.",
+        "Blue."
+       ],
+       "answer": 3,
+       "exp": "Blue."
+      },
+      {
+       "q": "How long does it take Lily to ride to school?",
+       "options": [
+        "Five minutes.",
+        "Half an hour.",
+        "Fifteen minutes.",
+        "Fifty minutes."
+       ],
+       "answer": 2,
+       "exp": "Fifteen minutes."
+      }
+     ]
+    },
+    {
+     "id": "jep19",
+     "title": "Saturday Market",
+     "audio": "There is a market near my home every Saturday morning. Farmers sell vegetables, fruit, eggs and flowers. My mother and I usually go there at nine. We buy what we need for the week. The market is noisy but full of fresh food.",
+     "transcript": "There is a market near my home every Saturday morning. Farmers sell vegetables, fruit, eggs and flowers. My mother and I usually go there at nine. We buy what we need for the week. The market is noisy but full of fresh food.",
+     "questions": [
+      {
+       "q": "When is the market open?",
+       "options": [
+        "Every Sunday afternoon.",
+        "Every weekday.",
+        "Every Saturday morning.",
+        "Only in the evening."
+       ],
+       "answer": 2,
+       "exp": "Every Saturday morning."
+      },
+      {
+       "q": "What do farmers sell?",
+       "options": [
+        "Vegetables, fruit, eggs and flowers.",
+        "Clothes and shoes only.",
+        "Tickets and maps.",
+        "Books and pens."
+       ],
+       "answer": 0,
+       "exp": "Vegetables, fruit, eggs and flowers."
+      },
+      {
+       "q": "What time do they usually go?",
+       "options": [
+        "At seven.",
+        "At nine.",
+        "At noon.",
+        "At five."
+       ],
+       "answer": 1,
+       "exp": "At nine."
+      }
+     ]
+    },
+    {
+     "id": "jep20",
+     "title": "Lost and Found",
+     "audio": "Yesterday I found a red schoolbag on the playground. There was a maths book, a water bottle and a student card inside. The name on the card was Chen Hao, Class Three. I took the bag to the teachers' office. Chen Hao was very glad to get it back.",
+     "transcript": "Yesterday I found a red schoolbag on the playground. There was a maths book, a water bottle and a student card inside. The name on the card was Chen Hao, Class Three. I took the bag to the teachers' office. Chen Hao was very glad to get it back.",
+     "questions": [
+      {
+       "q": "Where was the schoolbag found?",
+       "options": [
+        "On the bus.",
+        "In the library.",
+        "On the playground.",
+        "In the classroom."
+       ],
+       "answer": 2,
+       "exp": "On the playground."
+      },
+      {
+       "q": "What class is Chen Hao in?",
+       "options": [
+        "Class Three.",
+        "Class Two.",
+        "Class One.",
+        "Class Four."
+       ],
+       "answer": 0,
+       "exp": "Class Three."
+      },
+      {
+       "q": "Where did the speaker take the bag?",
+       "options": [
+        "To the teachers' office.",
+        "To Chen Hao's home.",
+        "To the library.",
+        "To the police station."
+       ],
+       "answer": 0,
+       "exp": "To the teachers' office."
+      }
+     ]
     }
    ]
   },
@@ -1945,6 +2751,234 @@
      ],
      "answer": 3,
      "exp": "pollution 污染"
+    },
+    {
+     "id": "jmw39",
+     "audio": "dictionary",
+     "options": [
+      "direction",
+      "discussion",
+      "dictionary",
+      "discovery"
+     ],
+     "answer": 2,
+     "exp": "dictionary 词典"
+    },
+    {
+     "id": "jmw40",
+     "audio": "invitation",
+     "options": [
+      "information",
+      "invitation",
+      "invention",
+      "inflammation"
+     ],
+     "answer": 1,
+     "exp": "invitation 邀请"
+    },
+    {
+     "id": "jmw41",
+     "audio": "passenger",
+     "options": [
+      "manager",
+      "passage",
+      "passenger",
+      "message"
+     ],
+     "answer": 2,
+     "exp": "passenger 乘客"
+    },
+    {
+     "id": "jmw42",
+     "audio": "excellent",
+     "options": [
+      "excellent",
+      "exit",
+      "absent",
+      "excited"
+     ],
+     "answer": 0,
+     "exp": "excellent 优秀的"
+    },
+    {
+     "id": "jmw43",
+     "audio": "neighbourhood",
+     "options": [
+      "neighbourhood",
+      "neighbour",
+      "background",
+      "childhood"
+     ],
+     "answer": 0,
+     "exp": "neighbourhood 街区；附近"
+    },
+    {
+     "id": "jmw44",
+     "audio": "comfortable",
+     "options": [
+      "comfortable",
+      "countable",
+      "comparable",
+      "capable"
+     ],
+     "answer": 0,
+     "exp": "comfortable 舒适的"
+    },
+    {
+     "id": "jmw45",
+     "audio": "conversation",
+     "options": [
+      "conservation",
+      "convention",
+      "conversion",
+      "conversation"
+     ],
+     "answer": 3,
+     "exp": "conversation 对话"
+    },
+    {
+     "id": "jmw46",
+     "audio": "experiment",
+     "options": [
+      "expert",
+      "experiment",
+      "explain",
+      "experience"
+     ],
+     "answer": 1,
+     "exp": "experiment 实验"
+    },
+    {
+     "id": "jmw47",
+     "audio": "convenient",
+     "options": [
+      "conversation",
+      "convenient",
+      "content",
+      "conventional"
+     ],
+     "answer": 1,
+     "exp": "convenient 方便的"
+    },
+    {
+     "id": "jmw48",
+     "audio": "disappointed",
+     "options": [
+      "appointed",
+      "disappointed",
+      "disappointing",
+      "disappeared"
+     ],
+     "answer": 1,
+     "exp": "disappointed 失望的"
+    },
+    {
+     "id": "jmw49",
+     "audio": "colourful",
+     "options": [
+      "colour",
+      "careful",
+      "powerful",
+      "colourful"
+     ],
+     "answer": 3,
+     "exp": "colourful 色彩丰富的"
+    },
+    {
+     "id": "jmw50",
+     "audio": "immediately",
+     "options": [
+      "intermediate",
+      "intimate",
+      "immediately",
+      "immigrant"
+     ],
+     "answer": 2,
+     "exp": "immediately 立刻"
+    },
+    {
+     "id": "jmw51",
+     "audio": "pronunciation",
+     "options": [
+      "pronounce",
+      "production",
+      "pronunciation",
+      "punctuation"
+     ],
+     "answer": 2,
+     "exp": "pronunciation 发音"
+    },
+    {
+     "id": "jmw52",
+     "audio": "introduction",
+     "options": [
+      "introduction",
+      "instruction",
+      "invention",
+      "production"
+     ],
+     "answer": 0,
+     "exp": "introduction 介绍；引言"
+    },
+    {
+     "id": "jmw53",
+     "audio": "mysterious",
+     "options": [
+      "serious",
+      "mystery",
+      "mysterious",
+      "curious"
+     ],
+     "answer": 2,
+     "exp": "mysterious 神秘的"
+    },
+    {
+     "id": "jmw54",
+     "audio": "photographer",
+     "options": [
+      "photograph",
+      "geography",
+      "paragraph",
+      "photographer"
+     ],
+     "answer": 3,
+     "exp": "photographer 摄影师"
+    },
+    {
+     "id": "jmw55",
+     "audio": "entertainment",
+     "options": [
+      "environment",
+      "appointment",
+      "introduction",
+      "entertainment"
+     ],
+     "answer": 3,
+     "exp": "entertainment 娱乐"
+    },
+    {
+     "id": "jmw56",
+     "audio": "transportation",
+     "options": [
+      "transportation",
+      "translation",
+      "plantation",
+      "transformation"
+     ],
+     "answer": 0,
+     "exp": "transportation 交通；运输"
+    },
+    {
+     "id": "jmw57",
+     "audio": "volunteer",
+     "options": [
+      "volume",
+      "volunteer",
+      "dolphin",
+      "voluntary"
+     ],
+     "answer": 1,
+     "exp": "volunteer 志愿者"
     }
    ],
    "sentenceOrder": [
@@ -2548,6 +3582,324 @@
       "river"
      ],
      "exp": "我的祖父母住在河边的一个小村庄里。"
+    },
+    {
+     "id": "jms39",
+     "audio": "The students were excited about the school trip next month.",
+     "words": [
+      "The",
+      "students",
+      "were",
+      "excited",
+      "about",
+      "the",
+      "school",
+      "trip",
+      "next",
+      "month"
+     ],
+     "exp": "学生们对下个月的学校旅行感到很兴奋。"
+    },
+    {
+     "id": "jms40",
+     "audio": "If you want to keep fit you should exercise every day.",
+     "words": [
+      "If",
+      "you",
+      "want",
+      "to",
+      "keep",
+      "fit",
+      "you",
+      "should",
+      "exercise",
+      "every",
+      "day"
+     ],
+     "exp": "如果你想保持健康，就应该每天锻炼。"
+    },
+    {
+     "id": "jms41",
+     "audio": "She has collected many stamps from different countries.",
+     "words": [
+      "She",
+      "has",
+      "collected",
+      "many",
+      "stamps",
+      "from",
+      "different",
+      "countries"
+     ],
+     "exp": "她收集了许多来自不同国家的邮票。"
+    },
+    {
+     "id": "jms42",
+     "audio": "We must finish the group project before Friday afternoon.",
+     "words": [
+      "We",
+      "must",
+      "finish",
+      "the",
+      "group",
+      "project",
+      "before",
+      "Friday",
+      "afternoon"
+     ],
+     "exp": "我们必须在周五下午之前完成小组课题。"
+    },
+    {
+     "id": "jms43",
+     "audio": "My father taught me how to ride a bicycle last summer.",
+     "words": [
+      "My",
+      "father",
+      "taught",
+      "me",
+      "how",
+      "to",
+      "ride",
+      "a",
+      "bicycle",
+      "last",
+      "summer"
+     ],
+     "exp": "去年夏天爸爸教我骑自行车。"
+    },
+    {
+     "id": "jms44",
+     "audio": "The new shopping centre is about twenty minutes from here.",
+     "words": [
+      "The",
+      "new",
+      "shopping",
+      "centre",
+      "is",
+      "about",
+      "twenty",
+      "minutes",
+      "from",
+      "here"
+     ],
+     "exp": "新的购物中心离这里大约二十分钟路程。"
+    },
+    {
+     "id": "jms45",
+     "audio": "He was late for class because the bus broke down.",
+     "words": [
+      "He",
+      "was",
+      "late",
+      "for",
+      "class",
+      "because",
+      "the",
+      "bus",
+      "broke",
+      "down"
+     ],
+     "exp": "因为公交车坏了，他上课迟到了。"
+    },
+    {
+     "id": "jms46",
+     "audio": "You had better take an umbrella with you today.",
+     "words": [
+      "You",
+      "had",
+      "better",
+      "take",
+      "an",
+      "umbrella",
+      "with",
+      "you",
+      "today"
+     ],
+     "exp": "你今天最好带把伞。"
+    },
+    {
+     "id": "jms47",
+     "audio": "There are more than two thousand books in our school library.",
+     "words": [
+      "There",
+      "are",
+      "more",
+      "than",
+      "two",
+      "thousand",
+      "books",
+      "in",
+      "our",
+      "school",
+      "library"
+     ],
+     "exp": "我们学校图书馆有两千多本书。"
+    },
+    {
+     "id": "jms48",
+     "audio": "The doctor told him to drink more water and rest well.",
+     "words": [
+      "The",
+      "doctor",
+      "told",
+      "him",
+      "to",
+      "drink",
+      "more",
+      "water",
+      "and",
+      "rest",
+      "well"
+     ],
+     "exp": "医生让他多喝水并好好休息。"
+    },
+    {
+     "id": "jms49",
+     "audio": "I have never seen such a beautiful garden before.",
+     "words": [
+      "I",
+      "have",
+      "never",
+      "seen",
+      "such",
+      "a",
+      "beautiful",
+      "garden",
+      "before"
+     ],
+     "exp": "我以前从未见过这么美丽的花园。"
+    },
+    {
+     "id": "jms50",
+     "audio": "They will visit their grandparents during the spring holiday.",
+     "words": [
+      "They",
+      "will",
+      "visit",
+      "their",
+      "grandparents",
+      "during",
+      "the",
+      "spring",
+      "holiday"
+     ],
+     "exp": "他们将在春假期间去看望祖父母。"
+    },
+    {
+     "id": "jms51",
+     "audio": "Please remember to turn off the lights when you leave.",
+     "words": [
+      "Please",
+      "remember",
+      "to",
+      "turn",
+      "off",
+      "the",
+      "lights",
+      "when",
+      "you",
+      "leave"
+     ],
+     "exp": "离开时请记得关灯。"
+    },
+    {
+     "id": "jms52",
+     "audio": "The movie we watched last night was very interesting.",
+     "words": [
+      "The",
+      "movie",
+      "we",
+      "watched",
+      "last",
+      "night",
+      "was",
+      "very",
+      "interesting"
+     ],
+     "exp": "我们昨晚看的电影非常有趣。"
+    },
+    {
+     "id": "jms53",
+     "audio": "She is looking forward to meeting her pen friend.",
+     "words": [
+      "She",
+      "is",
+      "looking",
+      "forward",
+      "to",
+      "meeting",
+      "her",
+      "pen",
+      "friend"
+     ],
+     "exp": "她正盼望着与笔友见面。"
+    },
+    {
+     "id": "jms54",
+     "audio": "It took us three hours to climb to the top.",
+     "words": [
+      "It",
+      "took",
+      "us",
+      "three",
+      "hours",
+      "to",
+      "climb",
+      "to",
+      "the",
+      "top"
+     ],
+     "exp": "我们花了三个小时才爬到山顶。"
+    },
+    {
+     "id": "jms55",
+     "audio": "The teacher asked us not to talk during the exam.",
+     "words": [
+      "The",
+      "teacher",
+      "asked",
+      "us",
+      "not",
+      "to",
+      "talk",
+      "during",
+      "the",
+      "exam"
+     ],
+     "exp": "老师要求我们考试期间不要讲话。"
+    },
+    {
+     "id": "jms56",
+     "audio": "Many families in this town grow vegetables in their gardens.",
+     "words": [
+      "Many",
+      "families",
+      "in",
+      "this",
+      "town",
+      "grow",
+      "vegetables",
+      "in",
+      "their",
+      "gardens"
+     ],
+     "exp": "这个镇上的许多家庭在园子里种蔬菜。"
+    },
+    {
+     "id": "jms57",
+     "audio": "He practised the piano for an hour after school.",
+     "words": [
+      "He",
+      "practised",
+      "the",
+      "piano",
+      "for",
+      "an",
+      "hour",
+      "after",
+      "school"
+     ],
+     "exp": "他放学后练了一个小时钢琴。"
     }
    ],
    "passage": [
@@ -3157,6 +4509,370 @@
        "exp": "The school throws away much less rubbish."
       }
      ]
+    },
+    {
+     "id": "jmp14",
+     "title": "A School Garden",
+     "audio": "Last spring our class made a small garden behind the classroom building. We planted tomatoes, beans and flowers. Everyone had a job: some watered the plants, some pulled out weeds, and others made signs. In June we picked the first tomatoes and shared them with our teachers. We learned that plants need care every day, just like studies.",
+     "transcript": "Last spring our class made a small garden behind the classroom building. We planted tomatoes, beans and flowers. Everyone had a job: some watered the plants, some pulled out weeds, and others made signs. In June we picked the first tomatoes and shared them with our teachers. We learned that plants need care every day, just like studies.",
+     "questions": [
+      {
+       "q": "Where is the class garden?",
+       "options": [
+        "On the playground.",
+        "On the roof.",
+        "In front of the school gate.",
+        "Behind the classroom building."
+       ],
+       "answer": 3,
+       "exp": "Behind the classroom building."
+      },
+      {
+       "q": "What did they plant?",
+       "options": [
+        "Nothing but grass.",
+        "Only trees.",
+        "Rice and wheat.",
+        "Tomatoes, beans and flowers."
+       ],
+       "answer": 3,
+       "exp": "Tomatoes, beans and flowers."
+      },
+      {
+       "q": "When did they pick the first tomatoes?",
+       "options": [
+        "In September.",
+        "In June.",
+        "In March.",
+        "In December."
+       ],
+       "answer": 1,
+       "exp": "In June."
+      },
+      {
+       "q": "What lesson did they learn?",
+       "options": [
+        "Plants need care every day.",
+        "Gardening is a waste of time.",
+        "Tomatoes grow in winter.",
+        "Teachers should do all the work."
+       ],
+       "answer": 0,
+       "exp": "Plants need care every day."
+      }
+     ]
+    },
+    {
+     "id": "jmp15",
+     "title": "The Lost Camera",
+     "audio": "Mr Wang took his class to the science museum on Thursday. After they returned, he found that his camera was missing. He asked the students if anyone had seen it. The next morning, a museum worker called the school. The camera had been left on a bench near the dinosaur show. Mr Wang was thankful and went to collect it after work.",
+     "transcript": "Mr Wang took his class to the science museum on Thursday. After they returned, he found that his camera was missing. He asked the students if anyone had seen it. The next morning, a museum worker called the school. The camera had been left on a bench near the dinosaur show. Mr Wang was thankful and went to collect it after work.",
+     "questions": [
+      {
+       "q": "Where did the class go on Thursday?",
+       "options": [
+        "To the zoo.",
+        "To the cinema.",
+        "To the park.",
+        "To the science museum."
+       ],
+       "answer": 3,
+       "exp": "To the science museum."
+      },
+      {
+       "q": "What was missing?",
+       "options": [
+        "A student's bag.",
+        "The class flag.",
+        "A book.",
+        "Mr Wang's camera."
+       ],
+       "answer": 3,
+       "exp": "Mr Wang's camera."
+      },
+      {
+       "q": "Where was the camera found?",
+       "options": [
+        "In a classroom.",
+        "On a bench near the dinosaur show.",
+        "On the school bus.",
+        "At the ticket office."
+       ],
+       "answer": 1,
+       "exp": "On a bench near the dinosaur show."
+      },
+      {
+       "q": "When did Mr Wang collect the camera?",
+       "options": [
+        "A month later.",
+        "Immediately on Thursday.",
+        "After work the next day.",
+        "The next weekend."
+       ],
+       "answer": 2,
+       "exp": "After work the next day."
+      }
+     ]
+    },
+    {
+     "id": "jmp16",
+     "title": "A Rainy Sports Day",
+     "audio": "Our school sports day was planned for last Friday, but it rained heavily in the morning. The teachers decided to move all the races to the next Monday, when the weather would be better. Some students were disappointed, but they used Friday afternoon to practise in the gym. On Monday the sun came out, and the sports day was a great success.",
+     "transcript": "Our school sports day was planned for last Friday, but it rained heavily in the morning. The teachers decided to move all the races to the next Monday, when the weather would be better. Some students were disappointed, but they used Friday afternoon to practise in the gym. On Monday the sun came out, and the sports day was a great success.",
+     "questions": [
+      {
+       "q": "Why was sports day moved?",
+       "options": [
+        "The playground was being repaired.",
+        "A teacher was ill.",
+        "It rained heavily on Friday morning.",
+        "Too few students came."
+       ],
+       "answer": 2,
+       "exp": "It rained heavily on Friday morning."
+      },
+      {
+       "q": "When was sports day finally held?",
+       "options": [
+        "The following Monday.",
+        "The same afternoon.",
+        "The next month.",
+        "The following Friday."
+       ],
+       "answer": 0,
+       "exp": "The following Monday."
+      },
+      {
+       "q": "What did students do on Friday afternoon?",
+       "options": [
+        "They cleaned the playground.",
+        "They had a party.",
+        "They went home early.",
+        "They practised in the gym."
+       ],
+       "answer": 3,
+       "exp": "They practised in the gym."
+      },
+      {
+       "q": "How was the sports day on Monday?",
+       "options": [
+        "It was still rainy.",
+        "It was cancelled again.",
+        "Nobody came.",
+        "It was a great success."
+       ],
+       "answer": 3,
+       "exp": "It was a great success."
+      }
+     ]
+    },
+    {
+     "id": "jmp17",
+     "title": "Anna Helps at Home",
+     "audio": "After her mother started a new evening job, 14-year-old Anna began to help more at home. She cooks simple meals on weekdays and washes the dishes. Her younger brother sets the table and takes out the rubbish. Their father said the family is proud of them. Anna says she used to think housework was boring, but now she feels she is really helping.",
+     "transcript": "After her mother started a new evening job, 14-year-old Anna began to help more at home. She cooks simple meals on weekdays and washes the dishes. Her younger brother sets the table and takes out the rubbish. Their father said the family is proud of them. Anna says she used to think housework was boring, but now she feels she is really helping.",
+     "questions": [
+      {
+       "q": "Why does Anna help more at home?",
+       "options": [
+        "Her mother started a new evening job.",
+        "She wants more pocket money.",
+        "Her father is away.",
+        "Her teacher asked her to."
+       ],
+       "answer": 0,
+       "exp": "Her mother started a new evening job."
+      },
+      {
+       "q": "What does Anna do on weekdays?",
+       "options": [
+        "She only does her homework.",
+        "She looks after a neighbour's baby.",
+        "She works in a shop.",
+        "She cooks simple meals and washes dishes."
+       ],
+       "answer": 3,
+       "exp": "She cooks simple meals and washes dishes."
+      },
+      {
+       "q": "What does her brother do?",
+       "options": [
+        "He sets the table and takes out the rubbish.",
+        "He cooks all the meals.",
+        "He does nothing.",
+        "He walks the dog only."
+       ],
+       "answer": 0,
+       "exp": "He sets the table and takes out the rubbish."
+      },
+      {
+       "q": "How does Anna feel now?",
+       "options": [
+        "She wants to stop.",
+        "She feels she is really helping.",
+        "She is angry with her mother.",
+        "She thinks housework is still boring."
+       ],
+       "answer": 1,
+       "exp": "She feels she is really helping."
+      }
+     ]
+    },
+    {
+     "id": "jmp18",
+     "title": "The English Corner",
+     "audio": "Every Wednesday after school, an English corner is held under the big tree in the yard. A foreign teacher and some senior students come to talk with anyone who wants to practise. You can speak about hobbies, school life or the news. Last week more than forty students joined in. Many say they are less shy about speaking English now.",
+     "transcript": "Every Wednesday after school, an English corner is held under the big tree in the yard. A foreign teacher and some senior students come to talk with anyone who wants to practise. You can speak about hobbies, school life or the news. Last week more than forty students joined in. Many say they are less shy about speaking English now.",
+     "questions": [
+      {
+       "q": "When is the English corner held?",
+       "options": [
+        "Every Monday morning.",
+        "Every Wednesday after school.",
+        "Only on weekends.",
+        "Every day at noon."
+       ],
+       "answer": 1,
+       "exp": "Every Wednesday after school."
+      },
+      {
+       "q": "Where is it held?",
+       "options": [
+        "In the library.",
+        "In the hall.",
+        "Under the big tree in the yard.",
+        "In a classroom."
+       ],
+       "answer": 2,
+       "exp": "Under the big tree in the yard."
+      },
+      {
+       "q": "How many students joined last week?",
+       "options": [
+        "Exactly twenty.",
+        "About ten.",
+        "More than forty.",
+        "Fewer than five."
+       ],
+       "answer": 2,
+       "exp": "More than forty."
+      },
+      {
+       "q": "How do many students feel now?",
+       "options": [
+        "They only want to listen.",
+        "They feel more nervous.",
+        "They want to stop going.",
+        "They are less shy about speaking English."
+       ],
+       "answer": 3,
+       "exp": "They are less shy about speaking English."
+      }
+     ]
+    },
+    {
+     "id": "jmp19",
+     "title": "A Visit to the Fire Station",
+     "audio": "Class Two visited the local fire station last Tuesday. A firefighter showed them the trucks, the uniforms and the long water hoses. He told the students that they should stay low if there is smoke, and never hide under a bed. The students also learned the emergency number. Before leaving, they took a group photo in front of a red fire engine.",
+     "transcript": "Class Two visited the local fire station last Tuesday. A firefighter showed them the trucks, the uniforms and the long water hoses. He told the students that they should stay low if there is smoke, and never hide under a bed. The students also learned the emergency number. Before leaving, they took a group photo in front of a red fire engine.",
+     "questions": [
+      {
+       "q": "When did Class Two visit the fire station?",
+       "options": [
+        "Yesterday morning.",
+        "Last Tuesday.",
+        "Last weekend.",
+        "Last Thursday."
+       ],
+       "answer": 1,
+       "exp": "Last Tuesday."
+      },
+      {
+       "q": "What should you do if there is smoke?",
+       "options": [
+        "Stay low.",
+        "Run upstairs.",
+        "Hide under a bed.",
+        "Open all windows at once."
+       ],
+       "answer": 0,
+       "exp": "Stay low."
+      },
+      {
+       "q": "What else did they learn?",
+       "options": [
+        "How to drive a truck.",
+        "A new song.",
+        "How to cook.",
+        "The emergency number."
+       ],
+       "answer": 3,
+       "exp": "The emergency number."
+      },
+      {
+       "q": "Where was the group photo taken?",
+       "options": [
+        "In front of a red fire engine.",
+        "In a park.",
+        "In the classroom.",
+        "At the school gate."
+       ],
+       "answer": 0,
+       "exp": "In front of a red fire engine."
+      }
+     ]
+    },
+    {
+     "id": "jmp20",
+     "title": "Grandpa's Story Night",
+     "audio": "Every Saturday evening, Grandpa tells stories to the children in his building. Sometimes the stories are about his life in the countryside; sometimes they are old folk tales. The children sit on mats in the yard and drink tea. Last Saturday he told a story about a clever rabbit, and everyone laughed. Parents say the story night brings the neighbours closer.",
+     "transcript": "Every Saturday evening, Grandpa tells stories to the children in his building. Sometimes the stories are about his life in the countryside; sometimes they are old folk tales. The children sit on mats in the yard and drink tea. Last Saturday he told a story about a clever rabbit, and everyone laughed. Parents say the story night brings the neighbours closer.",
+     "questions": [
+      {
+       "q": "When does Grandpa tell stories?",
+       "options": [
+        "Every Saturday evening.",
+        "Only on holidays.",
+        "Every weekday.",
+        "Every Sunday morning."
+       ],
+       "answer": 0,
+       "exp": "Every Saturday evening."
+      },
+      {
+       "q": "Where do the children sit?",
+       "options": [
+        "In the library.",
+        "On mats in the yard.",
+        "On the roof.",
+        "In a cinema."
+       ],
+       "answer": 1,
+       "exp": "On mats in the yard."
+      },
+      {
+       "q": "What was last Saturday's story about?",
+       "options": [
+        "A lost child.",
+        "A brave dog.",
+        "A clever rabbit.",
+        "A big storm."
+       ],
+       "answer": 2,
+       "exp": "A clever rabbit."
+      },
+      {
+       "q": "What do parents think of the story night?",
+       "options": [
+        "It should be cancelled.",
+        "It brings the neighbours closer.",
+        "It is only for adults.",
+        "It is too noisy."
+       ],
+       "answer": 1,
+       "exp": "It brings the neighbours closer."
+      }
+     ]
     }
    ]
   },
@@ -3617,6 +5333,234 @@
      ],
      "answer": 0,
      "exp": "organization 组织"
+    },
+    {
+     "id": "jhw39",
+     "audio": "possibility",
+     "options": [
+      "university",
+      "responsibility",
+      "personality",
+      "possibility"
+     ],
+     "answer": 3,
+     "exp": "possibility 可能性"
+    },
+    {
+     "id": "jhw40",
+     "audio": "scientific",
+     "options": [
+      "significant",
+      "scientific",
+      "specific",
+      "sufficient"
+     ],
+     "answer": 1,
+     "exp": "scientific 科学的"
+    },
+    {
+     "id": "jhw41",
+     "audio": "unfortunately",
+     "options": [
+      "unfortunately",
+      "fortunately",
+      "unfriendly",
+      "unforgettable"
+     ],
+     "answer": 0,
+     "exp": "unfortunately 不幸地"
+    },
+    {
+     "id": "jhw42",
+     "audio": "enthusiastic",
+     "options": [
+      "enthusiastic",
+      "elastic",
+      "automatic",
+      "fantastic"
+     ],
+     "answer": 0,
+     "exp": "enthusiastic 热情的"
+    },
+    {
+     "id": "jhw43",
+     "audio": "automatically",
+     "options": [
+      "automatically",
+      "dramatically",
+      "systematically",
+      "accidentally"
+     ],
+     "answer": 0,
+     "exp": "automatically 自动地"
+    },
+    {
+     "id": "jhw44",
+     "audio": "congratulations",
+     "options": [
+      "congratulations",
+      "celebrations",
+      "contributions",
+      "conversations"
+     ],
+     "answer": 0,
+     "exp": "congratulations 祝贺"
+    },
+    {
+     "id": "jhw45",
+     "audio": "approximately",
+     "options": [
+      "completely",
+      "appropriately",
+      "apparently",
+      "approximately"
+     ],
+     "answer": 3,
+     "exp": "approximately 大约"
+    },
+    {
+     "id": "jhw46",
+     "audio": "particularly",
+     "options": [
+      "popularly",
+      "particularly",
+      "regularly",
+      "naturally"
+     ],
+     "answer": 1,
+     "exp": "particularly 尤其；特别"
+    },
+    {
+     "id": "jhw47",
+     "audio": "successfully",
+     "options": [
+      "usefully",
+      "carefully",
+      "successfully",
+      "peacefully"
+     ],
+     "answer": 2,
+     "exp": "successfully 成功地"
+    },
+    {
+     "id": "jhw48",
+     "audio": "disadvantage",
+     "options": [
+      "disadvantage",
+      "disappear",
+      "adventure",
+      "advantage"
+     ],
+     "answer": 0,
+     "exp": "disadvantage 缺点；不利"
+    },
+    {
+     "id": "jhw49",
+     "audio": "uncomfortable",
+     "options": [
+      "comfortable",
+      "unforgettable",
+      "uncomfortable",
+      "unbelievable"
+     ],
+     "answer": 2,
+     "exp": "uncomfortable 不舒服的"
+    },
+    {
+     "id": "jhw50",
+     "audio": "unforgettable",
+     "options": [
+      "unforgivable",
+      "forgetful",
+      "unforgettable",
+      "unbelievable"
+     ],
+     "answer": 2,
+     "exp": "unforgettable 难忘的"
+    },
+    {
+     "id": "jhw51",
+     "audio": "government",
+     "options": [
+      "movement",
+      "environment",
+      "government",
+      "agreement"
+     ],
+     "answer": 2,
+     "exp": "government 政府"
+    },
+    {
+     "id": "jhw52",
+     "audio": "apologize",
+     "options": [
+      "organize",
+      "apologize",
+      "advertise",
+      "recognize"
+     ],
+     "answer": 1,
+     "exp": "apologize 道歉"
+    },
+    {
+     "id": "jhw53",
+     "audio": "preparation",
+     "options": [
+      "population",
+      "preparation",
+      "presentation",
+      "operation"
+     ],
+     "answer": 1,
+     "exp": "preparation 准备"
+    },
+    {
+     "id": "jhw54",
+     "audio": "determination",
+     "options": [
+      "examination",
+      "destination",
+      "information",
+      "determination"
+     ],
+     "answer": 3,
+     "exp": "determination 决心"
+    },
+    {
+     "id": "jhw55",
+     "audio": "electricity",
+     "options": [
+      "elasticity",
+      "electronic",
+      "electricity",
+      "election"
+     ],
+     "answer": 2,
+     "exp": "electricity 电"
+    },
+    {
+     "id": "jhw56",
+     "audio": "architecture",
+     "options": [
+      "literature",
+      "temperature",
+      "agriculture",
+      "architecture"
+     ],
+     "answer": 3,
+     "exp": "architecture 建筑；建筑学"
+    },
+    {
+     "id": "jhw57",
+     "audio": "agriculture",
+     "options": [
+      "culture",
+      "agriculture",
+      "adventure",
+      "literature"
+     ],
+     "answer": 1,
+     "exp": "agriculture 农业"
     }
    ],
    "sentenceOrder": [
@@ -4308,6 +6252,350 @@
       "become"
      ],
      "exp": "你越练习说英语，就会越自信。"
+    },
+    {
+     "id": "jhs39",
+     "audio": "Although it was raining heavily they still went to the football match.",
+     "words": [
+      "Although",
+      "it",
+      "was",
+      "raining",
+      "heavily",
+      "they",
+      "still",
+      "went",
+      "to",
+      "the",
+      "football",
+      "match"
+     ],
+     "exp": "尽管雨下得很大，他们还是去看了足球赛。"
+    },
+    {
+     "id": "jhs40",
+     "audio": "The scientist who invented this machine lives in a small town.",
+     "words": [
+      "The",
+      "scientist",
+      "who",
+      "invented",
+      "this",
+      "machine",
+      "lives",
+      "in",
+      "a",
+      "small",
+      "town"
+     ],
+     "exp": "发明这台机器的科学家住在一座小镇上。"
+    },
+    {
+     "id": "jhs41",
+     "audio": "By the time we arrived at the station the train had already left.",
+     "words": [
+      "By",
+      "the",
+      "time",
+      "we",
+      "arrived",
+      "at",
+      "the",
+      "station",
+      "the",
+      "train",
+      "had",
+      "already",
+      "left"
+     ],
+     "exp": "我们到达车站时，火车已经开走了。"
+    },
+    {
+     "id": "jhs42",
+     "audio": "Students are encouraged to take part in after-school activities every week.",
+     "words": [
+      "Students",
+      "are",
+      "encouraged",
+      "to",
+      "take",
+      "part",
+      "in",
+      "after-school",
+      "activities",
+      "every",
+      "week"
+     ],
+     "exp": "学校鼓励学生每周参加课外活动。"
+    },
+    {
+     "id": "jhs43",
+     "audio": "It is important for young people to learn how to manage their time.",
+     "words": [
+      "It",
+      "is",
+      "important",
+      "for",
+      "young",
+      "people",
+      "to",
+      "learn",
+      "how",
+      "to",
+      "manage",
+      "their",
+      "time"
+     ],
+     "exp": "对年轻人来说，学会管理时间很重要。"
+    },
+    {
+     "id": "jhs44",
+     "audio": "The museum which opened last year attracts thousands of visitors.",
+     "words": [
+      "The",
+      "museum",
+      "which",
+      "opened",
+      "last",
+      "year",
+      "attracts",
+      "thousands",
+      "of",
+      "visitors"
+     ],
+     "exp": "去年开放的博物馆吸引了成千上万的游客。"
+    },
+    {
+     "id": "jhs45",
+     "audio": "If more people used public transport the air would be much cleaner.",
+     "words": [
+      "If",
+      "more",
+      "people",
+      "used",
+      "public",
+      "transport",
+      "the",
+      "air",
+      "would",
+      "be",
+      "much",
+      "cleaner"
+     ],
+     "exp": "如果更多人使用公共交通，空气就会干净得多。"
+    },
+    {
+     "id": "jhs46",
+     "audio": "She was so interested in the story that she read it twice.",
+     "words": [
+      "She",
+      "was",
+      "so",
+      "interested",
+      "in",
+      "the",
+      "story",
+      "that",
+      "she",
+      "read",
+      "it",
+      "twice"
+     ],
+     "exp": "她对这个故事非常感兴趣，以至于读了两遍。"
+    },
+    {
+     "id": "jhs47",
+     "audio": "We should protect wild animals because they are part of nature.",
+     "words": [
+      "We",
+      "should",
+      "protect",
+      "wild",
+      "animals",
+      "because",
+      "they",
+      "are",
+      "part",
+      "of",
+      "nature"
+     ],
+     "exp": "我们应该保护野生动物，因为它们是自然的一部分。"
+    },
+    {
+     "id": "jhs48",
+     "audio": "After thinking carefully he decided to apologize to his classmate.",
+     "words": [
+      "After",
+      "thinking",
+      "carefully",
+      "he",
+      "decided",
+      "to",
+      "apologize",
+      "to",
+      "his",
+      "classmate"
+     ],
+     "exp": "仔细思考之后，他决定向同学道歉。"
+    },
+    {
+     "id": "jhs49",
+     "audio": "The number of students in our school has increased in recent years.",
+     "words": [
+      "The",
+      "number",
+      "of",
+      "students",
+      "in",
+      "our",
+      "school",
+      "has",
+      "increased",
+      "in",
+      "recent",
+      "years"
+     ],
+     "exp": "近年来我们学校的学生人数增加了。"
+    },
+    {
+     "id": "jhs50",
+     "audio": "Learning a foreign language well requires patience and daily practice.",
+     "words": [
+      "Learning",
+      "a",
+      "foreign",
+      "language",
+      "well",
+      "requires",
+      "patience",
+      "and",
+      "daily",
+      "practice"
+     ],
+     "exp": "要学好一门外语需要耐心和每天练习。"
+    },
+    {
+     "id": "jhs51",
+     "audio": "The old bridge was replaced by a new one two years ago.",
+     "words": [
+      "The",
+      "old",
+      "bridge",
+      "was",
+      "replaced",
+      "by",
+      "a",
+      "new",
+      "one",
+      "two",
+      "years",
+      "ago"
+     ],
+     "exp": "那座旧桥两年前被一座新桥取代了。"
+    },
+    {
+     "id": "jhs52",
+     "audio": "People who exercise regularly are usually healthier and happier.",
+     "words": [
+      "People",
+      "who",
+      "exercise",
+      "regularly",
+      "are",
+      "usually",
+      "healthier",
+      "and",
+      "happier"
+     ],
+     "exp": "经常锻炼的人通常更健康、更快乐。"
+    },
+    {
+     "id": "jhs53",
+     "audio": "The teacher suggested that we keep a diary in English.",
+     "words": [
+      "The",
+      "teacher",
+      "suggested",
+      "that",
+      "we",
+      "keep",
+      "a",
+      "diary",
+      "in",
+      "English"
+     ],
+     "exp": "老师建议我们用英语写日记。"
+    },
+    {
+     "id": "jhs54",
+     "audio": "Because of the heavy fog all flights were delayed this morning.",
+     "words": [
+      "Because",
+      "of",
+      "the",
+      "heavy",
+      "fog",
+      "all",
+      "flights",
+      "were",
+      "delayed",
+      "this",
+      "morning"
+     ],
+     "exp": "由于大雾，今天早上所有航班都延误了。"
+    },
+    {
+     "id": "jhs55",
+     "audio": "It is said that this traditional festival has a history of centuries.",
+     "words": [
+      "It",
+      "is",
+      "said",
+      "that",
+      "this",
+      "traditional",
+      "festival",
+      "has",
+      "a",
+      "history",
+      "of",
+      "centuries"
+     ],
+     "exp": "据说这个传统节日已有数百年的历史。"
+    },
+    {
+     "id": "jhs56",
+     "audio": "Whoever finishes the work first can leave the classroom early.",
+     "words": [
+      "Whoever",
+      "finishes",
+      "the",
+      "work",
+      "first",
+      "can",
+      "leave",
+      "the",
+      "classroom",
+      "early"
+     ],
+     "exp": "谁先完成工作，谁就可以早点离开教室。"
+    },
+    {
+     "id": "jhs57",
+     "audio": "Not only students but also teachers enjoyed the school concert.",
+     "words": [
+      "Not",
+      "only",
+      "students",
+      "but",
+      "also",
+      "teachers",
+      "enjoyed",
+      "the",
+      "school",
+      "concert"
+     ],
+     "exp": "不仅学生，老师们也很喜欢这场学校音乐会。"
     }
    ],
    "passage": [
@@ -4939,6 +7227,436 @@
        "exp": "Set a timetable and turn off the phone."
       }
      ]
+    },
+    {
+     "id": "jhp14",
+     "title": "A Paperless Classroom",
+     "audio": "Our school is trying a paperless classroom this term in two Grade 8 classes. Students read texts on tablets and hand in homework online. Teachers say it saves a lot of paper and makes it easier to give comments. However, some students get tired of looking at screens, and a few still do not have a tablet at home. The school has lent extra tablets to those students and asks everyone to rest their eyes every twenty minutes. After three months, most students say they like the new way, but they still prefer paper books for long stories.",
+     "transcript": "Our school is trying a paperless classroom this term in two Grade 8 classes. Students read texts on tablets and hand in homework online. Teachers say it saves a lot of paper and makes it easier to give comments. However, some students get tired of looking at screens, and a few still do not have a tablet at home. The school has lent extra tablets to those students and asks everyone to rest their eyes every twenty minutes. After three months, most students say they like the new way, but they still prefer paper books for long stories.",
+     "questions": [
+      {
+       "q": "Which classes are in the paperless trial?",
+       "options": [
+        "All Grade 9 classes.",
+        "Only the teachers.",
+        "The whole school.",
+        "Two Grade 8 classes."
+       ],
+       "answer": 3,
+       "exp": "Two Grade 8 classes."
+      },
+      {
+       "q": "What is one advantage teachers mention?",
+       "options": [
+        "Tablets are free for everyone forever.",
+        "Screens never cause tiredness.",
+        "It saves paper and comments are easier.",
+        "Students need no homework."
+       ],
+       "answer": 2,
+       "exp": "It saves paper and comments are easier."
+      },
+      {
+       "q": "What problem do some students have?",
+       "options": [
+        "They get tired of screens, and a few have no tablet.",
+        "Teachers refuse to help.",
+        "The internet is never used.",
+        "They cannot read at all."
+       ],
+       "answer": 0,
+       "exp": "They get tired of screens, and a few have no tablet."
+      },
+      {
+       "q": "How does the school help students without a tablet?",
+       "options": [
+        "It does nothing.",
+        "It prints all homework again.",
+        "It lends extra tablets to them.",
+        "It asks them to leave the class."
+       ],
+       "answer": 2,
+       "exp": "It lends extra tablets to them."
+      },
+      {
+       "q": "What do most students still prefer for long stories?",
+       "options": [
+        "Newspapers.",
+        "Only videos.",
+        "Paper books.",
+        "No books at all."
+       ],
+       "answer": 2,
+       "exp": "Paper books."
+      }
+     ]
+    },
+    {
+     "id": "jhp15",
+     "title": "The River Clean-up",
+     "audio": "Five years ago, the river near Green Town was dirty and almost no fish lived there. Then students, parents and the town government started a clean-up project. They picked up rubbish every month, asked factories to stop sending waste into the water, and planted trees along the banks. Last spring, people saw fish again, and birds returned to the trees. A small park has now been built by the river. The headteacher said the project shows that small actions, if they continue, can change a place.",
+     "transcript": "Five years ago, the river near Green Town was dirty and almost no fish lived there. Then students, parents and the town government started a clean-up project. They picked up rubbish every month, asked factories to stop sending waste into the water, and planted trees along the banks. Last spring, people saw fish again, and birds returned to the trees. A small park has now been built by the river. The headteacher said the project shows that small actions, if they continue, can change a place.",
+     "questions": [
+      {
+       "q": "What was the river like five years ago?",
+       "options": [
+        "It was dirty and almost had no fish.",
+        "It had already been turned into a park.",
+        "It was dry all year.",
+        "It was clean and full of boats."
+       ],
+       "answer": 0,
+       "exp": "It was dirty and almost had no fish."
+      },
+      {
+       "q": "How often did people pick up rubbish?",
+       "options": [
+        "Every day.",
+        "Only once.",
+        "Once a year.",
+        "Every month."
+       ],
+       "answer": 3,
+       "exp": "Every month."
+      },
+      {
+       "q": "What happened last spring?",
+       "options": [
+        "The river dried up.",
+        "The project stopped.",
+        "A factory was built.",
+        "Fish and birds came back."
+       ],
+       "answer": 3,
+       "exp": "Fish and birds came back."
+      },
+      {
+       "q": "What has been built by the river?",
+       "options": [
+        "A large factory.",
+        "A car park only.",
+        "A small park.",
+        "A new school."
+       ],
+       "answer": 2,
+       "exp": "A small park."
+      },
+      {
+       "q": "What lesson did the headteacher draw?",
+       "options": [
+        "Only the government can help.",
+        "Small actions can change a place if they continue.",
+        "Cleaning a river is impossible.",
+        "Students should not take part."
+       ],
+       "answer": 1,
+       "exp": "Small actions can change a place if they continue."
+      }
+     ]
+    },
+    {
+     "id": "jhp16",
+     "title": "Choosing a Club",
+     "audio": "At the start of term, students at No. 4 Middle School must join one club. Mia wanted to join the basketball club, but it was already full. Her teacher suggested the debate club or the school newspaper. Mia was shy about speaking, so she chose the newspaper. She now writes short reports about school events and has learned to interview people. To her surprise, she was asked to present the news at the school assembly last week. She was nervous, but she did it well. She says she might try the debate club next year.",
+     "transcript": "At the start of term, students at No. 4 Middle School must join one club. Mia wanted to join the basketball club, but it was already full. Her teacher suggested the debate club or the school newspaper. Mia was shy about speaking, so she chose the newspaper. She now writes short reports about school events and has learned to interview people. To her surprise, she was asked to present the news at the school assembly last week. She was nervous, but she did it well. She says she might try the debate club next year.",
+     "questions": [
+      {
+       "q": "Why didn't Mia join the basketball club?",
+       "options": [
+        "It was already full.",
+        "She disliked sport.",
+        "Her teacher forbade it.",
+        "It met too early."
+       ],
+       "answer": 0,
+       "exp": "It was already full."
+      },
+      {
+       "q": "Why did she choose the newspaper?",
+       "options": [
+        "It needed no writing.",
+        "She was shy about speaking.",
+        "Her friends all joined it.",
+        "It was the only club left."
+       ],
+       "answer": 1,
+       "exp": "She was shy about speaking."
+      },
+      {
+       "q": "What does she do in the club now?",
+       "options": [
+        "She cleans the classroom.",
+        "She only plays basketball.",
+        "She writes short reports and interviews people.",
+        "She teaches debate."
+       ],
+       "answer": 2,
+       "exp": "She writes short reports and interviews people."
+      },
+      {
+       "q": "What happened last week?",
+       "options": [
+        "She left the club.",
+        "She won a basketball game.",
+        "She moved to another school.",
+        "She presented the news at the school assembly."
+       ],
+       "answer": 3,
+       "exp": "She presented the news at the school assembly."
+      },
+      {
+       "q": "What might she do next year?",
+       "options": [
+        "Become a PE teacher.",
+        "Try the debate club.",
+        "Leave all clubs.",
+        "Stop writing completely."
+       ],
+       "answer": 1,
+       "exp": "Try the debate club."
+      }
+     ]
+    },
+    {
+     "id": "jhp17",
+     "title": "A Day Without Phones",
+     "audio": "Last month, Class Five tried a 'no-phone Saturday'. Students left their phones at home and spent the day with their families or friends. In the morning, some went hiking; others helped with housework or visited grandparents. In the afternoon they played board games or read books. In a class discussion on Monday, many students said the day felt longer and more relaxing. A few admitted they felt bored at first. The class voted to have a no-phone day once a month from now on.",
+     "transcript": "Last month, Class Five tried a 'no-phone Saturday'. Students left their phones at home and spent the day with their families or friends. In the morning, some went hiking; others helped with housework or visited grandparents. In the afternoon they played board games or read books. In a class discussion on Monday, many students said the day felt longer and more relaxing. A few admitted they felt bored at first. The class voted to have a no-phone day once a month from now on.",
+     "questions": [
+      {
+       "q": "What did Class Five try last month?",
+       "options": [
+        "An online class only.",
+        "A day without phones on Saturday.",
+        "A week without homework.",
+        "A trip without teachers."
+       ],
+       "answer": 1,
+       "exp": "A day without phones on Saturday."
+      },
+      {
+       "q": "Where did the phones stay?",
+       "options": [
+        "At home.",
+        "In the teacher's desk.",
+        "At the school gate.",
+        "In a shop."
+       ],
+       "answer": 0,
+       "exp": "At home."
+      },
+      {
+       "q": "How did many students feel about the day?",
+       "options": [
+        "They hated every minute.",
+        "It was too short.",
+        "It was frightening.",
+        "It felt longer and more relaxing."
+       ],
+       "answer": 3,
+       "exp": "It felt longer and more relaxing."
+      },
+      {
+       "q": "How often will they do this from now on?",
+       "options": [
+        "Every day.",
+        "Once a year.",
+        "Once a month.",
+        "Never again."
+       ],
+       "answer": 2,
+       "exp": "Once a month."
+      }
+     ]
+    },
+    {
+     "id": "jhp18",
+     "title": "The Science Fair",
+     "audio": "The city science fair was held in the sports centre last Sunday. More than two hundred students showed their projects, from simple machines to models of the solar system. Ling and her partner built a small water filter using sand, stones and a plastic bottle. Their idea came from a village that did not have clean water. The judges were impressed and gave them second prize. A company has now offered to help them improve the filter and test it in the village next summer.",
+     "transcript": "The city science fair was held in the sports centre last Sunday. More than two hundred students showed their projects, from simple machines to models of the solar system. Ling and her partner built a small water filter using sand, stones and a plastic bottle. Their idea came from a village that did not have clean water. The judges were impressed and gave them second prize. A company has now offered to help them improve the filter and test it in the village next summer.",
+     "questions": [
+      {
+       "q": "Where was the science fair held?",
+       "options": [
+        "In a village.",
+        "In a university lab.",
+        "In the school hall.",
+        "In the sports centre."
+       ],
+       "answer": 3,
+       "exp": "In the sports centre."
+      },
+      {
+       "q": "What did Ling and her partner build?",
+       "options": [
+        "A robot.",
+        "A solar system model.",
+        "A simple clock.",
+        "A small water filter."
+       ],
+       "answer": 3,
+       "exp": "A small water filter."
+      },
+      {
+       "q": "Where did their idea come from?",
+       "options": [
+        "A village without clean water.",
+        "A book about space.",
+        "A company advertisement.",
+        "A sports game."
+       ],
+       "answer": 0,
+       "exp": "A village without clean water."
+      },
+      {
+       "q": "What prize did they win?",
+       "options": [
+        "First prize.",
+        "Second prize.",
+        "No prize.",
+        "A special mention only."
+       ],
+       "answer": 1,
+       "exp": "Second prize."
+      },
+      {
+       "q": "What will happen next summer?",
+       "options": [
+        "They will enter a sports race.",
+        "They will stop the project.",
+        "The filter may be tested in the village.",
+        "The village will be closed."
+       ],
+       "answer": 2,
+       "exp": "The filter may be tested in the village."
+      }
+     ]
+    },
+    {
+     "id": "jhp19",
+     "title": "Learning from Failure",
+     "audio": "Coach Zhou tells his runners that losing a race can be more useful than winning one. After each race, the team watches a video and writes down two things they did well and one thing to improve. Last month, the team lost a close match. Instead of being angry, they practised starts and teamwork for two weeks. In the next race they won by a small margin. One runner said, 'We didn't just run faster. We learned how to stay calm.' The coach hopes this habit will help the students in their studies as well.",
+     "transcript": "Coach Zhou tells his runners that losing a race can be more useful than winning one. After each race, the team watches a video and writes down two things they did well and one thing to improve. Last month, the team lost a close match. Instead of being angry, they practised starts and teamwork for two weeks. In the next race they won by a small margin. One runner said, 'We didn't just run faster. We learned how to stay calm.' The coach hopes this habit will help the students in their studies as well.",
+     "questions": [
+      {
+       "q": "What does Coach Zhou think about losing?",
+       "options": [
+        "It is always someone else's fault.",
+        "It should be ignored.",
+        "It means the team should stop.",
+        "It can be more useful than winning."
+       ],
+       "answer": 3,
+       "exp": "It can be more useful than winning."
+      },
+      {
+       "q": "What do runners do after each race?",
+       "options": [
+        "Only celebrate.",
+        "Throw away the results.",
+        "Watch a video and write two strengths and one improvement.",
+        "Change to another sport."
+       ],
+       "answer": 2,
+       "exp": "Watch a video and write two strengths and one improvement."
+      },
+      {
+       "q": "What happened last month?",
+       "options": [
+        "The coach left.",
+        "They lost a close match.",
+        "They cancelled all races.",
+        "They won easily."
+       ],
+       "answer": 1,
+       "exp": "They lost a close match."
+      },
+      {
+       "q": "What did they practise for two weeks?",
+       "options": [
+        "How to complain.",
+        "Only long-distance running.",
+        "Swimming.",
+        "Starts and teamwork."
+       ],
+       "answer": 3,
+       "exp": "Starts and teamwork."
+      },
+      {
+       "q": "What did one runner learn?",
+       "options": [
+        "How to avoid practice.",
+        "That winning is everything.",
+        "How to stay calm.",
+        "That videos are useless."
+       ],
+       "answer": 2,
+       "exp": "How to stay calm."
+      }
+     ]
+    },
+    {
+     "id": "jhp20",
+     "title": "A Homestay Weekend",
+     "audio": "Last term, 16-year-old Liu Yan spent a weekend with a family in the countryside as part of a school exchange. She helped feed the chickens, picked vegetables and learned to make dumplings. In the evening the family sat together and told stories about the village. Liu Yan, who had always lived in a city flat, said she was surprised by how quiet the nights were. She also realized that farm work is much harder than it looks. She wrote in her diary that she wants to visit again and perhaps study agriculture in the future.",
+     "transcript": "Last term, 16-year-old Liu Yan spent a weekend with a family in the countryside as part of a school exchange. She helped feed the chickens, picked vegetables and learned to make dumplings. In the evening the family sat together and told stories about the village. Liu Yan, who had always lived in a city flat, said she was surprised by how quiet the nights were. She also realized that farm work is much harder than it looks. She wrote in her diary that she wants to visit again and perhaps study agriculture in the future.",
+     "questions": [
+      {
+       "q": "Where did Liu Yan spend the weekend?",
+       "options": [
+        "In a city hotel.",
+        "On a school bus.",
+        "At a university.",
+        "With a family in the countryside."
+       ],
+       "answer": 3,
+       "exp": "With a family in the countryside."
+      },
+      {
+       "q": "What work did she help with?",
+       "options": [
+        "Building a house.",
+        "Teaching English.",
+        "Feeding chickens, picking vegetables and making dumplings.",
+        "Only reading books."
+       ],
+       "answer": 2,
+       "exp": "Feeding chickens, picking vegetables and making dumplings."
+      },
+      {
+       "q": "What surprised her at night?",
+       "options": [
+        "How quiet the nights were.",
+        "How late the family stayed up in town.",
+        "How bright the shop lights were.",
+        "How noisy the traffic was."
+       ],
+       "answer": 0,
+       "exp": "How quiet the nights were."
+      },
+      {
+       "q": "What did she realize about farm work?",
+       "options": [
+        "It is easier than school.",
+        "It is only for children.",
+        "It is much harder than it looks.",
+        "It needs no skill."
+       ],
+       "answer": 2,
+       "exp": "It is much harder than it looks."
+      },
+      {
+       "q": "What might she study in the future?",
+       "options": [
+        "Fashion design.",
+        "Agriculture.",
+        "Nothing related to farms.",
+        "Only music."
+       ],
+       "answer": 1,
+       "exp": "Agriculture."
+      }
+     ]
     }
    ]
   }
@@ -5401,6 +8119,234 @@
      ],
      "answer": 1,
      "exp": "language 语言"
+    },
+    {
+     "id": "sew39",
+     "audio": "community",
+     "options": [
+      "common",
+      "committee",
+      "unity",
+      "community"
+     ],
+     "answer": 3,
+     "exp": "community 社区；共同体"
+    },
+    {
+     "id": "sew40",
+     "audio": "education",
+     "options": [
+      "education",
+      "condition",
+      "edition",
+      "addition"
+     ],
+     "answer": 0,
+     "exp": "education 教育"
+    },
+    {
+     "id": "sew41",
+     "audio": "culture",
+     "options": [
+      "future",
+      "nature",
+      "picture",
+      "culture"
+     ],
+     "answer": 3,
+     "exp": "culture 文化"
+    },
+    {
+     "id": "sew42",
+     "audio": "society",
+     "options": [
+      "science",
+      "society",
+      "social",
+      "anxiety"
+     ],
+     "answer": 1,
+     "exp": "society 社会"
+    },
+    {
+     "id": "sew43",
+     "audio": "research",
+     "options": [
+      "search",
+      "resource",
+      "refresh",
+      "research"
+     ],
+     "answer": 3,
+     "exp": "research 研究"
+    },
+    {
+     "id": "sew44",
+     "audio": "project",
+     "options": [
+      "subject",
+      "protect",
+      "project",
+      "object"
+     ],
+     "answer": 2,
+     "exp": "project 项目；工程"
+    },
+    {
+     "id": "sew45",
+     "audio": "career",
+     "options": [
+      "carrier",
+      "care",
+      "career",
+      "camera"
+     ],
+     "answer": 2,
+     "exp": "career 职业；生涯"
+    },
+    {
+     "id": "sew46",
+     "audio": "industry",
+     "options": [
+      "interest",
+      "injury",
+      "industry",
+      "industrial"
+     ],
+     "answer": 2,
+     "exp": "industry 工业；行业"
+    },
+    {
+     "id": "sew47",
+     "audio": "nature",
+     "options": [
+      "future",
+      "nature",
+      "culture",
+      "native"
+     ],
+     "answer": 1,
+     "exp": "nature 自然；本质"
+    },
+    {
+     "id": "sew48",
+     "audio": "energy",
+     "options": [
+      "angry",
+      "energy",
+      "emergency",
+      "engine"
+     ],
+     "answer": 1,
+     "exp": "energy 能源；精力"
+    },
+    {
+     "id": "sew49",
+     "audio": "safety",
+     "options": [
+      "city",
+      "society",
+      "safety",
+      "safely"
+     ],
+     "answer": 2,
+     "exp": "safety 安全"
+    },
+    {
+     "id": "sew50",
+     "audio": "service",
+     "options": [
+      "service",
+      "surface",
+      "survive",
+      "device"
+     ],
+     "answer": 0,
+     "exp": "service 服务"
+    },
+    {
+     "id": "sew51",
+     "audio": "value",
+     "options": [
+      "value",
+      "volume",
+      "valuable",
+      "valley"
+     ],
+     "answer": 0,
+     "exp": "value 价值"
+    },
+    {
+     "id": "sew52",
+     "audio": "reason",
+     "options": [
+      "region",
+      "reason",
+      "season",
+      "prison"
+     ],
+     "answer": 1,
+     "exp": "reason 理由；原因"
+    },
+    {
+     "id": "sew53",
+     "audio": "purpose",
+     "options": [
+      "purpose",
+      "propose",
+      "suppose",
+      "purchase"
+     ],
+     "answer": 0,
+     "exp": "purpose 目的"
+    },
+    {
+     "id": "sew54",
+     "audio": "effect",
+     "options": [
+      "effect",
+      "affect",
+      "perfect",
+      "effort"
+     ],
+     "answer": 0,
+     "exp": "effect 效果；影响"
+    },
+    {
+     "id": "sew55",
+     "audio": "article",
+     "options": [
+      "artist",
+      "article",
+      "artificial",
+      "particle"
+     ],
+     "answer": 1,
+     "exp": "article 文章；物品"
+    },
+    {
+     "id": "sew56",
+     "audio": "message",
+     "options": [
+      "passage",
+      "massage",
+      "message",
+      "manager"
+     ],
+     "answer": 2,
+     "exp": "message 消息；信息"
+    },
+    {
+     "id": "sew57",
+     "audio": "problem",
+     "options": [
+      "promise",
+      "program",
+      "probable",
+      "problem"
+     ],
+     "answer": 3,
+     "exp": "problem 问题"
     }
    ],
    "sentenceOrder": [
@@ -5973,6 +8919,328 @@
       "society"
      ],
      "exp": "做志愿者给学生提供了更多了解社会的机会。"
+    },
+    {
+     "id": "ses39",
+     "audio": "Hard work is the key to success in almost every field.",
+     "words": [
+      "Hard",
+      "work",
+      "is",
+      "the",
+      "key",
+      "to",
+      "success",
+      "in",
+      "almost",
+      "every",
+      "field"
+     ],
+     "exp": "在几乎每个领域，努力都是成功的关键。"
+    },
+    {
+     "id": "ses40",
+     "audio": "Many young people prefer to work in big cities after graduation.",
+     "words": [
+      "Many",
+      "young",
+      "people",
+      "prefer",
+      "to",
+      "work",
+      "in",
+      "big",
+      "cities",
+      "after",
+      "graduation"
+     ],
+     "exp": "许多年轻人毕业后更喜欢在大城市工作。"
+    },
+    {
+     "id": "ses41",
+     "audio": "A healthy diet and enough sleep are important for students.",
+     "words": [
+      "A",
+      "healthy",
+      "diet",
+      "and",
+      "enough",
+      "sleep",
+      "are",
+      "important",
+      "for",
+      "students"
+     ],
+     "exp": "健康的饮食和充足的睡眠对学生很重要。"
+    },
+    {
+     "id": "ses42",
+     "audio": "The internet has changed the way we get information.",
+     "words": [
+      "The",
+      "internet",
+      "has",
+      "changed",
+      "the",
+      "way",
+      "we",
+      "get",
+      "information"
+     ],
+     "exp": "互联网改变了我们获取信息的方式。"
+    },
+    {
+     "id": "ses43",
+     "audio": "Teamwork is necessary when we deal with difficult problems.",
+     "words": [
+      "Teamwork",
+      "is",
+      "necessary",
+      "when",
+      "we",
+      "deal",
+      "with",
+      "difficult",
+      "problems"
+     ],
+     "exp": "处理难题时团队合作是必要的。"
+    },
+    {
+     "id": "ses44",
+     "audio": "She spent the whole weekend preparing for the interview.",
+     "words": [
+      "She",
+      "spent",
+      "the",
+      "whole",
+      "weekend",
+      "preparing",
+      "for",
+      "the",
+      "interview"
+     ],
+     "exp": "她整个周末都在为面试做准备。"
+    },
+    {
+     "id": "ses45",
+     "audio": "Public libraries provide free books and a quiet place to study.",
+     "words": [
+      "Public",
+      "libraries",
+      "provide",
+      "free",
+      "books",
+      "and",
+      "a",
+      "quiet",
+      "place",
+      "to",
+      "study"
+     ],
+     "exp": "公共图书馆提供免费图书和安静的学习场所。"
+    },
+    {
+     "id": "ses46",
+     "audio": "We should show respect to people from different cultures.",
+     "words": [
+      "We",
+      "should",
+      "show",
+      "respect",
+      "to",
+      "people",
+      "from",
+      "different",
+      "cultures"
+     ],
+     "exp": "我们应该尊重来自不同文化的人。"
+    },
+    {
+     "id": "ses47",
+     "audio": "The government has opened a new park in the city centre.",
+     "words": [
+      "The",
+      "government",
+      "has",
+      "opened",
+      "a",
+      "new",
+      "park",
+      "in",
+      "the",
+      "city",
+      "centre"
+     ],
+     "exp": "政府在市中心开放了一座新公园。"
+    },
+    {
+     "id": "ses48",
+     "audio": "Good communication can help avoid misunderstandings at work.",
+     "words": [
+      "Good",
+      "communication",
+      "can",
+      "help",
+      "avoid",
+      "misunderstandings",
+      "at",
+      "work"
+     ],
+     "exp": "良好的沟通有助于避免工作中的误解。"
+    },
+    {
+     "id": "ses49",
+     "audio": "He decided to take a year off to travel and think.",
+     "words": [
+      "He",
+      "decided",
+      "to",
+      "take",
+      "a",
+      "year",
+      "off",
+      "to",
+      "travel",
+      "and",
+      "think"
+     ],
+     "exp": "他决定休息一年去旅行和思考。"
+    },
+    {
+     "id": "ses50",
+     "audio": "Reading newspapers every day can improve your language skills.",
+     "words": [
+      "Reading",
+      "newspapers",
+      "every",
+      "day",
+      "can",
+      "improve",
+      "your",
+      "language",
+      "skills"
+     ],
+     "exp": "每天读报可以提高你的语言能力。"
+    },
+    {
+     "id": "ses51",
+     "audio": "Parents should encourage children to develop their own interests.",
+     "words": [
+      "Parents",
+      "should",
+      "encourage",
+      "children",
+      "to",
+      "develop",
+      "their",
+      "own",
+      "interests"
+     ],
+     "exp": "父母应该鼓励孩子发展自己的兴趣。"
+    },
+    {
+     "id": "ses52",
+     "audio": "The company is looking for someone with experience in marketing.",
+     "words": [
+      "The",
+      "company",
+      "is",
+      "looking",
+      "for",
+      "someone",
+      "with",
+      "experience",
+      "in",
+      "marketing"
+     ],
+     "exp": "这家公司正在寻找有营销经验的人。"
+    },
+    {
+     "id": "ses53",
+     "audio": "It is never too late to learn a new skill.",
+     "words": [
+      "It",
+      "is",
+      "never",
+      "too",
+      "late",
+      "to",
+      "learn",
+      "a",
+      "new",
+      "skill"
+     ],
+     "exp": "学习一项新技能永远都不晚。"
+    },
+    {
+     "id": "ses54",
+     "audio": "The school offers a wide range of after-class clubs.",
+     "words": [
+      "The",
+      "school",
+      "offers",
+      "a",
+      "wide",
+      "range",
+      "of",
+      "after-class",
+      "clubs"
+     ],
+     "exp": "学校提供各种各样的课后社团。"
+    },
+    {
+     "id": "ses55",
+     "audio": "People are becoming more aware of the need to save energy.",
+     "words": [
+      "People",
+      "are",
+      "becoming",
+      "more",
+      "aware",
+      "of",
+      "the",
+      "need",
+      "to",
+      "save",
+      "energy"
+     ],
+     "exp": "人们越来越意识到节约能源的必要性。"
+    },
+    {
+     "id": "ses56",
+     "audio": "She keeps a list of things she wants to do each week.",
+     "words": [
+      "She",
+      "keeps",
+      "a",
+      "list",
+      "of",
+      "things",
+      "she",
+      "wants",
+      "to",
+      "do",
+      "each",
+      "week"
+     ],
+     "exp": "她把每周想做的事情列成一张清单。"
+    },
+    {
+     "id": "ses57",
+     "audio": "A short walk after dinner is good for your health.",
+     "words": [
+      "A",
+      "short",
+      "walk",
+      "after",
+      "dinner",
+      "is",
+      "good",
+      "for",
+      "your",
+      "health"
+     ],
+     "exp": "晚饭后散散步对健康有好处。"
     }
    ],
    "passage": [
@@ -6593,6 +9861,381 @@
        "exp": "You will be more relaxed and productive."
       }
      ]
+    },
+    {
+     "id": "sep14",
+     "title": "A Community Library",
+     "audio": "The old post office on Garden Street has been turned into a community library. It opens every afternoon from two to eight, and on weekends it opens in the morning as well. Anyone who lives in the area can borrow books for free, but visitors from other parts of the city need a small yearly card. There is a quiet study room upstairs and a children's corner downstairs. Last month the library also started a Saturday storytelling hour, which is already popular with families.",
+     "transcript": "The old post office on Garden Street has been turned into a community library. It opens every afternoon from two to eight, and on weekends it opens in the morning as well. Anyone who lives in the area can borrow books for free, but visitors from other parts of the city need a small yearly card. There is a quiet study room upstairs and a children's corner downstairs. Last month the library also started a Saturday storytelling hour, which is already popular with families.",
+     "questions": [
+      {
+       "q": "What used to be on Garden Street?",
+       "options": [
+        "A supermarket.",
+        "A post office.",
+        "A cinema.",
+        "A hospital."
+       ],
+       "answer": 1,
+       "exp": "A post office."
+      },
+      {
+       "q": "When is the library open on weekdays?",
+       "options": [
+        "All morning only.",
+        "Only after nine at night.",
+        "From two to eight in the afternoon.",
+        "From eight to two."
+       ],
+       "answer": 2,
+       "exp": "From two to eight in the afternoon."
+      },
+      {
+       "q": "Who can borrow books for free?",
+       "options": [
+        "Only children under six.",
+        "People who live in the area.",
+        "Only teachers.",
+        "Anyone in the country."
+       ],
+       "answer": 1,
+       "exp": "People who live in the area."
+      },
+      {
+       "q": "What new activity started last month?",
+       "options": [
+        "A Saturday storytelling hour.",
+        "A cooking class every night.",
+        "A film festival.",
+        "A sports match."
+       ],
+       "answer": 0,
+       "exp": "A Saturday storytelling hour."
+      }
+     ]
+    },
+    {
+     "id": "sep15",
+     "title": "Choosing a University Course",
+     "audio": "When Li Ming was in his last year of senior high school, he could not decide what to study at university. He was good at maths, but he also loved painting. His parents hoped he would choose engineering, which they thought would lead to a stable job. After visiting two universities and talking to students, Li Ming chose industrial design. He said the course would allow him to use both his maths skills and his interest in art. He has now finished his first term and says the decision feels right.",
+     "transcript": "When Li Ming was in his last year of senior high school, he could not decide what to study at university. He was good at maths, but he also loved painting. His parents hoped he would choose engineering, which they thought would lead to a stable job. After visiting two universities and talking to students, Li Ming chose industrial design. He said the course would allow him to use both his maths skills and his interest in art. He has now finished his first term and says the decision feels right.",
+     "questions": [
+      {
+       "q": "What subjects was Li Ming good at or interested in?",
+       "options": [
+        "Maths and painting.",
+        "Music and sport.",
+        "Only history.",
+        "Only chemistry."
+       ],
+       "answer": 0,
+       "exp": "Maths and painting."
+      },
+      {
+       "q": "What did his parents hope he would choose?",
+       "options": [
+        "Painting only.",
+        "Medicine.",
+        "Law.",
+        "Engineering."
+       ],
+       "answer": 3,
+       "exp": "Engineering."
+      },
+      {
+       "q": "What course did he finally choose?",
+       "options": [
+        "Industrial design.",
+        "Pure mathematics.",
+        "Business management.",
+        "Oil painting."
+       ],
+       "answer": 0,
+       "exp": "Industrial design."
+      },
+      {
+       "q": "How does he feel after the first term?",
+       "options": [
+        "He has changed to engineering.",
+        "The decision feels right.",
+        "He wants to drop out.",
+        "He regrets his choice."
+       ],
+       "answer": 1,
+       "exp": "The decision feels right."
+      }
+     ]
+    },
+    {
+     "id": "sep16",
+     "title": "City Bikes",
+     "audio": "Many cities now have public bikes that you can unlock with a phone app. In Lake City, the first thirty minutes are free, and then you pay a small fee for each extra half hour. The city placed the bikes near subway stations and parks so that people can use them for short trips. Since the programme started two years ago, car traffic in the centre has fallen slightly, and more young people ride to work. The government plans to add more bikes in the suburbs next year.",
+     "transcript": "Many cities now have public bikes that you can unlock with a phone app. In Lake City, the first thirty minutes are free, and then you pay a small fee for each extra half hour. The city placed the bikes near subway stations and parks so that people can use them for short trips. Since the programme started two years ago, car traffic in the centre has fallen slightly, and more young people ride to work. The government plans to add more bikes in the suburbs next year.",
+     "questions": [
+      {
+       "q": "How do people unlock the public bikes?",
+       "options": [
+        "With a student card only.",
+        "With a metal key only.",
+        "By asking a policeman.",
+        "With a phone app."
+       ],
+       "answer": 3,
+       "exp": "With a phone app."
+      },
+      {
+       "q": "How long is the free period in Lake City?",
+       "options": [
+        "The first thirty minutes.",
+        "The first two hours.",
+        "The whole day.",
+        "There is no free period."
+       ],
+       "answer": 0,
+       "exp": "The first thirty minutes."
+      },
+      {
+       "q": "Where were the bikes placed?",
+       "options": [
+        "Only in villages.",
+        "Near subway stations and parks.",
+        "On the highway.",
+        "Only inside shopping malls."
+       ],
+       "answer": 1,
+       "exp": "Near subway stations and parks."
+      },
+      {
+       "q": "What is planned for next year?",
+       "options": [
+        "Banning all cars.",
+        "Raising the fee a lot at once.",
+        "More bikes in the suburbs.",
+        "Ending the programme."
+       ],
+       "answer": 2,
+       "exp": "More bikes in the suburbs."
+      }
+     ]
+    },
+    {
+     "id": "sep17",
+     "title": "A Part-time Job",
+     "audio": "Sixteen-year-old Hannah works in a bookshop on Saturday afternoons. She helps customers find books, puts new books on the shelves and sometimes reads stories to young children. She earns enough to pay for her bus tickets and to buy a few books of her own. Her manager says Hannah is polite and learns quickly. Hannah's teachers were worried at first that the job would affect her studies, but her grades have stayed the same. Hannah says the job has made her more confident when talking to strangers.",
+     "transcript": "Sixteen-year-old Hannah works in a bookshop on Saturday afternoons. She helps customers find books, puts new books on the shelves and sometimes reads stories to young children. She earns enough to pay for her bus tickets and to buy a few books of her own. Her manager says Hannah is polite and learns quickly. Hannah's teachers were worried at first that the job would affect her studies, but her grades have stayed the same. Hannah says the job has made her more confident when talking to strangers.",
+     "questions": [
+      {
+       "q": "When does Hannah work?",
+       "options": [
+        "On Saturday afternoons.",
+        "Only on Sunday nights.",
+        "During all her classes.",
+        "Every weekday morning."
+       ],
+       "answer": 0,
+       "exp": "On Saturday afternoons."
+      },
+      {
+       "q": "What does she use her pay for?",
+       "options": [
+        "Only video games.",
+        "Bus tickets and a few books.",
+        "A new car.",
+        "A foreign holiday."
+       ],
+       "answer": 1,
+       "exp": "Bus tickets and a few books."
+      },
+      {
+       "q": "What were her teachers worried about?",
+       "options": [
+        "That she was too confident.",
+        "That the shop would close.",
+        "That she would leave school.",
+        "That the job would affect her studies."
+       ],
+       "answer": 3,
+       "exp": "That the job would affect her studies."
+      },
+      {
+       "q": "What has happened to her grades?",
+       "options": [
+        "They have fallen sharply.",
+        "They have stayed the same.",
+        "She has failed all subjects.",
+        "The school no longer grades her."
+       ],
+       "answer": 1,
+       "exp": "They have stayed the same."
+      },
+      {
+       "q": "How has the job changed her?",
+       "options": [
+        "She is more confident with strangers.",
+        "She wants to stop working.",
+        "She no longer reads.",
+        "She has become afraid of people."
+       ],
+       "answer": 0,
+       "exp": "She is more confident with strangers."
+      }
+     ]
+    },
+    {
+     "id": "sep18",
+     "title": "Reducing Food Waste",
+     "audio": "A senior high school started a 'clean plate' campaign last term after it found that a large amount of food was being thrown away in the canteen. Students are now encouraged to take only what they can eat, and they can go back for more if they are still hungry. The canteen also began offering smaller portions of rice and larger portions of vegetables. After two months, food waste had fallen by about forty percent. The school will share its experience with other schools in the city.",
+     "transcript": "A senior high school started a 'clean plate' campaign last term after it found that a large amount of food was being thrown away in the canteen. Students are now encouraged to take only what they can eat, and they can go back for more if they are still hungry. The canteen also began offering smaller portions of rice and larger portions of vegetables. After two months, food waste had fallen by about forty percent. The school will share its experience with other schools in the city.",
+     "questions": [
+      {
+       "q": "Why did the school start the campaign?",
+       "options": [
+        "A large amount of food was being thrown away.",
+        "Teachers wanted a longer lunch break.",
+        "Students asked for more meat only.",
+        "The canteen had too little food."
+       ],
+       "answer": 0,
+       "exp": "A large amount of food was being thrown away."
+      },
+      {
+       "q": "What are students encouraged to do?",
+       "options": [
+        "Take as much as possible the first time.",
+        "Stop eating vegetables.",
+        "Eat only at home.",
+        "Take only what they can eat and go back if needed."
+       ],
+       "answer": 3,
+       "exp": "Take only what they can eat and go back if needed."
+      },
+      {
+       "q": "How did the portions change?",
+       "options": [
+        "All portions became larger.",
+        "Only meat was served.",
+        "Smaller portions of rice and larger portions of vegetables.",
+        "No rice at all."
+       ],
+       "answer": 2,
+       "exp": "Smaller portions of rice and larger portions of vegetables."
+      },
+      {
+       "q": "By how much did food waste fall after two months?",
+       "options": [
+        "By about four percent.",
+        "It doubled.",
+        "It did not change.",
+        "By about forty percent."
+       ],
+       "answer": 3,
+       "exp": "By about forty percent."
+      }
+     ]
+    },
+    {
+     "id": "sep19",
+     "title": "A Letter to a Teacher",
+     "audio": "On the last day of term, Mr Chen received a letter from a former student. The student, now a doctor in another city, wrote that Mr Chen's biology lessons had first made her interested in science. She remembered that he never laughed at students' questions and often stayed after class to explain difficult points. Mr Chen said he had taught thousands of students and could not remember every name, but letters like this reminded him why he became a teacher. He put the letter in a box he has kept for thirty years.",
+     "transcript": "On the last day of term, Mr Chen received a letter from a former student. The student, now a doctor in another city, wrote that Mr Chen's biology lessons had first made her interested in science. She remembered that he never laughed at students' questions and often stayed after class to explain difficult points. Mr Chen said he had taught thousands of students and could not remember every name, but letters like this reminded him why he became a teacher. He put the letter in a box he has kept for thirty years.",
+     "questions": [
+      {
+       "q": "What is the former student now?",
+       "options": [
+        "A student still in Grade 1.",
+        "A biology teacher in the same school.",
+        "A shop manager.",
+        "A doctor in another city."
+       ],
+       "answer": 3,
+       "exp": "A doctor in another city."
+      },
+      {
+       "q": "What first made her interested in science?",
+       "options": [
+        "A sports club.",
+        "A film about space.",
+        "Mr Chen's biology lessons.",
+        "Her parents' factory."
+       ],
+       "answer": 2,
+       "exp": "Mr Chen's biology lessons."
+      },
+      {
+       "q": "What did Mr Chen often do after class?",
+       "options": [
+        "He stayed to explain difficult points.",
+        "He closed the lab.",
+        "He played basketball only.",
+        "He left immediately."
+       ],
+       "answer": 0,
+       "exp": "He stayed to explain difficult points."
+      },
+      {
+       "q": "Where did he put the letter?",
+       "options": [
+        "In the rubbish.",
+        "In a newspaper.",
+        "On the blackboard.",
+        "In a box he has kept for thirty years."
+       ],
+       "answer": 3,
+       "exp": "In a box he has kept for thirty years."
+      }
+     ]
+    },
+    {
+     "id": "sep20",
+     "title": "Weekend Farm Visits",
+     "audio": "A farm just outside the city invites families to visit on weekends. Visitors can pick strawberries in season, feed goats and learn how cheese is made. Tickets are cheaper if you book online, and children under six enter free. The farm uses the money to look after the animals and to run lessons for school groups on weekdays. The owner says many city children have never seen a real cow before. He hopes the visits will help them understand where food comes from.",
+     "transcript": "A farm just outside the city invites families to visit on weekends. Visitors can pick strawberries in season, feed goats and learn how cheese is made. Tickets are cheaper if you book online, and children under six enter free. The farm uses the money to look after the animals and to run lessons for school groups on weekdays. The owner says many city children have never seen a real cow before. He hopes the visits will help them understand where food comes from.",
+     "questions": [
+      {
+       "q": "When can families visit the farm?",
+       "options": [
+        "Only in winter nights.",
+        "Only on Monday mornings.",
+        "Every midnight.",
+        "On weekends."
+       ],
+       "answer": 3,
+       "exp": "On weekends."
+      },
+      {
+       "q": "Which activity is mentioned?",
+       "options": [
+        "Swimming in a river only.",
+        "Picking strawberries, feeding goats and learning about cheese.",
+        "Riding motorcycles.",
+        "Watching films all day."
+       ],
+       "answer": 1,
+       "exp": "Picking strawberries, feeding goats and learning about cheese."
+      },
+      {
+       "q": "How can visitors get cheaper tickets?",
+       "options": [
+        "By bringing no children.",
+        "By coming at night.",
+        "By booking online.",
+        "By paying in foreign currency only."
+       ],
+       "answer": 2,
+       "exp": "By booking online."
+      },
+      {
+       "q": "What does the owner hope children will understand?",
+       "options": [
+        "How to leave school early.",
+        "How to sell tickets.",
+        "Where food comes from.",
+        "How to drive a tractor at once."
+       ],
+       "answer": 2,
+       "exp": "Where food comes from."
+      }
+     ]
     }
    ]
   },
@@ -7053,6 +10696,234 @@
      ],
      "answer": 1,
      "exp": "literature 文学"
+    },
+    {
+     "id": "smw39",
+     "audio": "academic",
+     "options": [
+      "chemical",
+      "academic",
+      "automatic",
+      "academy"
+     ],
+     "answer": 1,
+     "exp": "academic 学术的"
+    },
+    {
+     "id": "smw40",
+     "audio": "professional",
+     "options": [
+      "confessional",
+      "professor",
+      "personal",
+      "professional"
+     ],
+     "answer": 3,
+     "exp": "professional 职业的；专业的"
+    },
+    {
+     "id": "smw41",
+     "audio": "influence",
+     "options": [
+      "insurance",
+      "confidence",
+      "influenza",
+      "influence"
+     ],
+     "answer": 3,
+     "exp": "influence 影响"
+    },
+    {
+     "id": "smw42",
+     "audio": "material",
+     "options": [
+      "material",
+      "matter",
+      "natural",
+      "memorial"
+     ],
+     "answer": 0,
+     "exp": "material 材料；物质的"
+    },
+    {
+     "id": "smw43",
+     "audio": "standard",
+     "options": [
+      "standard",
+      "student",
+      "steady",
+      "stand"
+     ],
+     "answer": 0,
+     "exp": "standard 标准"
+    },
+    {
+     "id": "smw44",
+     "audio": "official",
+     "options": [
+      "artificial",
+      "office",
+      "officially",
+      "official"
+     ],
+     "answer": 3,
+     "exp": "official 官方的；官员"
+    },
+    {
+     "id": "smw45",
+     "audio": "practical",
+     "options": [
+      "practice",
+      "practical",
+      "critical",
+      "political"
+     ],
+     "answer": 1,
+     "exp": "practical 实际的；实用的"
+    },
+    {
+     "id": "smw46",
+     "audio": "additional",
+     "options": [
+      "additional",
+      "national",
+      "conditional",
+      "traditional"
+     ],
+     "answer": 0,
+     "exp": "additional 额外的"
+    },
+    {
+     "id": "smw47",
+     "audio": "previous",
+     "options": [
+      "precious",
+      "serious",
+      "various",
+      "previous"
+     ],
+     "answer": 3,
+     "exp": "previous 以前的"
+    },
+    {
+     "id": "smw48",
+     "audio": "various",
+     "options": [
+      "curious",
+      "various",
+      "serious",
+      "previous"
+     ],
+     "answer": 1,
+     "exp": "various 各种各样的"
+    },
+    {
+     "id": "smw49",
+     "audio": "specific",
+     "options": [
+      "special",
+      "specific",
+      "Pacific",
+      "scientific"
+     ],
+     "answer": 1,
+     "exp": "specific 具体的；特定的"
+    },
+    {
+     "id": "smw50",
+     "audio": "positive",
+     "options": [
+      "positive",
+      "relative",
+      "position",
+      "possible"
+     ],
+     "answer": 0,
+     "exp": "positive 积极的；肯定的"
+    },
+    {
+     "id": "smw51",
+     "audio": "negative",
+     "options": [
+      "negative",
+      "native",
+      "relative",
+      "narrative"
+     ],
+     "answer": 0,
+     "exp": "negative 消极的；否定的"
+    },
+    {
+     "id": "smw52",
+     "audio": "original",
+     "options": [
+      "ordinary",
+      "origin",
+      "original",
+      "regional"
+     ],
+     "answer": 2,
+     "exp": "original 原来的；原创的"
+    },
+    {
+     "id": "smw53",
+     "audio": "financial",
+     "options": [
+      "final",
+      "official",
+      "financial",
+      "commercial"
+     ],
+     "answer": 2,
+     "exp": "financial 金融的；财政的"
+    },
+    {
+     "id": "smw54",
+     "audio": "medical",
+     "options": [
+      "musical",
+      "medical",
+      "chemical",
+      "physical"
+     ],
+     "answer": 1,
+     "exp": "medical 医学的；医疗的"
+    },
+    {
+     "id": "smw55",
+     "audio": "physical",
+     "options": [
+      "physics",
+      "medical",
+      "physical",
+      "typical"
+     ],
+     "answer": 2,
+     "exp": "physical 身体的；物理的"
+    },
+    {
+     "id": "smw56",
+     "audio": "political",
+     "options": [
+      "practical",
+      "identical",
+      "political",
+      "critical"
+     ],
+     "answer": 2,
+     "exp": "political 政治的"
+    },
+    {
+     "id": "smw57",
+     "audio": "historical",
+     "options": [
+      "historic",
+      "electrical",
+      "historical",
+      "hysterical"
+     ],
+     "answer": 2,
+     "exp": "historical 历史的"
     }
    ],
    "sentenceOrder": [
@@ -7751,6 +11622,331 @@
       "environment"
      ],
      "exp": "这个项目不仅节省了资金，还减少了对环境的破坏。"
+    },
+    {
+     "id": "sms39",
+     "audio": "The research findings have been published in an international journal.",
+     "words": [
+      "The",
+      "research",
+      "findings",
+      "have",
+      "been",
+      "published",
+      "in",
+      "an",
+      "international",
+      "journal"
+     ],
+     "exp": "这项研究成果已发表在一份国际期刊上。"
+    },
+    {
+     "id": "sms40",
+     "audio": "Students who take notes in class tend to remember more.",
+     "words": [
+      "Students",
+      "who",
+      "take",
+      "notes",
+      "in",
+      "class",
+      "tend",
+      "to",
+      "remember",
+      "more"
+     ],
+     "exp": "上课记笔记的学生往往记得更多。"
+    },
+    {
+     "id": "sms41",
+     "audio": "The new policy is intended to reduce traffic in the city centre.",
+     "words": [
+      "The",
+      "new",
+      "policy",
+      "is",
+      "intended",
+      "to",
+      "reduce",
+      "traffic",
+      "in",
+      "the",
+      "city",
+      "centre"
+     ],
+     "exp": "这项新政策旨在减少市中心的交通流量。"
+    },
+    {
+     "id": "sms42",
+     "audio": "It is widely believed that education can change a person's life.",
+     "words": [
+      "It",
+      "is",
+      "widely",
+      "believed",
+      "that",
+      "education",
+      "can",
+      "change",
+      "a",
+      "person's",
+      "life"
+     ],
+     "exp": "人们普遍认为教育能够改变一个人的人生。"
+    },
+    {
+     "id": "sms43",
+     "audio": "The museum provides visitors with a deeper understanding of local history.",
+     "words": [
+      "The",
+      "museum",
+      "provides",
+      "visitors",
+      "with",
+      "a",
+      "deeper",
+      "understanding",
+      "of",
+      "local",
+      "history"
+     ],
+     "exp": "博物馆让参观者更深入地了解当地历史。"
+    },
+    {
+     "id": "sms44",
+     "audio": "She managed to finish the report despite the limited time.",
+     "words": [
+      "She",
+      "managed",
+      "to",
+      "finish",
+      "the",
+      "report",
+      "despite",
+      "the",
+      "limited",
+      "time"
+     ],
+     "exp": "尽管时间有限，她还是完成了报告。"
+    },
+    {
+     "id": "sms45",
+     "audio": "Volunteering can help young people develop useful social skills.",
+     "words": [
+      "Volunteering",
+      "can",
+      "help",
+      "young",
+      "people",
+      "develop",
+      "useful",
+      "social",
+      "skills"
+     ],
+     "exp": "做志愿者可以帮助年轻人培养有用的社交技能。"
+    },
+    {
+     "id": "sms46",
+     "audio": "The factory has introduced new technology to improve production.",
+     "words": [
+      "The",
+      "factory",
+      "has",
+      "introduced",
+      "new",
+      "technology",
+      "to",
+      "improve",
+      "production"
+     ],
+     "exp": "这家工厂引进了新技术以提高产量。"
+    },
+    {
+     "id": "sms47",
+     "audio": "Many experts argue that early reading is good for children.",
+     "words": [
+      "Many",
+      "experts",
+      "argue",
+      "that",
+      "early",
+      "reading",
+      "is",
+      "good",
+      "for",
+      "children"
+     ],
+     "exp": "许多专家认为早期阅读对儿童有好处。"
+    },
+    {
+     "id": "sms48",
+     "audio": "The course is designed for students who have no previous experience.",
+     "words": [
+      "The",
+      "course",
+      "is",
+      "designed",
+      "for",
+      "students",
+      "who",
+      "have",
+      "no",
+      "previous",
+      "experience"
+     ],
+     "exp": "这门课是为没有先前经验的学生设计的。"
+    },
+    {
+     "id": "sms49",
+     "audio": "Climate change has become one of the most serious global issues.",
+     "words": [
+      "Climate",
+      "change",
+      "has",
+      "become",
+      "one",
+      "of",
+      "the",
+      "most",
+      "serious",
+      "global",
+      "issues"
+     ],
+     "exp": "气候变化已成为最严重的全球问题之一。"
+    },
+    {
+     "id": "sms50",
+     "audio": "He was offered the job on the basis of his interview.",
+     "words": [
+      "He",
+      "was",
+      "offered",
+      "the",
+      "job",
+      "on",
+      "the",
+      "basis",
+      "of",
+      "his",
+      "interview"
+     ],
+     "exp": "他凭面试表现获得了这份工作。"
+    },
+    {
+     "id": "sms51",
+     "audio": "A balanced diet should include vegetables fruit and protein.",
+     "words": [
+      "A",
+      "balanced",
+      "diet",
+      "should",
+      "include",
+      "vegetables",
+      "fruit",
+      "and",
+      "protein"
+     ],
+     "exp": "均衡饮食应包括蔬菜、水果和蛋白质。"
+    },
+    {
+     "id": "sms52",
+     "audio": "The two countries agreed to strengthen cooperation in education.",
+     "words": [
+      "The",
+      "two",
+      "countries",
+      "agreed",
+      "to",
+      "strengthen",
+      "cooperation",
+      "in",
+      "education"
+     ],
+     "exp": "两国同意加强在教育领域的合作。"
+    },
+    {
+     "id": "sms53",
+     "audio": "Online shopping has made it easier to compare prices.",
+     "words": [
+      "Online",
+      "shopping",
+      "has",
+      "made",
+      "it",
+      "easier",
+      "to",
+      "compare",
+      "prices"
+     ],
+     "exp": "网上购物让比价变得更加容易。"
+    },
+    {
+     "id": "sms54",
+     "audio": "The speaker stressed the importance of lifelong learning.",
+     "words": [
+      "The",
+      "speaker",
+      "stressed",
+      "the",
+      "importance",
+      "of",
+      "lifelong",
+      "learning"
+     ],
+     "exp": "演讲者强调了终身学习的重要性。"
+    },
+    {
+     "id": "sms55",
+     "audio": "Local people are proud of the traditional festival in their town.",
+     "words": [
+      "Local",
+      "people",
+      "are",
+      "proud",
+      "of",
+      "the",
+      "traditional",
+      "festival",
+      "in",
+      "their",
+      "town"
+     ],
+     "exp": "当地人为镇上的传统节日感到自豪。"
+    },
+    {
+     "id": "sms56",
+     "audio": "The project will not succeed unless everyone plays a part.",
+     "words": [
+      "The",
+      "project",
+      "will",
+      "not",
+      "succeed",
+      "unless",
+      "everyone",
+      "plays",
+      "a",
+      "part"
+     ],
+     "exp": "除非每个人都发挥作用，否则这个项目不会成功。"
+    },
+    {
+     "id": "sms57",
+     "audio": "She has been working on the same topic for three years.",
+     "words": [
+      "She",
+      "has",
+      "been",
+      "working",
+      "on",
+      "the",
+      "same",
+      "topic",
+      "for",
+      "three",
+      "years"
+     ],
+     "exp": "她已经在同一个课题上做了三年研究。"
     }
    ],
    "passage": [
@@ -8382,6 +12578,447 @@
        "exp": "Step out of their comfort zone."
       }
      ]
+    },
+    {
+     "id": "smp14",
+     "title": "Rethinking Homework",
+     "audio": "A senior high school in the east of the country has cut weekday homework by half in Grade 10 and Grade 11. The change followed a survey in which many students said they slept fewer than six hours a night. Teachers now try to finish new material in class and give shorter but more carefully designed tasks. After one term, average test scores did not fall, and more students reported that they had time for sport and reading. Some parents still worry that their children will be less competitive. The headteacher has invited parents to sit in on lessons so they can see how class time is used.",
+     "transcript": "A senior high school in the east of the country has cut weekday homework by half in Grade 10 and Grade 11. The change followed a survey in which many students said they slept fewer than six hours a night. Teachers now try to finish new material in class and give shorter but more carefully designed tasks. After one term, average test scores did not fall, and more students reported that they had time for sport and reading. Some parents still worry that their children will be less competitive. The headteacher has invited parents to sit in on lessons so they can see how class time is used.",
+     "questions": [
+      {
+       "q": "By how much was weekday homework cut?",
+       "options": [
+        "Only weekend homework was cut.",
+        "By half in Grades 10 and 11.",
+        "It was doubled.",
+        "It was removed completely in all grades."
+       ],
+       "answer": 1,
+       "exp": "By half in Grades 10 and 11."
+      },
+      {
+       "q": "What did the survey show?",
+       "options": [
+        "Teachers refused to give any work.",
+        "Many students slept fewer than six hours a night.",
+        "Everyone slept more than nine hours.",
+        "Students had too much free time."
+       ],
+       "answer": 1,
+       "exp": "Many students slept fewer than six hours a night."
+      },
+      {
+       "q": "What happened to test scores after one term?",
+       "options": [
+        "Only sport was tested.",
+        "Exams were cancelled.",
+        "All scores dropped sharply.",
+        "Average scores did not fall."
+       ],
+       "answer": 3,
+       "exp": "Average scores did not fall."
+      },
+      {
+       "q": "Why are some parents still worried?",
+       "options": [
+        "They want even more homework.",
+        "They want the school to close.",
+        "They fear their children will be less competitive.",
+        "They dislike sport."
+       ],
+       "answer": 2,
+       "exp": "They fear their children will be less competitive."
+      },
+      {
+       "q": "What has the headteacher invited parents to do?",
+       "options": [
+        "Cancel the change at once.",
+        "Sit in on lessons.",
+        "Write the tests.",
+        "Teach the classes."
+       ],
+       "answer": 1,
+       "exp": "Sit in on lessons."
+      }
+     ]
+    },
+    {
+     "id": "smp15",
+     "title": "A Local Museum's New Life",
+     "audio": "When the textile factory in Millbridge closed, the town lost both jobs and a piece of its identity. Ten years later, the main building was reopened as a museum and a workshop space for young designers. Old machines are on display, and former workers sometimes come to explain how they were used. Upstairs, a small business centre offers cheap desks to start-ups. The museum now attracts visitors from other cities, and two of the start-ups have already begun making cloth again, this time with more environmentally friendly methods. Town officials say the project shows that industrial heritage can support the future, not just record the past.",
+     "transcript": "When the textile factory in Millbridge closed, the town lost both jobs and a piece of its identity. Ten years later, the main building was reopened as a museum and a workshop space for young designers. Old machines are on display, and former workers sometimes come to explain how they were used. Upstairs, a small business centre offers cheap desks to start-ups. The museum now attracts visitors from other cities, and two of the start-ups have already begun making cloth again, this time with more environmentally friendly methods. Town officials say the project shows that industrial heritage can support the future, not just record the past.",
+     "questions": [
+      {
+       "q": "What happened when the factory closed?",
+       "options": [
+        "A new airport was built on the site at once.",
+        "Nothing in the town changed.",
+        "The town lost jobs and a piece of its identity.",
+        "The town immediately became a tourist capital."
+       ],
+       "answer": 2,
+       "exp": "The town lost jobs and a piece of its identity."
+      },
+      {
+       "q": "What is the main building used for now?",
+       "options": [
+        "A car park only.",
+        "A supermarket only.",
+        "A closed ruin with no visitors.",
+        "A museum and a workshop space for young designers."
+       ],
+       "answer": 3,
+       "exp": "A museum and a workshop space for young designers."
+      },
+      {
+       "q": "Who sometimes explains the old machines?",
+       "options": [
+        "Primary school children alone.",
+        "Nobody.",
+        "Former workers.",
+        "Only foreign tourists."
+       ],
+       "answer": 2,
+       "exp": "Former workers."
+      },
+      {
+       "q": "What is offered upstairs?",
+       "options": [
+        "Free hotel rooms.",
+        "A cinema.",
+        "Cheap desks to start-ups.",
+        "A swimming pool."
+       ],
+       "answer": 2,
+       "exp": "Cheap desks to start-ups."
+      },
+      {
+       "q": "How do some start-ups make cloth now?",
+       "options": [
+        "With more environmentally friendly methods.",
+        "By using only the old dirty methods.",
+        "By importing all cloth secretly.",
+        "They do not make cloth."
+       ],
+       "answer": 0,
+       "exp": "With more environmentally friendly methods."
+      }
+     ]
+    },
+    {
+     "id": "smp16",
+     "title": "Sleep and Teenagers",
+     "audio": "Scientists have long argued that teenagers' body clocks make it hard for them to fall asleep early. In one experiment, a group of schools delayed the first lesson from eight o'clock to half past eight. Researchers found that students slept on average thirty-five minutes more and were less likely to fall asleep in class. Their mood also improved, according to questionnaires. However, some teachers said the later start made it harder for parents who had to be at work by eight. A few schools have kept the new timetable; others have gone back to the old one. Experts say any change should consider both health and family needs.",
+     "transcript": "Scientists have long argued that teenagers' body clocks make it hard for them to fall asleep early. In one experiment, a group of schools delayed the first lesson from eight o'clock to half past eight. Researchers found that students slept on average thirty-five minutes more and were less likely to fall asleep in class. Their mood also improved, according to questionnaires. However, some teachers said the later start made it harder for parents who had to be at work by eight. A few schools have kept the new timetable; others have gone back to the old one. Experts say any change should consider both health and family needs.",
+     "questions": [
+      {
+       "q": "Why do teenagers often find it hard to sleep early?",
+       "options": [
+        "They never feel tired.",
+        "Their body clocks make it difficult.",
+        "They are forbidden to sleep.",
+        "Schools require them to stay up."
+       ],
+       "answer": 1,
+       "exp": "Their body clocks make it difficult."
+      },
+      {
+       "q": "How was the first lesson changed in the experiment?",
+       "options": [
+        "It was delayed from eight to half past eight.",
+        "It was cancelled.",
+        "It was moved to six o'clock.",
+        "It was held at night."
+       ],
+       "answer": 0,
+       "exp": "It was delayed from eight to half past eight."
+      },
+      {
+       "q": "How much more did students sleep on average?",
+       "options": [
+        "Thirty-five minutes more.",
+        "Three hours more.",
+        "Five minutes less.",
+        "No difference at all."
+       ],
+       "answer": 0,
+       "exp": "Thirty-five minutes more."
+      },
+      {
+       "q": "What problem did some teachers mention?",
+       "options": [
+        "The later start was harder for parents who work at eight.",
+        "Classrooms were too cold.",
+        "Students refused to come.",
+        "There were no questionnaires."
+       ],
+       "answer": 0,
+       "exp": "The later start was harder for parents who work at eight."
+      },
+      {
+       "q": "What do experts suggest?",
+       "options": [
+        "Family needs should be ignored.",
+        "Any change should consider both health and family needs.",
+        "Sleep does not matter.",
+        "All schools must start at six."
+       ],
+       "answer": 1,
+       "exp": "Any change should consider both health and family needs."
+      }
+     ]
+    },
+    {
+     "id": "smp17",
+     "title": "Women in Science Mentoring",
+     "audio": "A university science department has started a mentoring programme that pairs first-year female students with women who work in laboratories or technology companies. The mentors meet the students once a month, either online or in person, and talk about courses, internships and the difficulties they faced early in their careers. After the first year, the department found that fewer female students dropped out of physics and computer science. Several students said they had not realized that a career in research was possible for them until they met their mentors. The programme will be extended to second-year students next autumn.",
+     "transcript": "A university science department has started a mentoring programme that pairs first-year female students with women who work in laboratories or technology companies. The mentors meet the students once a month, either online or in person, and talk about courses, internships and the difficulties they faced early in their careers. After the first year, the department found that fewer female students dropped out of physics and computer science. Several students said they had not realized that a career in research was possible for them until they met their mentors. The programme will be extended to second-year students next autumn.",
+     "questions": [
+      {
+       "q": "Who are the first-year students paired with?",
+       "options": [
+        "Women who work in laboratories or technology companies.",
+        "Only male professors.",
+        "Sports coaches only.",
+        "Random shopkeepers."
+       ],
+       "answer": 0,
+       "exp": "Women who work in laboratories or technology companies."
+      },
+      {
+       "q": "How often do they meet?",
+       "options": [
+        "Never in person or online.",
+        "Once a month.",
+        "Only once in four years.",
+        "Once a day."
+       ],
+       "answer": 1,
+       "exp": "Once a month."
+      },
+      {
+       "q": "What did the department find after the first year?",
+       "options": [
+        "Fewer female students dropped out of physics and computer science.",
+        "The programme had no effect at all.",
+        "No one talked about careers.",
+        "All female students left."
+       ],
+       "answer": 0,
+       "exp": "Fewer female students dropped out of physics and computer science."
+      },
+      {
+       "q": "What had some students not realized before?",
+       "options": [
+        "That mentors were unfriendly.",
+        "That a career in research was possible for them.",
+        "That university was free.",
+        "That science courses did not exist."
+       ],
+       "answer": 1,
+       "exp": "That a career in research was possible for them."
+      },
+      {
+       "q": "Who will the programme include next autumn?",
+       "options": [
+        "Only primary pupils.",
+        "Nobody new.",
+        "Second-year students as well.",
+        "Only retired teachers."
+       ],
+       "answer": 2,
+       "exp": "Second-year students as well."
+      }
+     ]
+    },
+    {
+     "id": "smp18",
+     "title": "The Cost of Fast Fashion",
+     "audio": "A recent documentary has drawn attention to the environmental cost of cheap, quickly changing clothes, often called fast fashion. The film shows rivers near factories that have been polluted by dyes, and interviews workers who say they are under pressure to produce more in less time. After the documentary was shown, several clothing brands promised to use safer dyes and to publish lists of their suppliers. Critics say promises are not enough unless they are checked independently. Some students have started clothes-swapping events on campus so that fewer new items need to be bought. Experts agree that both companies and customers have a role to play.",
+     "transcript": "A recent documentary has drawn attention to the environmental cost of cheap, quickly changing clothes, often called fast fashion. The film shows rivers near factories that have been polluted by dyes, and interviews workers who say they are under pressure to produce more in less time. After the documentary was shown, several clothing brands promised to use safer dyes and to publish lists of their suppliers. Critics say promises are not enough unless they are checked independently. Some students have started clothes-swapping events on campus so that fewer new items need to be bought. Experts agree that both companies and customers have a role to play.",
+     "questions": [
+      {
+       "q": "What is the documentary about?",
+       "options": [
+        "The environmental cost of fast fashion.",
+        "How to design evening dresses.",
+        "A sports competition.",
+        "The history of cotton in one village only."
+       ],
+       "answer": 0,
+       "exp": "The environmental cost of fast fashion."
+      },
+      {
+       "q": "What problem near factories is shown?",
+       "options": [
+        "Rivers polluted by dyes.",
+        "Too many trees.",
+        "A lack of any factories.",
+        "Clean water everywhere."
+       ],
+       "answer": 0,
+       "exp": "Rivers polluted by dyes."
+      },
+      {
+       "q": "What did some brands promise after the film?",
+       "options": [
+        "To ignore the criticism.",
+        "To close all shops at once.",
+        "To use safer dyes and publish supplier lists.",
+        "To stop making any clothes."
+       ],
+       "answer": 2,
+       "exp": "To use safer dyes and publish supplier lists."
+      },
+      {
+       "q": "What do critics say about the promises?",
+       "options": [
+        "Promises are enough on their own.",
+        "No checks are ever needed.",
+        "Customers should not care.",
+        "They should be checked independently."
+       ],
+       "answer": 3,
+       "exp": "They should be checked independently."
+      },
+      {
+       "q": "What have some students started doing?",
+       "options": [
+        "Clothes-swapping events on campus.",
+        "Burning old clothes in class.",
+        "Forcing everyone to buy more.",
+        "Banning all second-hand clothes."
+       ],
+       "answer": 0,
+       "exp": "Clothes-swapping events on campus."
+      }
+     ]
+    },
+    {
+     "id": "smp19",
+     "title": "A Town's Language Programme",
+     "audio": "In a small border town, many shopkeepers have started learning the language of the neighbouring country. The town government pays for evening classes, and tourism students from the local college help with conversation practice. Shopkeepers say they can now greet visitors and explain prices more clearly, which has led to fewer misunderstandings. Visitor numbers have risen, though it is hard to say how much of that is due to the language classes. A cafe owner admitted that grammar is still difficult, but she can already handle simple orders. The college plans to offer a short summer course for teenagers next year.",
+     "transcript": "In a small border town, many shopkeepers have started learning the language of the neighbouring country. The town government pays for evening classes, and tourism students from the local college help with conversation practice. Shopkeepers say they can now greet visitors and explain prices more clearly, which has led to fewer misunderstandings. Visitor numbers have risen, though it is hard to say how much of that is due to the language classes. A cafe owner admitted that grammar is still difficult, but she can already handle simple orders. The college plans to offer a short summer course for teenagers next year.",
+     "questions": [
+      {
+       "q": "Who is learning the neighbouring country's language?",
+       "options": [
+        "Many shopkeepers in a border town.",
+        "Nobody in the town.",
+        "Only babies.",
+        "People in a capital city far away."
+       ],
+       "answer": 0,
+       "exp": "Many shopkeepers in a border town."
+      },
+      {
+       "q": "Who helps with conversation practice?",
+       "options": [
+        "Primary school dropouts only.",
+        "Foreign soldiers.",
+        "Tourism students from the local college.",
+        "No one."
+       ],
+       "answer": 2,
+       "exp": "Tourism students from the local college."
+      },
+      {
+       "q": "What benefit do shopkeepers mention?",
+       "options": [
+        "Fewer visitors than before.",
+        "Higher rents for all shops.",
+        "They no longer need prices.",
+        "Fewer misunderstandings with visitors."
+       ],
+       "answer": 3,
+       "exp": "Fewer misunderstandings with visitors."
+      },
+      {
+       "q": "What is still difficult for the cafe owner?",
+       "options": [
+        "Opening the cafe.",
+        "Grammar.",
+        "Simple orders.",
+        "Saying hello."
+       ],
+       "answer": 1,
+       "exp": "Grammar."
+      },
+      {
+       "q": "What is planned for teenagers next year?",
+       "options": [
+        "A four-year degree abroad only.",
+        "A short summer course.",
+        "Closing the college.",
+        "No language classes at all."
+       ],
+       "answer": 1,
+       "exp": "A short summer course."
+      }
+     ]
+    },
+    {
+     "id": "smp20",
+     "title": "After the Flood",
+     "audio": "Last summer a sudden flood damaged more than three hundred homes in Riverside County. In the months that followed, volunteers helped families clean out the mud and temporary houses were set up on higher ground. Engineers are now strengthening the river banks and reviewing the warning system, which some residents said came too late. A local teacher started a fund to replace schoolbooks that had been destroyed. By spring, most children were back in their original school, though some families had decided to move away. Officials warned that heavier rain may become more common, and that building closer to the river should be limited.",
+     "transcript": "Last summer a sudden flood damaged more than three hundred homes in Riverside County. In the months that followed, volunteers helped families clean out the mud and temporary houses were set up on higher ground. Engineers are now strengthening the river banks and reviewing the warning system, which some residents said came too late. A local teacher started a fund to replace schoolbooks that had been destroyed. By spring, most children were back in their original school, though some families had decided to move away. Officials warned that heavier rain may become more common, and that building closer to the river should be limited.",
+     "questions": [
+      {
+       "q": "How many homes were damaged by the flood?",
+       "options": [
+        "Exactly fifty.",
+        "Fewer than twenty.",
+        "None.",
+        "More than three hundred."
+       ],
+       "answer": 3,
+       "exp": "More than three hundred."
+      },
+      {
+       "q": "What criticism did some residents make?",
+       "options": [
+        "Volunteers refused to help.",
+        "No flood happened.",
+        "The warning system came too late.",
+        "There was too much warning."
+       ],
+       "answer": 2,
+       "exp": "The warning system came too late."
+      },
+      {
+       "q": "What did a local teacher start?",
+       "options": [
+        "A plan to close the school forever.",
+        "A fund to replace destroyed schoolbooks.",
+        "A swimming club in the river.",
+        "A campaign to build nearer the water."
+       ],
+       "answer": 1,
+       "exp": "A fund to replace destroyed schoolbooks."
+      },
+      {
+       "q": "Where were most children by spring?",
+       "options": [
+        "Only in another country.",
+        "Still without any school.",
+        "Back in their original school.",
+        "Living on boats."
+       ],
+       "answer": 2,
+       "exp": "Back in their original school."
+      },
+      {
+       "q": "What did officials warn about future building?",
+       "options": [
+        "Everyone should build on the river banks.",
+        "Building closer to the river should be limited.",
+        "No repairs are needed.",
+        "Rain will certainly stop forever."
+       ],
+       "answer": 1,
+       "exp": "Building closer to the river should be limited."
+      }
+     ]
     }
    ]
   },
@@ -8842,6 +13479,234 @@
      ],
      "answer": 2,
      "exp": "vulnerability 脆弱性"
+    },
+    {
+     "id": "shw39",
+     "audio": "sophisticated",
+     "options": [
+      "complicated",
+      "sophisticated",
+      "dedicated",
+      "specified"
+     ],
+     "answer": 1,
+     "exp": "sophisticated 精密的；老练的"
+    },
+    {
+     "id": "shw40",
+     "audio": "transformation",
+     "options": [
+      "information",
+      "transformation",
+      "transportation",
+      "translation"
+     ],
+     "answer": 1,
+     "exp": "transformation 转变；改革"
+    },
+    {
+     "id": "shw41",
+     "audio": "interpretation",
+     "options": [
+      "international",
+      "invention",
+      "interpretation",
+      "interruption"
+     ],
+     "answer": 2,
+     "exp": "interpretation 解释；口译"
+    },
+    {
+     "id": "shw42",
+     "audio": "implementation",
+     "options": [
+      "improvement",
+      "implication",
+      "implementation",
+      "impression"
+     ],
+     "answer": 2,
+     "exp": "implementation 实施；执行"
+    },
+    {
+     "id": "shw43",
+     "audio": "justification",
+     "options": [
+      "justification",
+      "institution",
+      "satisfaction",
+      "identification"
+     ],
+     "answer": 0,
+     "exp": "justification 正当理由；解释"
+    },
+    {
+     "id": "shw44",
+     "audio": "globalization",
+     "options": [
+      "globalization",
+      "civilization",
+      "realization",
+      "organization"
+     ],
+     "answer": 0,
+     "exp": "globalization 全球化"
+    },
+    {
+     "id": "shw45",
+     "audio": "industrialization",
+     "options": [
+      "internationalization",
+      "civilization",
+      "industrial",
+      "industrialization"
+     ],
+     "answer": 3,
+     "exp": "industrialization 工业化"
+    },
+    {
+     "id": "shw46",
+     "audio": "urbanization",
+     "options": [
+      "combination",
+      "civilization",
+      "urbanization",
+      "organization"
+     ],
+     "answer": 2,
+     "exp": "urbanization 城市化"
+    },
+    {
+     "id": "shw47",
+     "audio": "philosophical",
+     "options": [
+      "philosophical",
+      "psychological",
+      "physical",
+      "political"
+     ],
+     "answer": 0,
+     "exp": "philosophical 哲学的"
+    },
+    {
+     "id": "shw48",
+     "audio": "psychological",
+     "options": [
+      "philosophical",
+      "logical",
+      "biological",
+      "psychological"
+     ],
+     "answer": 3,
+     "exp": "psychological 心理的"
+    },
+    {
+     "id": "shw49",
+     "audio": "technological",
+     "options": [
+      "biological",
+      "technological",
+      "technical",
+      "logical"
+     ],
+     "answer": 1,
+     "exp": "technological 技术的"
+    },
+    {
+     "id": "shw50",
+     "audio": "constitutional",
+     "options": [
+      "national",
+      "institutional",
+      "constitutional",
+      "conventional"
+     ],
+     "answer": 2,
+     "exp": "constitutional 宪法的；体质的"
+    },
+    {
+     "id": "shw51",
+     "audio": "demonstrate",
+     "options": [
+      "demonstrate",
+      "remonstrate",
+      "concentrate",
+      "illustrate"
+     ],
+     "answer": 0,
+     "exp": "demonstrate 证明；演示"
+    },
+    {
+     "id": "shw52",
+     "audio": "accumulate",
+     "options": [
+      "stimulate",
+      "calculate",
+      "communicate",
+      "accumulate"
+     ],
+     "answer": 3,
+     "exp": "accumulate 积累"
+    },
+    {
+     "id": "shw53",
+     "audio": "simultaneous",
+     "options": [
+      "homogeneous",
+      "spontaneous",
+      "instantaneous",
+      "simultaneous"
+     ],
+     "answer": 3,
+     "exp": "simultaneous 同时发生的"
+    },
+    {
+     "id": "shw54",
+     "audio": "prestigious",
+     "options": [
+      "religious",
+      "prestigious",
+      "previous",
+      "precious"
+     ],
+     "answer": 1,
+     "exp": "prestigious 有声望的"
+    },
+    {
+     "id": "shw55",
+     "audio": "prosperous",
+     "options": [
+      "prosper",
+      "prosperous",
+      "dangerous",
+      "numerous"
+     ],
+     "answer": 1,
+     "exp": "prosperous 繁荣的"
+    },
+    {
+     "id": "shw56",
+     "audio": "extraordinary",
+     "options": [
+      "extra",
+      "temporary",
+      "extraordinary",
+      "ordinary"
+     ],
+     "answer": 2,
+     "exp": "extraordinary 非凡的"
+    },
+    {
+     "id": "shw57",
+     "audio": "humanitarian",
+     "options": [
+      "humanitarian",
+      "historian",
+      "vegetarian",
+      "human"
+     ],
+     "answer": 0,
+     "exp": "humanitarian 人道主义的"
     }
    ],
    "sentenceOrder": [
@@ -8864,7 +13729,7 @@
     },
     {
      "id": "shs2",
-     "audio": "Sustainable development requires balancing economic, social and environmental needs.",
+     "audio": "Sustainable development requires balancing economic social and environmental needs.",
      "words": [
       "Sustainable",
       "development",
@@ -9609,6 +14474,362 @@
       "carefully"
      ],
      "exp": "尽管远程办公有明显的优势，但如果管理不当，可能导致孤立感。"
+    },
+    {
+     "id": "shs39",
+     "audio": "Had the committee been given more time the plan would have been better.",
+     "words": [
+      "Had",
+      "the",
+      "committee",
+      "been",
+      "given",
+      "more",
+      "time",
+      "the",
+      "plan",
+      "would",
+      "have",
+      "been",
+      "better"
+     ],
+     "exp": "如果委员会能有更多时间，计划本可以更好。"
+    },
+    {
+     "id": "shs40",
+     "audio": "What distinguishes a great leader is the ability to listen carefully.",
+     "words": [
+      "What",
+      "distinguishes",
+      "a",
+      "great",
+      "leader",
+      "is",
+      "the",
+      "ability",
+      "to",
+      "listen",
+      "carefully"
+     ],
+     "exp": "伟大领导者的独特之处在于认真倾听的能力。"
+    },
+    {
+     "id": "shs41",
+     "audio": "The decline in bee populations has raised concerns among scientists worldwide.",
+     "words": [
+      "The",
+      "decline",
+      "in",
+      "bee",
+      "populations",
+      "has",
+      "raised",
+      "concerns",
+      "among",
+      "scientists",
+      "worldwide"
+     ],
+     "exp": "蜜蜂数量的下降引起了全世界科学家的担忧。"
+    },
+    {
+     "id": "shs42",
+     "audio": "Only by combining theory with practice can students fully understand the subject.",
+     "words": [
+      "Only",
+      "by",
+      "combining",
+      "theory",
+      "with",
+      "practice",
+      "can",
+      "students",
+      "fully",
+      "understand",
+      "the",
+      "subject"
+     ],
+     "exp": "只有把理论与实践结合起来，学生才能真正理解这门学科。"
+    },
+    {
+     "id": "shs43",
+     "audio": "The author argues that economic growth should not come at the cost of the environment.",
+     "words": [
+      "The",
+      "author",
+      "argues",
+      "that",
+      "economic",
+      "growth",
+      "should",
+      "not",
+      "come",
+      "at",
+      "the",
+      "cost",
+      "of",
+      "the",
+      "environment"
+     ],
+     "exp": "作者认为经济增长不应以牺牲环境为代价。"
+    },
+    {
+     "id": "shs44",
+     "audio": "Despite being rejected several times she persisted with her research proposal.",
+     "words": [
+      "Despite",
+      "being",
+      "rejected",
+      "several",
+      "times",
+      "she",
+      "persisted",
+      "with",
+      "her",
+      "research",
+      "proposal"
+     ],
+     "exp": "尽管多次被拒，她仍坚持自己的研究计划。"
+    },
+    {
+     "id": "shs45",
+     "audio": "It remains to be seen whether the new law will achieve its goals.",
+     "words": [
+      "It",
+      "remains",
+      "to",
+      "be",
+      "seen",
+      "whether",
+      "the",
+      "new",
+      "law",
+      "will",
+      "achieve",
+      "its",
+      "goals"
+     ],
+     "exp": "这项新法律能否实现目标，还有待观察。"
+    },
+    {
+     "id": "shs46",
+     "audio": "The documentary sheds light on the living conditions of migrant workers.",
+     "words": [
+      "The",
+      "documentary",
+      "sheds",
+      "light",
+      "on",
+      "the",
+      "living",
+      "conditions",
+      "of",
+      "migrant",
+      "workers"
+     ],
+     "exp": "这部纪录片揭示了农民工的生活状况。"
+    },
+    {
+     "id": "shs47",
+     "audio": "Far from solving the problem the measure has created new difficulties.",
+     "words": [
+      "Far",
+      "from",
+      "solving",
+      "the",
+      "problem",
+      "the",
+      "measure",
+      "has",
+      "created",
+      "new",
+      "difficulties"
+     ],
+     "exp": "这项措施非但没有解决问题，反而造成了新的困难。"
+    },
+    {
+     "id": "shs48",
+     "audio": "The more independent students become the better they can manage their studies.",
+     "words": [
+      "The",
+      "more",
+      "independent",
+      "students",
+      "become",
+      "the",
+      "better",
+      "they",
+      "can",
+      "manage",
+      "their",
+      "studies"
+     ],
+     "exp": "学生越独立，就越能管理好自己的学习。"
+    },
+    {
+     "id": "shs49",
+     "audio": "There is growing evidence that regular reading improves concentration and memory.",
+     "words": [
+      "There",
+      "is",
+      "growing",
+      "evidence",
+      "that",
+      "regular",
+      "reading",
+      "improves",
+      "concentration",
+      "and",
+      "memory"
+     ],
+     "exp": "越来越多的证据表明，经常阅读可以提高注意力和记忆力。"
+    },
+    {
+     "id": "shs50",
+     "audio": "Critics claim that the advertisement gives a misleading picture of the product.",
+     "words": [
+      "Critics",
+      "claim",
+      "that",
+      "the",
+      "advertisement",
+      "gives",
+      "a",
+      "misleading",
+      "picture",
+      "of",
+      "the",
+      "product"
+     ],
+     "exp": "批评者声称这则广告对产品作了误导性的描述。"
+    },
+    {
+     "id": "shs51",
+     "audio": "In order to remain competitive companies must keep investing in innovation.",
+     "words": [
+      "In",
+      "order",
+      "to",
+      "remain",
+      "competitive",
+      "companies",
+      "must",
+      "keep",
+      "investing",
+      "in",
+      "innovation"
+     ],
+     "exp": "为了保持竞争力，公司必须持续投资于创新。"
+    },
+    {
+     "id": "shs52",
+     "audio": "The findings challenge the widely accepted view of how children learn languages.",
+     "words": [
+      "The",
+      "findings",
+      "challenge",
+      "the",
+      "widely",
+      "accepted",
+      "view",
+      "of",
+      "how",
+      "children",
+      "learn",
+      "languages"
+     ],
+     "exp": "这些发现挑战了关于儿童如何学习语言的普遍看法。"
+    },
+    {
+     "id": "shs53",
+     "audio": "Unless immediate action is taken the damage may become irreversible.",
+     "words": [
+      "Unless",
+      "immediate",
+      "action",
+      "is",
+      "taken",
+      "the",
+      "damage",
+      "may",
+      "become",
+      "irreversible"
+     ],
+     "exp": "除非立即采取行动，否则损害可能无法挽回。"
+    },
+    {
+     "id": "shs54",
+     "audio": "The professor is credited with introducing a new approach to teaching writing.",
+     "words": [
+      "The",
+      "professor",
+      "is",
+      "credited",
+      "with",
+      "introducing",
+      "a",
+      "new",
+      "approach",
+      "to",
+      "teaching",
+      "writing"
+     ],
+     "exp": "这位教授因引入一种新的写作教学方法而受到赞誉。"
+    },
+    {
+     "id": "shs55",
+     "audio": "While technology brings convenience it also raises questions about privacy.",
+     "words": [
+      "While",
+      "technology",
+      "brings",
+      "convenience",
+      "it",
+      "also",
+      "raises",
+      "questions",
+      "about",
+      "privacy"
+     ],
+     "exp": "技术在带来便利的同时，也引发了关于隐私的问题。"
+    },
+    {
+     "id": "shs56",
+     "audio": "Few people realized at the time how significant the discovery would be.",
+     "words": [
+      "Few",
+      "people",
+      "realized",
+      "at",
+      "the",
+      "time",
+      "how",
+      "significant",
+      "the",
+      "discovery",
+      "would",
+      "be"
+     ],
+     "exp": "当时很少有人意识到这一发现会有多么重要。"
+    },
+    {
+     "id": "shs57",
+     "audio": "The report highlights the gap between educational resources in urban and rural areas.",
+     "words": [
+      "The",
+      "report",
+      "highlights",
+      "the",
+      "gap",
+      "between",
+      "educational",
+      "resources",
+      "in",
+      "urban",
+      "and",
+      "rural",
+      "areas"
+     ],
+     "exp": "报告凸显了城乡教育资源之间的差距。"
     }
    ],
    "passage": [
@@ -10361,6 +15582,447 @@
        ],
        "answer": 3,
        "exp": "It is valuable if it is balanced."
+      }
+     ]
+    },
+    {
+     "id": "shp14",
+     "title": "The Attention Economy",
+     "audio": "Researchers who study the attention economy argue that many digital products are designed to keep users scrolling for as long as possible, because that is how the companies earn advertising money. Experiments have shown that turning off notifications and moving social apps off the home screen can reduce daily use by twenty to forty minutes. Some schools now require phones to be kept in lockers during lessons, and a few companies have introduced 'focus hours' when internal messages are delayed. Critics of these measures say that self-control should be a personal responsibility, not a rule. Supporters reply that design itself can weaken self-control, so institutions need to change the environment, not just give advice.",
+     "transcript": "Researchers who study the attention economy argue that many digital products are designed to keep users scrolling for as long as possible, because that is how the companies earn advertising money. Experiments have shown that turning off notifications and moving social apps off the home screen can reduce daily use by twenty to forty minutes. Some schools now require phones to be kept in lockers during lessons, and a few companies have introduced 'focus hours' when internal messages are delayed. Critics of these measures say that self-control should be a personal responsibility, not a rule. Supporters reply that design itself can weaken self-control, so institutions need to change the environment, not just give advice.",
+     "questions": [
+      {
+       "q": "How do many digital companies earn money, according to the researchers?",
+       "options": [
+        "Through advertising linked to long scrolling time.",
+        "By turning off all notifications for free.",
+        "By selling school lockers.",
+        "By teaching self-control courses only."
+       ],
+       "answer": 0,
+       "exp": "Through advertising linked to long scrolling time."
+      },
+      {
+       "q": "What can reduce daily use by twenty to forty minutes?",
+       "options": [
+        "Using the phone even more.",
+        "Turning off notifications and moving apps off the home screen.",
+        "Adding more notifications.",
+        "Keeping all apps on the first screen."
+       ],
+       "answer": 1,
+       "exp": "Turning off notifications and moving apps off the home screen."
+      },
+      {
+       "q": "What do some schools require during lessons?",
+       "options": [
+        "Phones to stay in students' hands.",
+        "Teachers to ignore phones.",
+        "Phones to be kept in lockers.",
+        "Students to film the class."
+       ],
+       "answer": 2,
+       "exp": "Phones to be kept in lockers."
+      },
+      {
+       "q": "What do critics of these measures argue?",
+       "options": [
+        "Advertising should increase in class.",
+        "Design has no effect on behaviour.",
+        "Institutions must ban all self-control.",
+        "Self-control should be a personal responsibility, not a rule."
+       ],
+       "answer": 3,
+       "exp": "Self-control should be a personal responsibility, not a rule."
+      },
+      {
+       "q": "What do supporters say institutions should do?",
+       "options": [
+        "Increase scrolling time.",
+        "Remove all books from lockers.",
+        "Change the environment, not just give advice.",
+        "Give advice and change nothing else."
+       ],
+       "answer": 2,
+       "exp": "Change the environment, not just give advice."
+      }
+     ]
+    },
+    {
+     "id": "shp15",
+     "title": "Restoring a Wetland",
+     "audio": "For decades a wetland on the edge of the city was drained so that the land could be used for factories and later abandoned. Five years ago a restoration project began: channels were reopened, native plants were put back, and a path for walkers and cyclists was built around the edge, not through the centre. Bird counts in the fourth year were three times higher than in the first year, and flood water after heavy rain now spreads across the wetland instead of rushing into nearby streets. Some nearby residents complained about mosquitoes in the first two summers, but the number has since fallen as fish and frogs returned. Scientists say the project is a reminder that damaged ecosystems can recover if they are given time and the right conditions.",
+     "transcript": "For decades a wetland on the edge of the city was drained so that the land could be used for factories and later abandoned. Five years ago a restoration project began: channels were reopened, native plants were put back, and a path for walkers and cyclists was built around the edge, not through the centre. Bird counts in the fourth year were three times higher than in the first year, and flood water after heavy rain now spreads across the wetland instead of rushing into nearby streets. Some nearby residents complained about mosquitoes in the first two summers, but the number has since fallen as fish and frogs returned. Scientists say the project is a reminder that damaged ecosystems can recover if they are given time and the right conditions.",
+     "questions": [
+      {
+       "q": "What happened to the wetland for decades?",
+       "options": [
+        "It was drained for factories and later abandoned.",
+        "It was carefully protected from the start.",
+        "It was turned into a beach resort.",
+        "It never existed."
+       ],
+       "answer": 0,
+       "exp": "It was drained for factories and later abandoned."
+      },
+      {
+       "q": "Where was the path built?",
+       "options": [
+        "It was never built.",
+        "Across a highway.",
+        "Straight through the centre only.",
+        "Around the edge, not through the centre."
+       ],
+       "answer": 3,
+       "exp": "Around the edge, not through the centre."
+      },
+      {
+       "q": "How did bird counts change by the fourth year?",
+       "options": [
+        "Birds were not counted.",
+        "They stayed exactly the same.",
+        "They fell to zero.",
+        "They were three times higher than in the first year."
+       ],
+       "answer": 3,
+       "exp": "They were three times higher than in the first year."
+      },
+      {
+       "q": "What happens to flood water after heavy rain now?",
+       "options": [
+        "There is never any rain.",
+        "It spreads across the wetland instead of rushing into streets.",
+        "It always floods the streets more than before.",
+        "It disappears into factories."
+       ],
+       "answer": 1,
+       "exp": "It spreads across the wetland instead of rushing into streets."
+      },
+      {
+       "q": "Why has the mosquito problem eased?",
+       "options": [
+        "Residents left the city.",
+        "All water was removed again.",
+        "Chemicals were used every hour.",
+        "Fish and frogs have returned."
+       ],
+       "answer": 3,
+       "exp": "Fish and frogs have returned."
+      }
+     ]
+    },
+    {
+     "id": "shp16",
+     "title": "University Admissions Essays",
+     "audio": "An admissions officer at a well-known university said that many applications are now hard to judge because personal essays sound increasingly similar. Some students use the same examples, and a growing number appear to rely on writing tools that produce fluent but general text. The university will not ban such tools, but it has added a short, timed writing task on the interview day, and interviewers are asked to talk through one paragraph of the essay with the applicant. The aim is not to catch students out, but to see whether they can explain their own experiences in their own words. Several other universities are watching the experiment with interest. The officer added that original, even imperfect, writing is more useful than a polished essay that could belong to anyone.",
+     "transcript": "An admissions officer at a well-known university said that many applications are now hard to judge because personal essays sound increasingly similar. Some students use the same examples, and a growing number appear to rely on writing tools that produce fluent but general text. The university will not ban such tools, but it has added a short, timed writing task on the interview day, and interviewers are asked to talk through one paragraph of the essay with the applicant. The aim is not to catch students out, but to see whether they can explain their own experiences in their own words. Several other universities are watching the experiment with interest. The officer added that original, even imperfect, writing is more useful than a polished essay that could belong to anyone.",
+     "questions": [
+      {
+       "q": "Why are many essays hard to judge?",
+       "options": [
+        "They sound increasingly similar.",
+        "They are all written by hand in class.",
+        "Essays are no longer required.",
+        "There are too few applications."
+       ],
+       "answer": 0,
+       "exp": "They sound increasingly similar."
+      },
+      {
+       "q": "What problem is mentioned about writing tools?",
+       "options": [
+        "They are already banned everywhere.",
+        "They always improve originality.",
+        "They can produce fluent but general text.",
+        "They cannot produce any text."
+       ],
+       "answer": 2,
+       "exp": "They can produce fluent but general text."
+      },
+      {
+       "q": "What has the university added on the interview day?",
+       "options": [
+        "A four-hour sports test only.",
+        "A group singing test.",
+        "A ban on all interviews.",
+        "A short, timed writing task."
+       ],
+       "answer": 3,
+       "exp": "A short, timed writing task."
+      },
+      {
+       "q": "What are interviewers asked to do?",
+       "options": [
+        "Write the essay for the student.",
+        "Talk through one paragraph of the essay with the applicant.",
+        "Ignore the essay completely.",
+        "Mark only the student's clothes."
+       ],
+       "answer": 1,
+       "exp": "Talk through one paragraph of the essay with the applicant."
+      },
+      {
+       "q": "What kind of writing does the officer prefer?",
+       "options": [
+        "No writing at all.",
+        "Copied text from a tool only.",
+        "A polished essay that could belong to anyone.",
+        "Original, even imperfect, writing."
+       ],
+       "answer": 3,
+       "exp": "Original, even imperfect, writing."
+      }
+     ]
+    },
+    {
+     "id": "shp17",
+     "title": "A Living Wage Experiment",
+     "audio": "A medium-sized delivery company recently raised its lowest wage to a level that researchers call a living wage, enough to cover basic costs in the city where most of its workers live. Managers feared that higher pay would force the company to cut jobs or raise prices sharply. After nine months, staff turnover had fallen, and the cost of repeatedly training new workers had dropped by more than the extra wages. Customer complaints about late deliveries also declined. The company did raise some prices slightly, but less than it had first expected. An economist who studied the case warned that results may differ in firms with tighter profit margins, and that a single example should not be treated as a universal rule.",
+     "transcript": "A medium-sized delivery company recently raised its lowest wage to a level that researchers call a living wage, enough to cover basic costs in the city where most of its workers live. Managers feared that higher pay would force the company to cut jobs or raise prices sharply. After nine months, staff turnover had fallen, and the cost of repeatedly training new workers had dropped by more than the extra wages. Customer complaints about late deliveries also declined. The company did raise some prices slightly, but less than it had first expected. An economist who studied the case warned that results may differ in firms with tighter profit margins, and that a single example should not be treated as a universal rule.",
+     "questions": [
+      {
+       "q": "What is a living wage in this report?",
+       "options": [
+        "The highest salary in the country.",
+        "A bonus only for managers.",
+        "Pay enough to cover basic costs in that city.",
+        "A wage that nobody can live on."
+       ],
+       "answer": 2,
+       "exp": "Pay enough to cover basic costs in that city."
+      },
+      {
+       "q": "What did managers first fear?",
+       "options": [
+        "Job cuts or sharply higher prices.",
+        "That too many people would apply.",
+        "That complaints would disappear.",
+        "That turnover would fall."
+       ],
+       "answer": 0,
+       "exp": "Job cuts or sharply higher prices."
+      },
+      {
+       "q": "What happened to staff turnover after nine months?",
+       "options": [
+        "It had fallen.",
+        "It had doubled.",
+        "Everyone left at once.",
+        "It was not measured."
+       ],
+       "answer": 0,
+       "exp": "It had fallen."
+      },
+      {
+       "q": "What happened to customer complaints about late deliveries?",
+       "options": [
+        "Customers stopped using the service entirely.",
+        "They declined.",
+        "Complaints were no longer recorded.",
+        "They rose sharply."
+       ],
+       "answer": 1,
+       "exp": "They declined."
+      },
+      {
+       "q": "What warning did the economist give?",
+       "options": [
+        "One example should not be treated as a universal rule.",
+        "Every firm will see the same result.",
+        "Prices must always rise sharply.",
+        "Training costs never matter."
+       ],
+       "answer": 0,
+       "exp": "One example should not be treated as a universal rule."
+      }
+     ]
+    },
+    {
+     "id": "shp18",
+     "title": "Citizen Science and Birds",
+     "audio": "A national bird survey that once relied only on professional researchers now depends heavily on ordinary people who record what they see in gardens, parks and farmland. Volunteers use a free app to note the species, number and time, and the data are checked by experts for obvious errors. Over ten years the project has shown that several common farmland birds have declined, while some woodland species have remained stable. Scientists say the large amount of data would have been impossible to collect with a small professional team alone. They also admit that volunteers may be more active in cities than in remote areas, which can bias the results. To reduce that problem, the organisers have started training sessions in rural schools and are offering simple equipment on loan.",
+     "transcript": "A national bird survey that once relied only on professional researchers now depends heavily on ordinary people who record what they see in gardens, parks and farmland. Volunteers use a free app to note the species, number and time, and the data are checked by experts for obvious errors. Over ten years the project has shown that several common farmland birds have declined, while some woodland species have remained stable. Scientists say the large amount of data would have been impossible to collect with a small professional team alone. They also admit that volunteers may be more active in cities than in remote areas, which can bias the results. To reduce that problem, the organisers have started training sessions in rural schools and are offering simple equipment on loan.",
+     "questions": [
+      {
+       "q": "Who now records many of the bird sightings?",
+       "options": [
+        "Only a few professional researchers with no help.",
+        "People who never go outdoors.",
+        "Only children in one classroom.",
+        "Ordinary volunteers in gardens, parks and farmland."
+       ],
+       "answer": 3,
+       "exp": "Ordinary volunteers in gardens, parks and farmland."
+      },
+      {
+       "q": "How are obvious errors handled?",
+       "options": [
+        "Experts check the data.",
+        "Errors are ignored.",
+        "Volunteers cannot submit anything.",
+        "The app deletes all records."
+       ],
+       "answer": 0,
+       "exp": "Experts check the data."
+      },
+      {
+       "q": "What has the project shown over ten years?",
+       "options": [
+        "Several farmland birds have declined, while some woodland species are stable.",
+        "All birds have increased equally.",
+        "No birds were found.",
+        "Only city birds were counted, with no farm data."
+       ],
+       "answer": 0,
+       "exp": "Several farmland birds have declined, while some woodland species are stable."
+      },
+      {
+       "q": "What limitation do the scientists admit?",
+       "options": [
+        "No app was used.",
+        "Rural areas are over-represented.",
+        "The data are already perfect.",
+        "Volunteers may be more active in cities, which can bias results."
+       ],
+       "answer": 3,
+       "exp": "Volunteers may be more active in cities, which can bias results."
+      },
+      {
+       "q": "How are organisers trying to reduce the bias?",
+       "options": [
+        "By stopping all rural recording.",
+        "By closing the project.",
+        "By training rural schools and lending simple equipment.",
+        "By counting only city birds."
+       ],
+       "answer": 2,
+       "exp": "By training rural schools and lending simple equipment."
+      }
+     ]
+    },
+    {
+     "id": "shp19",
+     "title": "The Ethics of Translation Tools",
+     "audio": "Machine translation has become accurate enough for everyday emails and simple news stories, but literary translators argue that it still fails to capture tone, wordplay and cultural references. A professional association has issued guidelines: tools may be used for a first draft of factual text, but a human translator should remain responsible for the final version, and clients should be told when tools have played a major role. Some younger translators welcome the tools because they reduce time spent on repeated phrases. Others fear that rates will fall and that the public will underestimate the skill involved. A recent test found that readers could often tell a poem translated only by a machine from one revised by a poet, even when they could not explain why.",
+     "transcript": "Machine translation has become accurate enough for everyday emails and simple news stories, but literary translators argue that it still fails to capture tone, wordplay and cultural references. A professional association has issued guidelines: tools may be used for a first draft of factual text, but a human translator should remain responsible for the final version, and clients should be told when tools have played a major role. Some younger translators welcome the tools because they reduce time spent on repeated phrases. Others fear that rates will fall and that the public will underestimate the skill involved. A recent test found that readers could often tell a poem translated only by a machine from one revised by a poet, even when they could not explain why.",
+     "questions": [
+      {
+       "q": "What do literary translators say the tools still fail to capture?",
+       "options": [
+        "Repeated factual phrases only.",
+        "Simple news stories.",
+        "Everyday emails.",
+        "Tone, wordplay and cultural references."
+       ],
+       "answer": 3,
+       "exp": "Tone, wordplay and cultural references."
+      },
+      {
+       "q": "According to the guidelines, who should be responsible for the final version?",
+       "options": [
+        "No one.",
+        "A human translator.",
+        "The client who never reads it.",
+        "Only the machine."
+       ],
+       "answer": 1,
+       "exp": "A human translator."
+      },
+      {
+       "q": "Why do some younger translators welcome the tools?",
+       "options": [
+        "They remove all human work forever.",
+        "They reduce time spent on repeated phrases.",
+        "They raise every rate automatically.",
+        "They capture poetry perfectly."
+       ],
+       "answer": 1,
+       "exp": "They reduce time spent on repeated phrases."
+      },
+      {
+       "q": "What do others fear?",
+       "options": [
+        "That clients will always pay more.",
+        "That tools will be banned at once.",
+        "That rates will fall and skill will be underestimated.",
+        "That emails will disappear."
+       ],
+       "answer": 2,
+       "exp": "That rates will fall and skill will be underestimated."
+      },
+      {
+       "q": "What did a recent test find about poems?",
+       "options": [
+        "Machines translated poems perfectly.",
+        "Poets refused to take part.",
+        "Readers could often tell a machine-only version from one revised by a poet.",
+        "No reader could tell any difference."
+       ],
+       "answer": 2,
+       "exp": "Readers could often tell a machine-only version from one revised by a poet."
+      }
+     ]
+    },
+    {
+     "id": "shp20",
+     "title": "A Second Chance School",
+     "audio": "In an industrial city with a high dropout rate, a 'second chance' school was opened for students aged 16 to 20 who had left ordinary school without qualifications. Classes are small, start later in the morning, and combine academic subjects with practical workshops in areas such as repair work, cooking and basic programming. Students also meet a counsellor every two weeks. After three years, nearly two thirds of those who stayed for at least a year had either found a job, started an apprenticeship or returned to a regular college. The head of the school said the most important change is not the timetable but the feeling that someone still expects them to succeed. Funding, however, has to be renewed every two years, which makes long-term planning difficult.",
+     "transcript": "In an industrial city with a high dropout rate, a 'second chance' school was opened for students aged 16 to 20 who had left ordinary school without qualifications. Classes are small, start later in the morning, and combine academic subjects with practical workshops in areas such as repair work, cooking and basic programming. Students also meet a counsellor every two weeks. After three years, nearly two thirds of those who stayed for at least a year had either found a job, started an apprenticeship or returned to a regular college. The head of the school said the most important change is not the timetable but the feeling that someone still expects them to succeed. Funding, however, has to be renewed every two years, which makes long-term planning difficult.",
+     "questions": [
+      {
+       "q": "Who is the school for?",
+       "options": [
+        "Students who already have degrees.",
+        "University professors.",
+        "Students aged 16 to 20 who left school without qualifications.",
+        "Only children under ten."
+       ],
+       "answer": 2,
+       "exp": "Students aged 16 to 20 who left school without qualifications."
+      },
+      {
+       "q": "What is distinctive about the classes?",
+       "options": [
+        "They are small, start later, and combine academic work with workshops.",
+        "There are no counsellors.",
+        "They include no practical work.",
+        "They start at five in the morning and have 50 students each."
+       ],
+       "answer": 0,
+       "exp": "They are small, start later, and combine academic work with workshops."
+      },
+      {
+       "q": "What share of those who stayed at least a year had a positive outcome after three years?",
+       "options": [
+        "Fewer than one tenth.",
+        "All of them failed.",
+        "The school did not keep records.",
+        "Nearly two thirds."
+       ],
+       "answer": 3,
+       "exp": "Nearly two thirds."
+      },
+      {
+       "q": "What did the head say is the most important change?",
+       "options": [
+        "Cutting all academic subjects.",
+        "Ending all funding.",
+        "Only the later timetable.",
+        "The feeling that someone still expects them to succeed."
+       ],
+       "answer": 3,
+       "exp": "The feeling that someone still expects them to succeed."
+      },
+      {
+       "q": "What problem does the school face?",
+       "options": [
+        "Workshops are forbidden.",
+        "No students applied.",
+        "Too much guaranteed long-term money.",
+        "Funding must be renewed every two years."
+       ],
+       "answer": 3,
+       "exp": "Funding must be renewed every two years."
       }
      ]
     }
